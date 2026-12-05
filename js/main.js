@@ -140,6 +140,7 @@
         setMenu(false, false);
         if (modal.classList.contains('active')) return;
         modal.classList.add('active');
+        body.classList.add('modal-open');
         modal.setAttribute('aria-hidden', 'false');
         lockScroll();
         var target = modal.querySelector('.modal-link') || modalClose;
@@ -149,6 +150,7 @@
     function closeContact() {
         if (!modal || !modal.classList.contains('active')) return;
         modal.classList.remove('active');
+        body.classList.remove('modal-open');
         modal.setAttribute('aria-hidden', 'true');
         unlockScroll();
         if (modalOpener && modalOpener.focus) modalOpener.focus();
@@ -251,33 +253,24 @@
         });
     });
 
-    // --- Decorative hero particles + light parallax (home hero only, motion allowed) ---
-    var particles = doc.getElementById('particles');
-    if (particles && !reduceMotion) {
-        var frag = doc.createDocumentFragment();
-        for (var i = 0; i < 15; i += 1) {
-            var p = doc.createElement('div');
-            var size = Math.random() * 3 + 1;
-            p.style.cssText = 'position:absolute;width:' + size + 'px;height:' + size + 'px;' +
-                'background:rgba(230,48,25,' + (Math.random() * 0.25 + 0.08) + ');border-radius:50%;' +
-                'top:' + (Math.random() * 100) + '%;left:' + (Math.random() * 100) + '%;' +
-                'animation:floatP ' + (Math.random() * 5 + 4) + 's ease-in-out infinite ' + (Math.random() * 3) + 's;';
-            frag.appendChild(p);
+    // --- Sticky contact bar on phones: appears once the first screen has scrolled away,
+    //     steps aside while the footer (which carries the same contacts) is on screen ---
+    var mobileCta = doc.getElementById('mobileCta');
+    var firstBlock = doc.querySelector('#main > section');
+    var footer = doc.getElementById('footer');
+    if (mobileCta && firstBlock && 'IntersectionObserver' in window) {
+        var pastFirst = false;
+        var footerIn = false;
+        var syncBar = function () { mobileCta.classList.toggle('is-visible', pastFirst && !footerIn); };
+        new IntersectionObserver(function (entries) {
+            pastFirst = !entries[0].isIntersecting && entries[0].boundingClientRect.top < 0;
+            syncBar();
+        }).observe(firstBlock);
+        if (footer) {
+            new IntersectionObserver(function (entries) {
+                footerIn = entries[0].isIntersecting;
+                syncBar();
+            }).observe(footer);
         }
-        particles.appendChild(frag);
-        var style = doc.createElement('style');
-        style.textContent = '@keyframes floatP{0%,100%{transform:translate(0,0);opacity:.2}' +
-            '33%{transform:translate(' + (Math.random() * 30 - 15) + 'px,' + (Math.random() * -40) + 'px);opacity:.5}' +
-            '66%{transform:translate(' + (Math.random() * -20) + 'px,' + (Math.random() * -50) + 'px);opacity:.3}}';
-        doc.head.appendChild(style);
-    }
-
-    var heroImg = doc.querySelector('.hero-img-wrapper');
-    if (heroImg && !reduceMotion && window.matchMedia('(min-width: 769px)').matches) {
-        window.addEventListener('scroll', function () {
-            if (window.scrollY < window.innerHeight) {
-                heroImg.style.transform = 'translateY(' + (window.scrollY * 0.06) + 'px)';
-            }
-        }, { passive: true });
     }
 })();

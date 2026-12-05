@@ -262,18 +262,15 @@
             </div>
         </section>
 
+        <!-- TODO-ALEX: photo from Yohan’s earlier group sessions (not Toulouse). Confirm it may be used, or send a Toulouse photo. -->
+        <figure class="photo-band" style="--focus:50% 60%"><picture><source media="(max-width: 600px)" type="image/avif" srcset="/assets/images/group-outdoor-480.avif"><source media="(max-width: 600px)" type="image/webp" srcset="/assets/images/group-outdoor-480.webp"><source type="image/avif" srcset="/assets/images/group-outdoor-480.avif 480w, /assets/images/group-outdoor-800.avif 800w, /assets/images/group-outdoor-1200.avif 1200w" sizes="100vw"><source type="image/webp" srcset="/assets/images/group-outdoor-480.webp 480w, /assets/images/group-outdoor-800.webp 800w, /assets/images/group-outdoor-1200.webp 1200w" sizes="100vw"><img src="/assets/images/group-outdoor.jpg" alt="Un groupe après une séance en plein air sur une piste d’athlétisme" width="1200" height="779" loading="lazy" decoding="async"></picture></figure>
         <section class="page-section alt">
             <div class="container">
                 <header class="section-header animate-on-scroll">
                     <span class="section-tag">Qui encadre</span>
                     <h2 class="section-title">Un running club animé par <em class="text-accent">un coach HYROX</em></h2>
                 </header>
-                <div class="proof-bar">
-                    <div class="proof-item"><span class="proof-number">Lundi</span><span class="proof-label">Un rendez-vous chaque semaine</span></div>
-                    <div class="proof-item"><span class="proof-number">20+</span><span class="proof-label">courses HYROX avec ses athlètes</span></div>
-                    <div class="proof-item"><span class="proof-number">8 km</span><span class="proof-label">de course à pied dans un HYROX</span></div>
-                </div>
-                <div class="prose" style="margin-top:32px">
+                <div class="prose">
                     <p>Le Running Club du lundi est animé par <strong>Yohan Plier</strong>, fondateur de YFF Coaching (« Your Functional Fitness »). Yohan est coach HYROX certifié, ambassadeur HYROX Canada/USA 2024/25 et 25/26, diplômé STAPS de l’université Paris Descartes et titulaire du CrossFit Level 1. Il a accompagné ses athlètes sur plus de 20 courses HYROX : le détail est sur la page <a href="/resultats-athletes/">résultats des athlètes</a>.</p>
                     <p>Yohan parle français et anglais. Si tu arrives à Toulouse et que tu cherches un groupe pour courir, tu peux lui écrire dans l’une ou l’autre langue : la page existe aussi <a href="/en/running-club-toulouse/" hreflang="en" lang="en">in English</a>.</p>
                 </div>
@@ -428,6 +425,11 @@
             </div>
         </div>
     </footer>
+    <!-- Sticky contact bar, phones only: shown by js/main.js once the first screen is scrolled past -->
+    <div class="mobile-cta" id="mobileCta">
+        <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Running%20Club%20du%20lundi%29" class="mobile-cta-main" rel="noopener">Écrire sur WhatsApp</a>
+        <a href="tel:+33750355310" class="mobile-cta-call" aria-label="Appeler le +33 7 50 35 53 10"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+    </div>
 
     <!-- Image lightbox (opens images that carry class stack-main / stack-secondary or data-zoom) -->
     <div class="lightbox-overlay" id="imageLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image agrandie">

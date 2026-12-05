@@ -102,6 +102,11 @@ Never `href="#"`, never a `+` in the wa.me number. Phone: `<a href="tel:+3375035
 | Instagram grid | `div.insta-grid > a > img` (square, self-hosted images) |
 | Buttons | existing `a.btn.btn-primary`, `a.btn.btn-outline`, `btn-large`, `btn-small` |
 | Home sections | all existing classes of `index.html` still work (`#hero`, `.services-grid`, `.split-section`, `.pricing-tier`, …) |
+| Photo band | `figure.photo-band` between two sections, `style="--focus:50% 40%"` sets the crop; add a `<source media="(max-width: 600px)">` with the 480 px file. Rendered only when near (content-visibility) |
+| Phone contact bar | `div.mobile-cta#mobileCta` right after `</footer>` (in `footer.html`): one WhatsApp link + a `tel:` icon link. `js/main.js` shows it once the first section is scrolled past and hides it over the footer, the menu and the contact chooser |
+
+Design rules (05/12/2026 pass): red is for actions and the home headline only (`em.text-accent` renders plain elsewhere);
+no gradient fills, no coloured side stripes, no lifting cards; section headers are left-aligned; one stat row per page.
 
 Motion: `animate-on-scroll`, `animate-slide-left`, `animate-slide-right`, `animate-scale` reveal a block on scroll.
 They are only hidden when JavaScript runs and the visitor accepts motion, so content is never lost.

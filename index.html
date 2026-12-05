@@ -416,7 +416,6 @@
     <!-- Hero -->
     <section id="hero" aria-labelledby="hero-heading">
         <div class="hero-bg-overlay" aria-hidden="true"></div>
-        <div class="hero-particles" id="particles" aria-hidden="true"></div>
         <div class="hero-content">
             <div class="hero-text">
                 <p class="hero-subtitle">YFF Coaching • Your Functional Fitness</p>
@@ -449,10 +448,38 @@
                 </div>
             </div>
         </div>
-        <a href="#en-bref" class="scroll-indicator" aria-label="Scroll – aller au résumé">
-            <span>Scroll</span>
-            <div class="scroll-arrow" aria-hidden="true"></div>
-        </a>
+    </section>
+
+    <!-- Offers -->
+    <section id="offres" class="page-section alt" aria-labelledby="offres-heading">
+        <div class="container">
+            <header class="section-header animate-on-scroll">
+                <span class="section-tag">Mes offres</span>
+                <h2 id="offres-heading" class="section-title">Trois façons de <em class="text-accent">t’entraîner</em></h2>
+                <p class="section-desc">Que tu prépares ta première course HYROX ou que tu veuilles simplement te remettre en forme, on part de ton niveau et de ton emploi du temps.</p>
+            </header>
+            <div class="services-grid">
+                <a href="/preparation-hyrox-toulouse/" class="service-card service-card--lead animate-on-scroll">
+                    <div class="service-media" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/images/coaching-trx-480.avif 480w, /assets/images/coaching-trx-800.avif 800w, /assets/images/coaching-trx-1200.avif 1200w" sizes="(max-width: 768px) 92vw, 560px"><source type="image/webp" srcset="/assets/images/coaching-trx-480.webp 480w, /assets/images/coaching-trx-800.webp 800w, /assets/images/coaching-trx-1200.webp 1200w" sizes="(max-width: 768px) 92vw, 560px"><img src="/assets/images/coaching-trx.jpg" alt="" width="1200" height="1901" loading="lazy" decoding="async"></picture></div>
+                    <span class="service-index" aria-hidden="true">01</span>
+                    <h3>Préparation HYROX</h3>
+                    <p>Un plan sur-mesure, des simulations de course et un suivi par un coach HYROX certifié. Objectif possible : HYROX Toulouse 2027.</p>
+                    <span class="card-more">Préparer mon HYROX →</span>
+                </a>
+                <a href="/running-club-toulouse/" class="service-card animate-on-scroll">
+                    <span class="service-index" aria-hidden="true">02</span>
+                    <h3>Running Club du lundi</h3>
+                    <p>Une sortie course à pied en groupe tous les lundis, côté Toulouse Est. Pour courir régulièrement et progresser ensemble.</p>
+                    <span class="card-more">Rejoindre le Running Club →</span>
+                </a>
+                <a href="/coach-sportif-toulouse/" class="service-card animate-on-scroll">
+                    <span class="service-index" aria-hidden="true">03</span>
+                    <h3>Coaching personnel</h3>
+                    <p>Des séances individuelles adaptées à tes objectifs, à domicile, en extérieur ou en salle, à Toulouse et dans l’Est toulousain.</p>
+                    <span class="card-more">Découvrir le coaching personnel →</span>
+                </a>
+            </div>
+        </div>
     </section>
 
     <!-- En bref: five standalone sentences (who, where, what, price, how to book) -->
@@ -472,43 +499,6 @@
         </div>
     </section>
 
-    <!-- Offers -->
-    <section id="offres" class="page-section alt" aria-labelledby="offres-heading">
-        <div class="container">
-            <header class="section-header animate-on-scroll">
-                <span class="section-tag">Mes offres</span>
-                <h2 id="offres-heading" class="section-title">Trois façons de <em class="text-accent">t’entraîner</em></h2>
-                <p class="section-desc">Que tu prépares ta première course HYROX ou que tu veuilles simplement te remettre en forme, on part de ton niveau et de ton emploi du temps.</p>
-            </header>
-            <div class="services-grid">
-                <a href="/preparation-hyrox-toulouse/" class="service-card animate-on-scroll">
-                    <div class="service-icon" aria-hidden="true">
-                        <img src="/assets/images/icon-strength.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
-                    </div>
-                    <h3>Préparation HYROX</h3>
-                    <p>Un plan sur-mesure, des simulations de course et un suivi par un coach HYROX certifié. Objectif possible : HYROX Toulouse 2027.</p>
-                    <span class="card-more">Préparer mon HYROX →</span>
-                </a>
-                <a href="/running-club-toulouse/" class="service-card animate-on-scroll">
-                    <div class="service-icon" aria-hidden="true">
-                        <img src="/assets/images/icon-health.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
-                    </div>
-                    <h3>Running Club du lundi</h3>
-                    <p>Une sortie course à pied en groupe tous les lundis, côté Toulouse Est. Pour courir régulièrement et progresser ensemble.</p>
-                    <span class="card-more">Rejoindre le Running Club →</span>
-                </a>
-                <a href="/coach-sportif-toulouse/" class="service-card animate-on-scroll">
-                    <div class="service-icon" aria-hidden="true">
-                        <img src="/assets/images/icon-anatomy.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
-                    </div>
-                    <h3>Coaching personnel</h3>
-                    <p>Des séances individuelles adaptées à tes objectifs, à domicile, en extérieur ou en salle, à Toulouse et dans l’Est toulousain.</p>
-                    <span class="card-more">Découvrir le coaching personnel →</span>
-                </a>
-            </div>
-        </div>
-    </section>
-
     <!-- HYROX -->
     <section id="hyrox" aria-labelledby="hyrox-heading">
         <div class="container">
@@ -517,50 +507,35 @@
                 <h2 id="hyrox-heading" class="section-title">Coach <em class="text-accent">HYROX</em></h2>
                 <p class="section-desc">Coaching tout niveau : de la première course au podium.</p>
             </header>
-            <div class="hyrox-stats animate-on-scroll">
-                <div class="hyrox-stat-card">
-                    <div class="hyrox-stat-number">20+</div>
-                    <p>Courses HYROX avec ses athlètes</p>
-                </div>
-                <div class="hyrox-stat-card accent">
-                    <div class="hyrox-stat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
-                    <p>Ambassadeur HYROX Canada/USA<br>Saisons 2024/25 et 25/26</p>
-                </div>
-                <div class="hyrox-stat-card">
-                    <div class="hyrox-stat-number">3–7 févr.</div>
-                    <p>HYROX Toulouse 2027, au MEETT</p>
-                </div>
-            </div>
-            <div class="hyrox-features animate-on-scroll">
+            <div class="hyrox-layout">
+                <figure class="hyrox-media animate-on-scroll"><picture><source type="image/avif" srcset="/assets/images/blog/hyrox-victory-480.avif 480w, /assets/images/blog/hyrox-victory-800.avif 800w" sizes="(max-width: 1024px) 92vw, 440px"><source type="image/webp" srcset="/assets/images/blog/hyrox-victory-480.webp 480w, /assets/images/blog/hyrox-victory-800.webp 800w" sizes="(max-width: 1024px) 92vw, 440px"><img src="/assets/images/blog/hyrox-victory.jpg" alt="Athlète bras levés sur une course HYROX" width="800" height="1200" loading="lazy" decoding="async"></picture></figure>
+                <div class="hyrox-body">
+                <div class="hyrox-features animate-on-scroll">
                 <div class="hyrox-feature-card">
-                    <div class="hyrox-feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
                     <h3>20+ courses avec ses athlètes</h3>
                     <p>Yohan a accompagné ses athlètes sur plus de 20 courses HYROX. Ses propres courses sont listées à part, avec les résultats officiels.</p>
                     <p><a class="text-link text-link--block" href="/resultats-athletes/">Voir les résultats →</a></p>
                 </div>
                 <div class="hyrox-feature-card">
-                    <div class="hyrox-feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
                     <h3>Ambassadeur HYROX</h3>
                     <p>Ambassadeur HYROX pour le Canada/USA, saisons 2024/25 et 25/26, et coach HYROX certifié.</p>
                     <p><a class="text-link text-link--block" href="/preparation-hyrox-toulouse/">La préparation HYROX à Toulouse →</a></p>
                 </div>
                 <div class="hyrox-feature-card">
-                    <div class="hyrox-feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
                     <h3>HYROX Toulouse 2027</h3>
                     <p>La course a lieu du 3 au 7 février 2027 au MEETT. Dates, inscription et plan de préparation sont réunis dans un guide.</p>
                     <p><a class="text-link text-link--block" href="/hyrox-toulouse-2027/">Lire le guide HYROX Toulouse 2027 →</a></p>
                 </div>
                 <div class="hyrox-feature-card">
-                    <div class="hyrox-feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
                     <h3>YFF HYROX Academy</h3>
                     <p>Une approche structurée pour comprendre l’objectif de chaque phase d’entraînement, sur place à Toulouse ou à distance.</p>
                     <p><a class="text-link text-link--block" href="/coach-hyrox-en-ligne/">Le coaching HYROX en ligne →</a></p>
                 </div>
             </div>
-            <div class="hyrox-cta animate-on-scroll">
-                <div class="hyrox-cta-inner">
+                <div class="hyrox-cta animate-on-scroll">
                     <p>De ta première course au podium, je coache tous les niveaux.</p>
                     <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Accueil%29" class="btn btn-primary open-contact" data-book rel="noopener">Lancer ma préparation HYROX</a>
+                </div>
                 </div>
             </div>
         </div>
@@ -582,14 +557,14 @@
                     <!-- TODO-ALEX: Q1 answered: the street of the base address is never published; only "Toulouse 31400". -->
                     <!-- TODO-ALEX: Q3 does the F45 studio agree to be named here, and will it add Yohan to its trainer list? -->
                     <!-- TODO-ALEX: Q2 Running Club time, meeting point and price are unknown: neutral wording until answered. -->
-                    <dl class="facts" style="margin-top:24px">
+                    <dl class="facts facts--list">
                         <div class="fact"><dt>Base</dt><dd>Toulouse 31400<small>Séances individuelles sur rendez-vous, à domicile, en extérieur ou en salle</small></dd></div>
                         <div class="fact"><dt>Cours collectifs</dt><dd>F45 Training Balma-Gramont<small>19 avenue Prat Gimont, 31130 Balma</small></dd></div>
                         <div class="fact"><dt>Running Club</dt><dd>Tous les lundis<small>Horaire et point de rendez-vous communiqués sur Instagram et WhatsApp</small></dd></div>
                         <div class="fact"><dt>À distance</dt><dd>Coaching en ligne<small>Programme et suivi dans l’application, où que tu sois</small></dd></div>
                     </dl>
-                    <p class="notice" style="margin-top:20px">YFF Coaching est indépendant de F45 Training : le studio est le lieu où Yohan encadre des cours collectifs, pas une salle YFF.</p>
-                    <div class="page-actions" style="margin-top:24px">
+                    <p class="fine-print">YFF Coaching est indépendant de F45 Training : le studio est le lieu où Yohan encadre des cours collectifs, pas une salle YFF.</p>
+                    <div class="page-actions">
                         <a href="https://www.google.com/maps/search/?api=1&amp;query=F45+Training+Balma-Gramont%2C+19+avenue+Prat+Gimont%2C+31130+Balma" class="btn btn-outline" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Itinéraire vers F45 Training Balma-Gramont</a>
                         <a href="/coach-f45-balma-gramont/" class="text-link text-link--block">Yohan, coach à F45 Balma-Gramont →</a>
                     </div>
@@ -607,6 +582,7 @@
                 <p class="section-desc">Un programme 100 % personnalisé, pour la performance HYROX, la perte de poids, la prise de masse ou une préparation de concours.</p>
             </header>
             <div class="program-block animate-on-scroll">
+                <div class="program-main">
                 <div class="program-block-header">
                     <h3>Programme en ligne</h3>
                     <span class="program-block-badge">1 à 3 séances par semaine</span>
@@ -623,6 +599,11 @@
                         </div>
                     </div>
                 </div>
+                <p class="program-note">Le tarif des séances individuelles en présentiel est donné sur demande, selon le lieu et la fréquence.</p>
+                <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Accueil%29" class="btn btn-primary open-contact" data-book rel="noopener">Démarrer mon programme</a>
+                <p class="program-more"><a class="text-link text-link--block" href="/coach-hyrox-en-ligne/">Tout savoir sur le coaching HYROX en ligne →</a></p>
+                </div>
+                <div class="program-side">
                 <ul class="program-features-list" aria-label="Ce que comprend le programme">
                     <li><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Application de coaching</span></li>
                     <li><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Programme entièrement personnalisé selon tes besoins et tes disponibilités</span></li>
@@ -630,9 +611,7 @@
                     <li><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Recommandations en matière de nutrition</span></li>
                     <li><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Modifications illimitées du plan (vacances, maladie)</span></li>
                 </ul>
-                <p style="margin-bottom:24px">Le tarif des séances individuelles en présentiel est donné sur demande, selon le lieu et la fréquence.</p>
-                <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Accueil%29" class="btn btn-primary open-contact" data-book rel="noopener">Démarrer mon programme</a>
-                <p style="margin-top:20px"><a class="text-link text-link--block" href="/coach-hyrox-en-ligne/">Tout savoir sur le coaching HYROX en ligne →</a></p>
+                </div>
             </div>
         </div>
     </section>
@@ -720,10 +699,9 @@
                 </a>
                 <div class="blog-coming-soon animate-on-scroll">
                     <div class="blog-coming-soon-inner">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
                         <h3>Tous les articles</h3>
                         <p>Guides d’entraînement, préparation de course et conseils pour Toulouse.</p>
-                        <p style="margin-top:16px"><a class="text-link text-link--block" href="/blog/">Voir le blog →</a></p>
+                        <p><a class="text-link text-link--block" href="/blog/">Voir le blog →</a></p>
                     </div>
                 </div>
             </div>
@@ -781,9 +759,8 @@
                 <p>Écris-moi pour parler de ton objectif. Je te réponds et on fixe un premier rendez-vous.</p>
                 <div class="cta-buttons">
                     <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Accueil%29" class="btn btn-primary btn-large" rel="noopener">Écrire sur WhatsApp</a>
-                    <a href="tel:+33750355310" class="btn btn-outline btn-large">Appeler le +33 7 50 35 53 10</a>
-                    <a href="https://www.instagram.com/yofirefit" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-large btn-insta"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> Instagram</a>
                 </div>
+                <p class="cta-alt"><a href="tel:+33750355310" class="cta-alt-link">Appeler le +33 7 50 35 53 10</a><a href="https://www.instagram.com/yofirefit" target="_blank" rel="noopener noreferrer" class="cta-alt-link"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> Instagram</a></p>
             </div>
         </div>
     </section>
@@ -857,6 +834,11 @@
             </div>
         </div>
     </footer>
+    <!-- Sticky contact bar, phones only: shown by js/main.js once the first screen is scrolled past -->
+    <div class="mobile-cta" id="mobileCta">
+        <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Accueil%29" class="mobile-cta-main" rel="noopener">Écrire sur WhatsApp</a>
+        <a href="tel:+33750355310" class="mobile-cta-call" aria-label="Appeler le +33 7 50 35 53 10"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+    </div>
 
     <!-- Image lightbox (opens images that carry class stack-main / stack-secondary or data-zoom) -->
     <div class="lightbox-overlay" id="imageLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image agrandie">
