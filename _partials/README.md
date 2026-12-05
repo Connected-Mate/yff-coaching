@@ -79,7 +79,7 @@ Never `href="#"`, never a `+` in the wa.me number. Phone: `<a href="tel:+3375035
 ## Footer rules
 
 - The `<address class="footer-nap">` block is the name / address / phone block. It must stay **byte-identical**
-  on every page, FR and EN. The street line is held back on purpose (TODO-ALEX Q1).
+  on every page, FR and EN. The street is a home address and is never published (Q1 answered): "31400 Toulouse" only.
 - The F45 independence line is in the footer of every page; do not remove it.
 - The footer also carries the lightbox and the contact chooser: one copy per page, never two.
 

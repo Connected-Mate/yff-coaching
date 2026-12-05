@@ -65,7 +65,7 @@
                     {
                         name: 'Préparation HYROX à Toulouse',
                         description: 'Préparation à une course HYROX avec un coach certifié : en individuel, en petit groupe ou à distance.',
-                        price: 'Sur demande',
+                        price: 'Séances individuelles à Toulouse : sur demande. Petit groupe : 15 € par personne et par séance (4 personnes minimum). En ligne : 315 € les 3 mois.',
                         page: SITE + '/preparation-hyrox-toulouse/'
                     },
                     {
@@ -164,7 +164,7 @@
                     {
                         name: 'HYROX preparation in Toulouse',
                         description: 'Preparation for a HYROX race with a certified coach: one-to-one, small group or remote.',
-                        price: 'On request',
+                        price: 'One-to-one sessions in Toulouse: on request. Small group: €15 per person per session (4 people minimum). Online: €315 for 3 months.',
                         page: SITE + '/preparation-hyrox-toulouse/'
                     },
                     {
@@ -255,11 +255,16 @@
         var subject = input && SUBJECTS.indexOf(input.subject) !== -1 ? input.subject : 'general';
         var text = f.subjects[subject];
         if (input && typeof input.message === 'string') {
-            var extra = input.message.replace(/\s+/g, ' ').trim().slice(0, MAX_MESSAGE);
+            // cut by code point so an emoji is never split in two
+            var extra = Array.from(input.message.replace(/\s+/g, ' ').trim()).slice(0, MAX_MESSAGE).join('');
             if (extra) { text += '. ' + extra; }
         }
+        // drop lone surrogates: encodeURIComponent throws on them
+        text = text.replace(/[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(^|[^\uD800-\uDBFF])[\uDC00-\uDFFF]/g, '$1');
+        var encoded;
+        try { encoded = encodeURIComponent(text); } catch (e) { text = f.subjects[subject]; encoded = encodeURIComponent(text); }
         return {
-            whatsapp_url: 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text),
+            whatsapp_url: 'https://wa.me/' + WA_NUMBER + '?text=' + encoded,
             prefilled_message: text,
             subject: subject,
             phone: PHONE,

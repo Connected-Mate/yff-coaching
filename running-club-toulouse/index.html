@@ -17,6 +17,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="YFF Coaching">
     <meta property="og:locale" content="fr_FR">
+    <meta property="og:locale:alternate" content="en_GB">
     <meta property="og:title" content="Running Club Toulouse &amp; Balma : tous les lundis | YFF">
     <meta property="og:description" content="Running club à Toulouse Est et Balma, tous les lundis avec Yohan Plier, coach HYROX certifié. Horaire et point de rendez-vous sur WhatsApp ou Instagram.">
     <meta property="og:url" content="https://www.yffcoaching.com/running-club-toulouse/">
@@ -42,108 +43,114 @@
     <!-- Page schema: WebPage + BreadcrumbList + FAQPage (FAQ text = visible text, word for word). -->
     <!-- TODO-ALEX: Q2 dès que l'horaire et le point de rendez-vous du Running Club sont connus, ajouter ici un Event récurrent (eventSchedule : byDay Monday, startTime, location, organizer #yohan). Pas d'Event tant que ces faits manquent. -->
     <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@graph": [
-        {
-            "@type": "WebPage",
-            "@id": "https://www.yffcoaching.com/running-club-toulouse/#webpage",
-            "url": "https://www.yffcoaching.com/running-club-toulouse/",
-            "name": "Running Club Toulouse & Balma : tous les lundis | YFF",
-            "description": "Running club à Toulouse Est et Balma, tous les lundis avec Yohan Plier, coach HYROX certifié. Horaire et point de rendez-vous sur WhatsApp ou Instagram.",
-            "inLanguage": "fr",
-            "dateModified": "2026-12-05",
-            "about": {
-                "@id": "https://www.yffcoaching.com/#yohan"
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://www.yffcoaching.com/running-club-toulouse/#webpage",
+                "url": "https://www.yffcoaching.com/running-club-toulouse/",
+                "name": "Running Club Toulouse & Balma : tous les lundis | YFF",
+                "description": "Running club à Toulouse Est et Balma, tous les lundis avec Yohan Plier, coach HYROX certifié. Horaire et point de rendez-vous sur WhatsApp ou Instagram.",
+                "inLanguage": "fr",
+                "dateModified": "2026-12-05",
+                "about": {
+                    "@id": "https://www.yffcoaching.com/#yohan"
+                },
+                "breadcrumb": {
+                    "@id": "https://www.yffcoaching.com/running-club-toulouse/#breadcrumb"
+                },
+                "primaryImageOfPage": "https://www.yffcoaching.com/assets/images/og-yff-coaching.jpg"
             },
-            "breadcrumb": {
-                "@id": "https://www.yffcoaching.com/running-club-toulouse/#breadcrumb"
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://www.yffcoaching.com/running-club-toulouse/#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Accueil",
+                        "item": "https://www.yffcoaching.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Running Club",
+                        "item": "https://www.yffcoaching.com/running-club-toulouse/"
+                    }
+                ]
             },
-            "primaryImageOfPage": "https://www.yffcoaching.com/assets/images/og-yff-coaching.jpg"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://www.yffcoaching.com/running-club-toulouse/#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Accueil",
-                    "item": "https://www.yffcoaching.com/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Running Club",
-                    "item": "https://www.yffcoaching.com/running-club-toulouse/"
-                }
-            ]
-        },
-        {
-            "@type": "FAQPage",
-            "@id": "https://www.yffcoaching.com/running-club-toulouse/#faq",
-            "inLanguage": "fr",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Quel jour a lieu le Running Club ?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Le Running Club a lieu tous les lundis. L’horaire de la sortie est communiqué par message : écris à Yohan sur WhatsApp au +33 7 50 35 53 10 ou sur Instagram @yofirefit."
+            {
+                "@type": "FAQPage",
+                "@id": "https://www.yffcoaching.com/running-club-toulouse/#faq",
+                "inLanguage": "fr",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Quel jour a lieu le Running Club ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Le Running Club a lieu tous les lundis. L’horaire de la sortie est communiqué par message : écris à Yohan sur WhatsApp au +33 7 50 35 53 10 ou sur Instagram @yofirefit."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Où se retrouve le Running Club ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Le Running Club se retrouve côté est de Toulouse, dans le secteur de Balma. Le point de rendez-vous exact est donné par message, sur WhatsApp ou Instagram, quand tu annonces ta venue."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Comment rejoindre le Running Club du lundi ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Envoie un message WhatsApp à Yohan Plier au +33 7 50 35 53 10 ou un message Instagram à @yofirefit. Il te répond avec l’horaire, le point de rendez-vous et les conditions pour venir courir le lundi suivant."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Quel niveau faut-il pour venir courir ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Indique dans ton message la distance que tu cours aujourd’hui et ton allure habituelle. Yohan te dit si la sortie du lundi te convient et comment t’y préparer."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Le Running Club prépare-t-il au HYROX ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Un HYROX compte 8 kilomètres de course à pied, découpés en 8 fois 1 kilomètre, entre 8 ateliers. Courir chaque semaine est donc une base de la préparation. Pour le travail des ateliers, Yohan propose une préparation HYROX dédiée à Toulouse."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Qui encadre le Running Club ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Le Running Club du lundi est animé par Yohan Plier, coach HYROX certifié, diplômé STAPS de l’université Paris Descartes et titulaire du CrossFit Level 1. Il est aussi coach à F45 Training Balma-Gramont."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Que se passe-t-il s’il pleut ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "En cas de doute sur la météo, envoie un message WhatsApp à Yohan avant de te déplacer : il te confirme si la sortie du lundi est maintenue."
+                        }
                     }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Où se retrouve le Running Club ?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Le Running Club se retrouve côté est de Toulouse, dans le secteur de Balma. Le point de rendez-vous exact est donné par message, sur WhatsApp ou Instagram, quand tu annonces ta venue."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Comment rejoindre le Running Club du lundi ?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Envoie un message WhatsApp à Yohan Plier au +33 7 50 35 53 10 ou un message Instagram à @yofirefit. Il te répond avec l’horaire, le point de rendez-vous et les conditions pour venir courir le lundi suivant."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Quel niveau faut-il pour venir courir ?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Indique dans ton message la distance que tu cours aujourd’hui et ton allure habituelle. Yohan te dit si la sortie du lundi te convient et comment t’y préparer."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Le Running Club prépare-t-il au HYROX ?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Un HYROX compte 8 kilomètres de course à pied, découpés en 8 fois 1 kilomètre, entre 8 ateliers. Courir chaque semaine est donc une base de la préparation. Pour le travail des ateliers, Yohan propose une préparation HYROX dédiée à Toulouse."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Qui encadre le Running Club ?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Le Running Club du lundi est animé par Yohan Plier, coach HYROX certifié, diplômé STAPS de l’université Paris Descartes et titulaire du CrossFit Level 1. Il est aussi coach à F45 Training Balma-Gramont."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Que se passe-t-il s’il pleut ?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "En cas de doute sur la météo, envoie un message WhatsApp à Yohan avant de te déplacer : il te confirme si la sortie du lundi est maintenue."
-                    }
-                }
-            ]
-        }
-    ]
-}
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.yffcoaching.com/#yohan",
+                "name": "Yohan Plier",
+                "url": "https://www.yffcoaching.com/"
+            }
+        ]
+    }
     </script>
 </head>
 <body>
@@ -157,7 +164,7 @@
                 </picture>
             </a>
             <div class="nav-right">
-                <a class="lang-switch" href="/en/running-club-toulouse/" hreflang="en" lang="en" aria-label="English version">EN</a>
+                <a class="lang-switch" href="/en/running-club-toulouse/" hreflang="en" lang="en" aria-label="EN – English version">EN</a>
                 <button type="button" class="nav-toggle" id="navToggle" aria-label="Ouvrir ou fermer le menu" aria-expanded="false" aria-controls="navMenu">
                     <span></span><span></span><span></span>
                 </button>
@@ -171,7 +178,7 @@
                 <li><a href="/coach-sportif-toulouse/" class="nav-link">Coach sportif</a></li>
                 <li><a href="/resultats-athletes/" class="nav-link">Résultats</a></li>
                 <li><a href="/blog/" class="nav-link">Blog</a></li>
-                <li><a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Running%20Club%20du%20lundi%29" class="nav-cta open-contact" data-book rel="noopener">Contact</a></li>
+                <li><a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Running%20Club%20du%20lundi%29" class="nav-cta open-contact" rel="noopener">Contact</a></li>
             </ul>
         </div>
     </nav>
@@ -189,7 +196,7 @@
                     <h1 class="page-title">Running Club du lundi à <em class="text-accent">Toulouse Est</em> (Balma)</h1>
                     <p class="page-lead">Un rendez-vous de course à pied en groupe, chaque lundi, côté est de Toulouse et Balma, animé par Yohan Plier, coach HYROX certifié. L’horaire et le point de rendez-vous te sont envoyés par message.</p>
                     <div class="page-actions">
-                        <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Running%20Club%20du%20lundi%29" class="btn btn-primary open-contact" data-book rel="noopener">Demander l’horaire sur WhatsApp</a>
+                        <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Running%20Club%20du%20lundi%29" class="btn btn-primary" rel="noopener">Demander l’horaire sur WhatsApp</a>
                         <a href="#pratique" class="btn btn-outline">Infos pratiques</a>
                     </div>
                 </div>
@@ -226,7 +233,7 @@
                 <div class="en-bref">
                     <h2>En bref</h2>
                     <ul>
-                        <li>Le Running Club de YFF Coaching a lieu tous les lundis, côté est de Toulouse, dans le secteur de Balma.</li>
+                        <li>Le Running Club du lundi a lieu tous les lundis, côté est de Toulouse, dans le secteur de Balma.</li>
                         <li>Il est animé par Yohan Plier, coach HYROX certifié et coach à F45 Training Balma-Gramont.</li>
                         <li>L’horaire et le point de rendez-vous sont communiqués sur WhatsApp (+33 7 50 35 53 10) et sur Instagram @yofirefit.</li>
                         <li>Pour venir, il suffit d’envoyer un message à Yohan avant le lundi.</li>
@@ -267,7 +274,7 @@
                     <div class="proof-item"><span class="proof-number">8 km</span><span class="proof-label">de course à pied dans un HYROX</span></div>
                 </div>
                 <div class="prose" style="margin-top:32px">
-                    <p>Le Running Club du lundi est animé par <strong>Yohan Plier</strong>, fondateur de YFF Coaching (« Your Functional Fitness »). Yohan est coach HYROX certifié, ambassadeur HYROX Canada/USA 2024/25 et 2025/26, diplômé STAPS de l’université Paris Descartes et titulaire du CrossFit Level 1. Il a accompagné ses athlètes sur plus de 20 courses HYROX : le détail est sur la page <a href="/resultats-athletes/">résultats des athlètes</a>.</p>
+                    <p>Le Running Club du lundi est animé par <strong>Yohan Plier</strong>, fondateur de YFF Coaching (« Your Functional Fitness »). Yohan est coach HYROX certifié, ambassadeur HYROX Canada/USA 2024/25 et 25/26, diplômé STAPS de l’université Paris Descartes et titulaire du CrossFit Level 1. Il a accompagné ses athlètes sur plus de 20 courses HYROX : le détail est sur la page <a href="/resultats-athletes/">résultats des athlètes</a>.</p>
                     <p>Yohan parle français et anglais. Si tu arrives à Toulouse et que tu cherches un groupe pour courir, tu peux lui écrire dans l’une ou l’autre langue : la page existe aussi <a href="/en/running-club-toulouse/" hreflang="en" lang="en">in English</a>.</p>
                 </div>
             </div>
@@ -280,11 +287,11 @@
                     <p>Tu habites Balma, L’Union, Quint-Fonsegrives ou l’est de Toulouse et tu cherches un running club près de chez toi ? Le Running Club du lundi se tient de ce côté de l’agglomération, là où Yohan travaille au quotidien : il est coach à <a href="/coach-f45-balma-gramont/">F45 Training Balma-Gramont</a>, un studio situé 19 avenue Prat Gimont, 31130 Balma.</p>
                     <p>Le secteur de Balma-Gramont est le terminus est de la ligne A du métro toulousain, ce qui le rend accessible depuis le centre-ville sans voiture. Le point de rendez-vous exact de la sortie n’est pas affiché ici : il est donné par message avant ta venue.</p>
                     <!-- TODO-ALEX: Q2 confirmer le point de rendez-vous (devant le studio ? ailleurs à Balma ?) pour ajouter l'adresse, un lien Google Maps et l'accès (métro, parking). -->
-                    <p>Le Running Club est une activité de YFF Coaching. YFF Coaching est indépendant de F45 Training ; F45 est une marque de F45 Training.</p>
+                    <p>YFF Coaching est indépendant de F45 Training ; F45 est une marque de F45 Training.</p>
 
                     <h2>Courir à Toulouse Est</h2>
                     <p>L’est toulousain ne manque pas d’endroits pour courir : les berges de l’Hers, qui longent la limite entre Toulouse et Balma, la zone verte des Argoulets ou, plus au sud, le chemin de halage du canal du Midi. Ce sont des repères pour tes sorties de la semaine, pas le parcours du Running Club : celui-ci t’est communiqué avec le point de rendez-vous.</p>
-                    <p>Côté clubs, l’offre se concentre surtout ailleurs. Dans l’<a href="https://www.run-clubs.eu/blog/run-clubs-toulouse" target="_blank" rel="noopener noreferrer">annuaire run-clubs.eu des run clubs de Toulouse</a>, consulté le 5 décembre 2026, aucun des 11 clubs listés n’annonce de sortie le lundi ni de rendez-vous à Balma. Si le lundi est ton soir libre et que tu vis ou travailles à l’est, ce créneau est fait pour toi.</p>
+                    <p>Côté clubs, l’offre se concentre surtout ailleurs. Dans l’<a href="https://www.run-clubs.eu/blog/run-clubs-toulouse" target="_blank" rel="noopener noreferrer">annuaire run-clubs.eu des run clubs de Toulouse</a>, consulté le 5 décembre 2026, aucun des 11 clubs listés n’annonce de sortie le lundi ni de rendez-vous à Balma. Si le lundi te convient et que tu vis ou travailles à l’est, ce créneau est fait pour toi.</p>
                     <!-- TODO-ALEX: Q2 une fois le parcours connu, ajouter une section « Notre parcours » (distance, dénivelé, carte). -->
 
                     <h2>Running club et HYROX : pourquoi courir compte autant</h2>
@@ -347,7 +354,7 @@
                 <h2>On court ensemble lundi ?</h2>
                 <p>Envoie « Running Club du lundi » à Yohan : il te répond avec l’horaire et le point de rendez-vous.</p>
                 <div class="page-actions">
-                    <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Running%20Club%20du%20lundi%29" class="btn btn-primary btn-large open-contact" data-book rel="noopener">Écrire sur WhatsApp</a>
+                    <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Running%20Club%20du%20lundi%29" class="btn btn-primary btn-large" rel="noopener">Écrire sur WhatsApp</a>
                     <a href="https://www.instagram.com/yofirefit" class="btn btn-outline btn-large" target="_blank" rel="noopener noreferrer">Suivre @yofirefit</a>
                 </div>
             </div>

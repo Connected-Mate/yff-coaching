@@ -55,7 +55,8 @@
                         "name": "Coach à F45 Balma-Gramont",
                         "item": "https://www.yffcoaching.com/coach-f45-balma-gramont/"
                     }
-                ]
+                ],
+                "@id": "https://www.yffcoaching.com/coach-f45-balma-gramont/#breadcrumb"
             },
             {
                 "@type": "ProfilePage",
@@ -72,7 +73,7 @@
                 "@type": "Person",
                 "@id": "https://www.yffcoaching.com/#yohan",
                 "name": "Yohan Plier",
-                "jobTitle": "Coach sportif et coach HYROX",
+                "jobTitle": "Coach HYROX et coach sportif",
                 "url": "https://www.yffcoaching.com/",
                 "image": "https://www.yffcoaching.com/assets/images/hero-yohan.jpg",
                 "description": "Coach HYROX certifié basé à Toulouse. Il encadre des cours collectifs à F45 Training Balma-Gramont et propose du coaching personnel sous son activité YFF Coaching.",
@@ -86,9 +87,14 @@
                     "fr",
                     "en"
                 ],
-                "worksFor": {
-                    "@id": "https://www.yffcoaching.com/#f45"
-                },
+                "worksFor": [
+                    {
+                        "@id": "https://www.yffcoaching.com/#business"
+                    },
+                    {
+                        "@id": "https://www.yffcoaching.com/#f45"
+                    }
+                ],
                 "sameAs": [
                     "https://www.instagram.com/yofirefit"
                 ]
@@ -148,10 +154,28 @@
                         "name": "Comment s’entraîner avec Yohan en dehors des cours ?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "En dehors du studio, Yohan propose sous sa propre activité, YFF Coaching, du coaching personnel à Toulouse, une préparation HYROX et un Running Club le lundi. Le contact se fait par WhatsApp au +33 7 50 35 53 10 ou sur Instagram @yofirefit."
+                            "text": "En dehors du studio, Yohan propose sous sa propre activité, YFF Coaching, du coaching personnel à Toulouse et une préparation HYROX. Il anime aussi un Running Club le lundi. Le contact se fait par WhatsApp au +33 7 50 35 53 10 ou sur Instagram @yofirefit."
                         }
                     }
-                ]
+                ],
+                "@id": "https://www.yffcoaching.com/coach-f45-balma-gramont/#faq"
+            },
+            {
+                "@type": [
+                    "SportsActivityLocation",
+                    "LocalBusiness"
+                ],
+                "@id": "https://www.yffcoaching.com/#business",
+                "name": "YFF Coaching – Yohan Plier",
+                "url": "https://www.yffcoaching.com/",
+                "telephone": "+33750355310",
+                "image": "https://www.yffcoaching.com/assets/images/og-yff-coaching.jpg",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Toulouse",
+                    "postalCode": "31400",
+                    "addressCountry": "FR"
+                }
             }
         ]
     }
@@ -168,7 +192,7 @@
                 </picture>
             </a>
             <div class="nav-right">
-                <a class="lang-switch" href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+                <a class="lang-switch" href="/en/" hreflang="en" lang="en" aria-label="EN – English home page">EN</a>
                 <button type="button" class="nav-toggle" id="navToggle" aria-label="Ouvrir ou fermer le menu" aria-expanded="false" aria-controls="navMenu">
                     <span></span><span></span><span></span>
                 </button>
@@ -182,7 +206,7 @@
                 <li><a href="/coach-sportif-toulouse/" class="nav-link">Coach sportif</a></li>
                 <li><a href="/resultats-athletes/" class="nav-link">Résultats</a></li>
                 <li><a href="/blog/" class="nav-link">Blog</a></li>
-                <li><a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Coach%20F45%20Balma-Gramont%29" class="nav-cta open-contact" data-book rel="noopener">Contact</a></li>
+                <li><a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Coach%20F45%20Balma-Gramont%29" class="nav-cta open-contact" rel="noopener">Contact</a></li>
             </ul>
         </div>
     </nav>
@@ -202,7 +226,7 @@
                     <p class="page-lead">Yohan Plier, coach HYROX certifié basé à Toulouse, encadre des cours collectifs au studio F45 Training Balma-Gramont, 19 avenue Prat Gimont à Balma. Voici ce qu’est une séance, où se trouve le studio et comment réserver.</p>
                     <div class="page-actions">
                         <a href="https://f45training.com/fr-en/studio/balma-gramont/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Réserver au studio F45</a>
-                        <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Coach%20F45%20Balma-Gramont%29" class="btn btn-outline open-contact" data-book rel="noopener">Écrire à Yohan</a>
+                        <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Coach%20F45%20Balma-Gramont%29" class="btn btn-outline open-contact" rel="noopener">Écrire à Yohan</a>
                     </div>
                 </div>
                 <div class="page-hero-image">
@@ -240,7 +264,7 @@
                     <div class="fact"><dt>Réservation</dt><dd>Auprès du studio<small>site officiel F45</small></dd></div>
                 </dl>
                 <!-- TODO-ALEX: Yohan's class slots at F45 Balma-Gramont (days and times) are unknown; add them here once he confirms -->
-                <p class="notice" style="margin-top:24px">Les créneaux de Yohan ne sont pas encore affichés ici. Pour savoir quand il encadre un cours, écris-lui sur WhatsApp ou regarde ses stories Instagram.</p>
+                <p class="notice" style="margin-top:24px">Les créneaux de Yohan ne sont pas encore affichés ici. Pour savoir quand il encadre un cours, écris-lui sur WhatsApp.</p>
                 <div class="page-actions" style="margin-top:24px">
                     <a href="https://f45training.com/fr-en/studio/balma-gramont/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Page officielle du studio</a>
                     <a href="https://www.google.com/maps/search/?api=1&amp;query=F45+Training+Balma-Gramont%2C+19+avenue+Prat+Gimont%2C+31130+Balma" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Itinéraire Google Maps</a>
@@ -264,7 +288,7 @@
                     <p>F45 Training Balma-Gramont est son lieu de travail. Ce n’est pas sa salle : l’inscription, l’abonnement et le planning passent par le studio.</p>
                     <h2>F45 et HYROX : deux entraînements qui se complètent</h2>
                     <p>Les cours F45 développent le cardio et l’endurance musculaire, deux bases utiles pour un HYROX. Une course HYROX, c’est 8 km de course à pied et 8 ateliers : pour la préparer, il faut ajouter du volume de course, le travail spécifique des ateliers et la gestion de l’allure.</p>
-                    <p>Yohan est ambassadeur HYROX Canada/USA pour les saisons 2024/25 et 25/26. Sous sa propre activité, YFF Coaching, il propose une <a href="/preparation-hyrox-toulouse/">préparation HYROX à Toulouse</a> : 20+ courses HYROX ont déjà été préparées avec ses athlètes (<a href="/resultats-athletes/">voir les résultats</a>).</p>
+                    <p>Yohan a été ambassadeur HYROX Canada/USA pendant les saisons 2024/25 et 25/26. Sous sa propre activité, YFF Coaching, il propose une <a href="/preparation-hyrox-toulouse/">préparation HYROX à Toulouse</a> : 20+ courses HYROX ont déjà été préparées avec ses athlètes (<a href="/resultats-athletes/">voir les résultats</a>).</p>
                     <h2>Courir le lundi à Toulouse Est</h2>
                     <!-- TODO-ALEX: Q2 Running Club time, meeting point, price and whose club it is are unknown; no value is given here on purpose -->
                     <p>Yohan anime aussi un Running Club tous les lundis. L’horaire et le point de rendez-vous sont communiqués sur Instagram et WhatsApp. Toutes les informations sont sur la page <a href="/running-club-toulouse/">Running Club du lundi</a>.</p>
@@ -310,7 +334,7 @@
                     </details>
                     <details class="faq-item">
                         <summary><h3>Comment s’entraîner avec Yohan en dehors des cours ?</h3></summary>
-                        <div class="faq-answer"><p>En dehors du studio, Yohan propose sous sa propre activité, YFF Coaching, du <a href="/coach-sportif-toulouse/">coaching personnel à Toulouse</a>, une <a href="/preparation-hyrox-toulouse/">préparation HYROX</a> et un <a href="/running-club-toulouse/">Running Club le lundi</a>. Le contact se fait par WhatsApp au +33 7 50 35 53 10 ou sur Instagram @yofirefit.</p></div>
+                        <div class="faq-answer"><p>En dehors du studio, Yohan propose sous sa propre activité, YFF Coaching, du <a href="/coach-sportif-toulouse/">coaching personnel à Toulouse</a> et une <a href="/preparation-hyrox-toulouse/">préparation HYROX</a>. Il anime aussi un <a href="/running-club-toulouse/">Running Club le lundi</a>. Le contact se fait par WhatsApp au +33 7 50 35 53 10 ou sur Instagram @yofirefit.</p></div>
                     </details>
                 </div>
                 <p class="notice" style="margin-top:24px">YFF Coaching est indépendant de F45 Training. F45 est une marque de F45 Training. Cette page décrit le lieu où Yohan travaille ; elle n’est pas une page officielle du studio.</p>
@@ -329,7 +353,7 @@
                 <p>Réserve ta séance auprès du studio, ou écris à Yohan pour connaître ses prochains créneaux.</p>
                 <div class="page-actions">
                     <a href="https://f45training.com/fr-en/studio/balma-gramont/" class="btn btn-primary btn-large" target="_blank" rel="noopener noreferrer">Réserver au studio F45</a>
-                    <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Coach%20F45%20Balma-Gramont%29" class="btn btn-outline btn-large open-contact" data-book rel="noopener">Écrire sur WhatsApp</a>
+                    <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Coach%20F45%20Balma-Gramont%29" class="btn btn-outline btn-large" rel="noopener">Écrire sur WhatsApp</a>
                 </div>
             </div>
         </section>

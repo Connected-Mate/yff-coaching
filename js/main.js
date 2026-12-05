@@ -66,6 +66,11 @@
         navToggle.classList.toggle('active', open);
         body.classList.toggle('nav-open', open);
         navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        // hide the page behind the open drawer from assistive tech (the nav itself stays reachable)
+        ['main', 'footer'].forEach(function (sel) {
+            var el = doc.querySelector(sel);
+            if (el) { if (open) el.setAttribute('inert', ''); else el.removeAttribute('inert'); }
+        });
         if (open) {
             lockScroll();
             // the drawer becomes visible on the next frame: focus its first link then
