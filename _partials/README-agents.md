@@ -9,7 +9,7 @@ agents. Everything here is static, read-only and safe to leave on if nothing eve
 |---|---|---|
 | `/llms.txt` | Short fact sheet plus the list of pages (llmstxt.org format) | Assistants and tools that look for it. Few crawlers fetch it on their own (Ahrefs, 2026: most files get no request). Cheap to keep, no ranking effect. |
 | `/llms-full.txt` | Every public fact and the FAQ answers in one file | Same; also handy to paste into an assistant |
-| `/js/webmcp.js` | Registers four read-only WebMCP tools when the browser has the API | Chrome with WebMCP on (see below). Does nothing elsewhere. |
+| `/js/webmcp.js` | Registers three read-only WebMCP tools when the browser has the API | Chrome with WebMCP on (see below). Does nothing elsewhere. |
 | JSON-LD on each page | Person, LocalBusiness, Service, FAQPage… (owned by the page builders) | Google, Bing and every assistant. This is the part that counts most today. |
 | `robots.txt` | Lets the AI crawlers in (owned by Agent G) | GPTBot, ClaudeBot, PerplexityBot, Google-Extended… |
 
@@ -37,17 +37,16 @@ So today a normal visitor's browser exposes nothing. The tools appear for people
 for everyone on Chrome if an origin-trial token is added (optional; see the TODO-ALEX in `js/webmcp.js`: register
 `https://www.yffcoaching.com` on the WebMCP origin trial page and paste the token in `ORIGIN_TRIAL_TOKEN`).
 
-## The four tools
+## The three tools
 
 All carry `readOnlyHint: true`, take an optional `lang` (`fr` / `en`, default = language of the page) and return
 a plain JSON object.
 
 | Tool | Returns |
 |---|---|
-| `get_coach_info` | Name, role, Toulouse 31400, areas served, qualifications, "20+ courses HYROX avec ses athlètes", the F45 studio as workplace with the independence line, languages, links |
-| `get_services_and_prices` | The services with their page and price, as published on the pages: online programme 250 € / 3 months and 485 € / 6 months; online HYROX coaching 110 € trial month, 315 € / 3 months, 595 € / 6 months; "on request" otherwise. Plus the HYROX Toulouse 2027 dates |
-| `get_running_club` | Every Monday, Toulouse Est / Balma, how to join. Time, place and price say "shared over WhatsApp or Instagram" until Q2 is answered |
-| `get_contact_link` | A `wa.me` link with a pre-filled line (`subject`: general, hyrox, running_club, personal_training, online_coaching; optional `message`, cut at 300 characters), phone, Instagram, `sent: false` |
+| `get_coach_info` | Name, role, Toulouse 31400, areas served, qualifications, "20+ courses HYROX réalisées en tant qu'athlète" and "100+ athlètes accompagnés", his 8 official races (own_races), the F45 studio as workplace with the independence line, languages, links |
+| `get_services_and_prices` | The services with their page and price, as published on the pages: online HYROX coaching 110 € trial month, 315 € / 3 months, 595 € / 6 months; small group 15 €; "on request" otherwise. No generic programmes (Yohan, 06/12/2026). Plus the HYROX Toulouse 2027 dates |
+| `get_contact_link` | A `wa.me` link with a pre-filled line (`subject`: general, hyrox, personal_training, online_coaching; optional `message`, cut at 300 characters), phone, Instagram, `sent: false` |
 
 No tool sends, books, stores or fetches anything. `get_contact_link` only builds a link; the visitor opens it and
 presses Send.
@@ -58,8 +57,7 @@ presses Send.
 - One fact sheet, three copies: `FACTS` in `js/webmcp.js`, `/llms.txt`, `/llms-full.txt`. Change all three together.
 - Only facts that are visible on the site. Never the home street address, never an invented time, price, result
   or review. Unknown = "on request" / "shared over WhatsApp".
-- When Q2 (Running Club time, place, price) is answered: update `running` in `js/webmcp.js` (FR and EN), the
-  Running Club lines of both llms files, and the Running Club pages.
+- The Running Club was removed on Yohan's request (06/12/2026): it is not his activity. Do not add it back.
 - Keep the tools read-only. A tool that books or sends would need `consequentialHint` and a user confirmation.
 
 ## Test
