@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Modèle de page | YFF Coaching</title>
+    <meta name="description" content="Modèle interne : montre comment assembler les blocs communs du site YFF Coaching. Non indexé.">
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://www.yffcoaching.com/_partials/page-template.html">
+    <!-- HREFLANG: keep these 3 lines only when the page has a twin in the other language, else delete them -->
+    <link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/_partials/page-template.html">
+    <link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/">
+    <link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/_partials/page-template.html">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta name="color-scheme" content="dark">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="YFF Coaching">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Modèle de page | YFF Coaching">
+    <meta property="og:description" content="Modèle interne : montre comment assembler les blocs communs du site YFF Coaching. Non indexé.">
+    <meta property="og:url" content="https://www.yffcoaching.com/_partials/page-template.html">
+    <meta property="og:image" content="https://www.yffcoaching.com/assets/images/og-yff-coaching.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="YFF Coaching – Yohan Plier, coach HYROX à Toulouse">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preload" href="/assets/fonts/montserrat-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css?v=20261205">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <script>document.documentElement.classList.add('js');</script>
+    <script defer src="/js/main.js?v=20261205"></script>
+    <script defer src="/js/analytics.js?v=20261205"></script>
+    <!-- TODO-ALEX: Q8 create the Umami account and replace TODO-UMAMI-WEBSITE-ID (same value on every page) -->
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="TODO-UMAMI-WEBSITE-ID" data-domains="www.yffcoaching.com,yffcoaching.com" data-do-not-track="true"></script>
+
+    <!-- Page schema: BreadcrumbList on every page except the home, then the page's own types -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.yffcoaching.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Modèle de page", "item": "https://www.yffcoaching.com/_partials/page-template.html" }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <nav id="navbar" aria-label="Navigation principale">
+        <div class="nav-container">
+            <a href="/" class="nav-logo" aria-label="YFF Coaching – accueil">
+                <picture>
+                    <source srcset="/assets/images/logo-yffacademy-nav.webp" type="image/webp">
+                    <img src="/assets/images/logo-yffacademy-nav.png" alt="YFF Academy" class="nav-logo-img" width="360" height="150">
+                </picture>
+            </a>
+            <div class="nav-right">
+                <a class="lang-switch" href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+                <button type="button" class="nav-toggle" id="navToggle" aria-label="Ouvrir ou fermer le menu" aria-expanded="false" aria-controls="navMenu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="/preparation-hyrox-toulouse/" class="nav-link">Prépa HYROX</a></li>
+                <li><a href="/hyrox-toulouse-2027/" class="nav-link">HYROX Toulouse 2027</a></li>
+                <li><a href="/coach-hyrox-en-ligne/" class="nav-link">Coaching en ligne</a></li>
+                <li><a href="/running-club-toulouse/" class="nav-link active" aria-current="page">Running Club</a></li>
+                <li><a href="/coach-f45-balma-gramont/" class="nav-link">F45 Balma</a></li>
+                <li><a href="/coach-sportif-toulouse/" class="nav-link">Coach sportif</a></li>
+                <li><a href="/resultats-athletes/" class="nav-link">Résultats</a></li>
+                <li><a href="/blog/" class="nav-link">Blog</a></li>
+                <li><a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28mod%C3%A8le%20de%20page%29" class="nav-cta open-contact" data-book rel="noopener">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main">
+        <section class="page-hero has-image">
+            <div class="container">
+                <div>
+                    <nav class="breadcrumb" aria-label="Fil d’Ariane">
+                        <ol>
+                            <li><a href="/">Accueil</a></li>
+                            <li><span aria-current="page">Modèle de page</span></li>
+                        </ol>
+                    </nav>
+                    <span class="section-tag">Étiquette de section</span>
+                    <h1 class="page-title">Titre H1 de la page avec un <em class="text-accent">accent</em></h1>
+                    <p class="page-lead">Phrase d’introduction : qui, où, quoi. Elle doit se lire seule, sans le reste de la page.</p>
+                    <div class="page-actions">
+                        <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28mod%C3%A8le%20de%20page%29" class="btn btn-primary open-contact" data-book rel="noopener">Bouton principal</a>
+                        <a href="#faq" class="btn btn-outline">Bouton secondaire</a>
+                    </div>
+                </div>
+                <div class="page-hero-image">
+                    <picture><source type="image/avif" srcset="/assets/images/hero-yohan-480.avif 480w, /assets/images/hero-yohan-800.avif 800w, /assets/images/hero-yohan-1200.avif 1200w" sizes="(max-width: 1024px) 90vw, 400px"><source type="image/webp" srcset="/assets/images/hero-yohan-480.webp 480w, /assets/images/hero-yohan-800.webp 800w, /assets/images/hero-yohan-1200.webp 1200w" sizes="(max-width: 1024px) 90vw, 400px"><img src="/assets/images/hero-yohan.jpg" alt="Yohan Plier, coach HYROX à Toulouse" width="1200" height="1398" loading="eager" fetchpriority="high" decoding="async"></picture>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="container narrow">
+                <div class="en-bref">
+                    <h2>En bref</h2>
+                    <ul>
+                        <li>Première phrase autonome : qui est le coach.</li>
+                        <li>Deuxième phrase autonome : où il coache.</li>
+                        <li>Troisième phrase autonome : ce qu’il propose, avec un texte volontairement plus long pour vérifier le retour à la ligne sur mobile.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section alt">
+            <div class="container">
+                <header class="section-header animate-on-scroll">
+                    <span class="section-tag">Preuves</span>
+                    <h2 class="section-title">Chiffres <em class="text-accent">écrits en dur</em></h2>
+                </header>
+                <div class="proof-bar">
+                    <div class="proof-item"><span class="proof-number">8</span><span class="proof-label">Libellé du chiffre</span></div>
+                    <div class="proof-item"><span class="proof-number">1:09:17</span><span class="proof-label">Libellé du chiffre</span></div>
+                    <div class="proof-item"><span class="proof-number">3</span><span class="proof-label">Libellé du chiffre</span></div>
+                </div>
+                <dl class="facts" style="margin-top:24px">
+                    <div class="fact"><dt>Quand</dt><dd>Valeur<small>Précision</small></dd></div>
+                    <div class="fact"><dt>Où</dt><dd>Valeur</dd></div>
+                    <div class="fact"><dt>Tarif</dt><dd>Valeur</dd></div>
+                </dl>
+                <p class="notice" style="margin-top:24px">Encadré neutre pour une information en attente, par exemple un horaire communiqué sur Instagram ou WhatsApp.</p>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="container">
+                <div class="card-grid">
+                    <a class="card animate-on-scroll" href="/"><h3>Carte cliquable</h3><p>Texte court de la carte.</p><span class="card-price">000&nbsp;€ <small>/ durée</small></span><span class="card-more">En savoir plus →</span></a>
+                    <div class="card animate-on-scroll"><h3>Carte simple</h3><p>Texte court de la carte.</p></div>
+                    <div class="card animate-on-scroll"><h3>Carte simple</h3><p>Texte court de la carte.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section alt">
+            <div class="container narrow">
+                <div class="prose">
+                    <h2>Texte long (classe prose)</h2>
+                    <p>Paragraphe avec un <a href="/">lien interne</a> et un <strong>mot en gras</strong>.</p>
+                    <ul><li>Élément de liste</li><li>Élément de liste</li></ul>
+                    <h3>Sous-titre</h3>
+                    <p class="updated">Mis à jour le <time datetime="2026-12-05">5 décembre 2026</time></p>
+                </div>
+                <div class="table-wrap" style="margin-top:28px">
+                    <table class="data-table">
+                        <caption>Légende du tableau</caption>
+                        <thead><tr><th scope="col">Colonne</th><th scope="col">Colonne</th><th scope="col">Colonne</th><th scope="col">Source</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Ligne</th><td>Valeur</td><td>Valeur</td><td><a href="/">Lien</a></td></tr>
+                            <tr><th scope="row">Ligne</th><td>Valeur</td><td>Valeur</td><td><a href="/">Lien</a></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section" id="faq">
+            <div class="container narrow">
+                <header class="section-header">
+                    <h2 class="section-title">Questions <em class="text-accent">fréquentes</em></h2>
+                </header>
+                <div class="faq">
+                    <details class="faq-item" open>
+                        <summary><h3>Question visible, identique au schéma FAQPage ?</h3></summary>
+                        <div class="faq-answer"><p>Réponse visible, identique mot pour mot au texte du schéma.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Deuxième question, volontairement plus longue pour vérifier le retour à la ligne sur un petit écran ?</h3></summary>
+                        <div class="faq-answer"><p>Réponse.</p></div>
+                    </details>
+                </div>
+                <nav class="related-links" aria-label="À lire aussi" style="margin-top:32px">
+                    <a href="/preparation-hyrox-toulouse/">Lien interne</a>
+                    <a href="/resultats-athletes/">Lien interne</a>
+                </nav>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container">
+                <h2>Titre de l’appel à l’action</h2>
+                <p>Une phrase qui dit quoi faire maintenant.</p>
+                <div class="page-actions">
+                    <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28mod%C3%A8le%20de%20page%29" class="btn btn-primary btn-large open-contact" data-book rel="noopener">Écrire sur WhatsApp</a>
+                    <a href="https://www.instagram.com/yofirefit" class="btn btn-outline btn-large" target="_blank" rel="noopener noreferrer">Suivre @yofirefit</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="footer" aria-label="Pied de page">
+        <div class="container">
+            <div class="footer-content footer-4">
+                <div class="footer-brand">
+                    <div class="footer-logo-img">
+                        <picture>
+                            <source srcset="/assets/images/logo-yff-full.webp" type="image/webp">
+                            <img src="/assets/images/logo-yff-full.png" alt="YFF – Your Functional Fitness" width="551" height="175" loading="lazy" decoding="async">
+                        </picture>
+                    </div>
+                    <p>Coach HYROX et coach sportif à Toulouse.<br>Sur rendez-vous.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/yofirefit" target="_blank" rel="noopener noreferrer" aria-label="Instagram @yofirefit" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28mod%C3%A8le%20de%20page%29" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h2 class="footer-heading">Coaching</h2>
+                    <nav aria-label="Pages coaching">
+                        <ul>
+                            <li><a href="/preparation-hyrox-toulouse/">Préparation HYROX Toulouse</a></li>
+                            <li><a href="/hyrox-toulouse-2027/">HYROX Toulouse 2027</a></li>
+                            <li><a href="/coach-hyrox-en-ligne/">Coach HYROX en ligne</a></li>
+                            <li><a href="/coach-sportif-toulouse/">Coach sportif Toulouse</a></li>
+                            <li><a href="/running-club-toulouse/">Running Club du lundi</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-links">
+                    <h2 class="footer-heading">À découvrir</h2>
+                    <nav aria-label="Autres pages">
+                        <ul>
+                            <li><a href="/coach-f45-balma-gramont/">Coach à F45 Balma-Gramont</a></li>
+                            <li><a href="/resultats-athletes/">Résultats des athlètes</a></li>
+                            <li><a href="/blog/">Blog</a></li>
+                            <li><a href="/en/">English</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-contact">
+                    <h2 class="footer-heading">Contact</h2>
+                    <!-- NAP block: identical on every page, FR and EN. Do not edit per page. -->
+                    <!-- TODO-ALEX: Q1 street line "234 avenue Antoine de Saint-Exupéry" is held back until Alex confirms it can be public -->
+                    <!-- TODO-ALEX: confirm the e-mail yff.coaching@gmail.com before showing it -->
+                    <address class="footer-nap">
+                        <strong>YFF Coaching – Yohan Plier</strong><br>
+                        31400 Toulouse, France<br>
+                        <a href="tel:+33750355310">+33 7 50 35 53 10</a>
+                    </address>
+                    <div class="footer-contact-links">
+                        <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28mod%C3%A8le%20de%20page%29" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                        <a href="https://www.instagram.com/yofirefit" target="_blank" rel="noopener noreferrer">Instagram @yofirefit</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-disclaimer">YFF Coaching est indépendant de F45 Training. F45 est une marque de F45 Training.</p>
+                <p>&copy; 2026 YFF Coaching – Yohan Plier</p>
+                <p class="footer-legal">
+                    <a href="/mentions-legales/">Mentions légales</a>
+                    <a href="/confidentialite/">Confidentialité</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image lightbox (opens images that carry class stack-main / stack-secondary or data-zoom) -->
+    <div class="lightbox-overlay" id="imageLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image agrandie">
+        <div class="lightbox-content">
+            <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fermer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <img id="lightboxImage" alt="">
+        </div>
+    </div>
+
+    <!-- Contact chooser (opened by any link with class open-contact; without JavaScript those links go straight to WhatsApp) -->
+    <div class="modal-overlay" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Fermer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="modal-logo">
+                <picture>
+                    <source srcset="/assets/images/logo-yff-new.webp" type="image/webp">
+                    <img src="/assets/images/logo-yff-new.png" alt="YFF" width="640" height="177" loading="lazy" decoding="async">
+                </picture>
+            </div>
+            <h2 id="modal-title" class="modal-title">Me contacter</h2>
+            <p class="modal-sub">Choisis comment tu veux me joindre</p>
+            <div class="modal-links">
+                <a href="https://wa.me/33750355310?text=Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28mod%C3%A8le%20de%20page%29" target="_blank" rel="noopener noreferrer" class="modal-link">
+                    <div class="modal-link-icon whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </div>
+                    <div>
+                        WhatsApp
+                        <span>Envoie-moi un message</span>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/yofirefit" target="_blank" rel="noopener noreferrer" class="modal-link">
+                    <div class="modal-link-icon instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </div>
+                    <div>
+                        Instagram
+                        <span>@yofirefit</span>
+                    </div>
+                </a>
+                <a href="tel:+33750355310" class="modal-link">
+                    <div class="modal-link-icon phone">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div>
+                        Téléphone
+                        <span>+33 7 50 35 53 10</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

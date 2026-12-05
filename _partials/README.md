@@ -1,0 +1,160 @@
+# Shared page parts (no build step)
+
+The site is plain static HTML. Every page **copies** the three parts below. Copy only what sits between the
+`<!-- BEGIN x -->` and `<!-- END x -->` lines (the two lines above BEGIN keep the fragment files out of Google).
+Do not edit `css/style.css`, `js/main.js` or anything in `assets/`: ask Agent A / the chief of staff.
+
+`page-template.html` is a complete, working page built from these parts, with every shared block on it.
+Start from it: open http://127.0.0.1:<port>/_partials/page-template.html to see the blocks.
+
+All paths are **root-absolute** (`/css/…`, `/assets/…`), so the same copy works at any folder depth.
+Consequence: preview from the repo root (`python3 -m http.server <port> --bind 127.0.0.1`), never by opening a file.
+
+## Page skeleton
+
+```html
+<!DOCTYPE html>
+<html lang="fr">            <!-- "en" on English pages -->
+<head>
+    …head.html…
+    <script type="application/ld+json">…page schema…</script>
+</head>
+<body>
+    …header.html (or header.en.html)…
+    <main id="main">        <!-- id="main" is the skip-link target: required -->
+        <section class="page-hero">…breadcrumb + H1…</section>
+        …
+    </main>
+    …footer.html (or footer.en.html)…
+</body>
+</html>
+```
+
+## Placeholders to replace on every page
+
+| Placeholder | Where | Replace with |
+|---|---|---|
+| `{{TITLE}}` | head (title + og:title) | Page title from the plan, under 60 characters |
+| `{{DESCRIPTION}}` | head (description + og:description) | 140–155 characters, `"` written `&quot;` |
+| `{{PATH}}` | head (canonical + og:url) | The page's own path with trailing slash: `/running-club-toulouse/`, `/` for the home, `/blog/hyrox-what-is-it.html` |
+| `{{PATH_FR}}`, `{{PATH_EN}}` | head (hreflang) | Paths of the FR page and its EN twin. **No twin → delete the 3 hreflang lines and the HREFLANG comment.** x-default always points to the FR path. Both pages of a pair carry the same 3 lines. |
+| `{{OG_TYPE}}` | head | `website`, or `article` for blog posts and the 2027 guide |
+| `{{OG_LOCALE}}` | head | `fr_FR` or `en_GB` |
+| `{{LANG_SWITCH_URL}}` | header | The twin page in the other language. No twin → the other language's home (`/en/` from a French page, `/` from an English page) |
+| `{{WA_TEXT}}` | header ×1, footer ×3 | URL-encoded WhatsApp opening line naming the page, e.g. `Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Running%20Club%20du%20lundi%29`. Use the same value in your page's own WhatsApp buttons. |
+
+Also per page:
+
+- **Active menu entry:** on the entry of your page change `class="nav-link"` to `class="nav-link active" aria-current="page"`. Pages that are not in the menu change nothing.
+- **Own share image (optional):** replace the `og:image` URL, keep it 1200×630 and update `og:image:alt`. Default is `/assets/images/og-yff-coaching.jpg`.
+- **`noindex` pages** (`/go/*`, redirect stubs): do not use `head.html` at all (no Umami there). `404.html` shows the indexable-free variant.
+- **`og:image:alt` on English pages:** translate it.
+- Leave the Umami line and `TODO-UMAMI-WEBSITE-ID` as they are: one search-and-replace will set the ID everywhere.
+- `js/analytics.js` is referenced by the head and is delivered by Agent G.
+
+## Breadcrumb (every page except the two home pages)
+
+Visible, first thing inside the hero, plus a matching `BreadcrumbList` in the page's JSON-LD:
+
+```html
+<nav class="breadcrumb" aria-label="Fil d’Ariane">   <!-- EN: aria-label="Breadcrumb" -->
+    <ol>
+        <li><a href="/">Accueil</a></li>              <!-- EN: <a href="/en/">Home</a> -->
+        <li><span aria-current="page">Running Club</span></li>
+    </ol>
+</nav>
+```
+
+## Contact buttons
+
+Every call to action is a real link. A link with class `open-contact` opens the contact chooser (WhatsApp /
+Instagram / phone, part of the footer) when JavaScript runs, and goes straight to WhatsApp when it does not:
+
+```html
+<a href="https://wa.me/33750355310?text={{WA_TEXT}}" class="btn btn-primary open-contact" data-book rel="noopener">Réserver une séance</a>
+```
+
+Never `href="#"`, never a `+` in the wa.me number. Phone: `<a href="tel:+33750355310">+33 7 50 35 53 10</a>`.
+
+## Footer rules
+
+- The `<address class="footer-nap">` block is the name / address / phone block. It must stay **byte-identical**
+  on every page, FR and EN. The street line is held back on purpose (TODO-ALEX Q1).
+- The F45 independence line is in the footer of every page; do not remove it.
+- The footer also carries the lightbox and the contact chooser: one copy per page, never two.
+
+## Blocks available in `css/style.css` (all shown in `page-template.html`)
+
+| Block | Classes |
+|---|---|
+| Inner page hero | `section.page-hero` (+ `has-image` with a `div.page-hero-image`), `h1.page-title`, `p.page-lead`, `div.page-actions` |
+| Section | `section.page-section` (+ `alt` for the lighter background), `div.container` (+ `narrow` for text), existing `header.section-header`, `span.section-tag`, `h2.section-title`, `em.text-accent` |
+| "En bref" | `div.en-bref > h2 + ul > li` |
+| Real numbers | `div.proof-bar > div.proof-item > span.proof-number + span.proof-label` |
+| Practical facts | `dl.facts > div.fact > dt + dd` (`<small>` inside `dd` for a detail) |
+| Pending information | `p.notice` |
+| Cards | `div.card-grid > a.card` or `div.card` (`h3`, `p`, `span.card-price`, `span.card-more`) |
+| Long text | `div.prose` (h2, h3, p, ul, ol, links), `p.updated` with a `<time>`, `a.text-link` outside prose |
+| Tables | `div.table-wrap > table.data-table` with `caption`, `thead`, `th scope` |
+| FAQ | `div.faq > details.faq-item > summary > h3` + `div.faq-answer`. Works without JavaScript; the text must match the FAQPage schema word for word |
+| Internal links | `nav.related-links > a` |
+| Closing call to action | `section.cta-band` |
+| Instagram grid | `div.insta-grid > a > img` (square, self-hosted images) |
+| Buttons | existing `a.btn.btn-primary`, `a.btn.btn-outline`, `btn-large`, `btn-small` |
+| Home sections | all existing classes of `index.html` still work (`#hero`, `.services-grid`, `.split-section`, `.pricing-tier`, …) |
+
+Motion: `animate-on-scroll`, `animate-slide-left`, `animate-slide-right`, `animate-scale` reveal a block on scroll.
+They are only hidden when JavaScript runs and the visitor accepts motion, so content is never lost.
+Do not put them on the H1 or on anything in the first screen.
+
+## Images
+
+Everything is in `/assets/images/`. Photos exist as AVIF and WebP in several widths plus one light JPEG
+fallback. Always write `width` and `height` (the fallback's size below) and `loading="lazy"`, except the first
+image of the page (`loading="eager" fetchpriority="high"`).
+
+```html
+<picture>
+    <source type="image/avif" srcset="/assets/images/coaching-gym-480.avif 480w, /assets/images/coaching-gym-800.avif 800w, /assets/images/coaching-gym-1200.avif 1200w" sizes="(max-width: 768px) 90vw, 600px">
+    <source type="image/webp" srcset="/assets/images/coaching-gym-480.webp 480w, /assets/images/coaching-gym-800.webp 800w, /assets/images/coaching-gym-1200.webp 1200w" sizes="(max-width: 768px) 90vw, 600px">
+    <img src="/assets/images/coaching-gym.jpg" alt="…" width="1200" height="983" loading="lazy" decoding="async">
+</picture>
+```
+
+| Photo (`/assets/images/<name>-<width>.avif|webp`, fallback `<name>.jpg`) | Widths | Fallback size |
+|---|---|---|
+| `hero-yohan` | 480, 800, 1200 | 1200×1398 |
+| `coaching-gym` | 480, 800, 1200 | 1200×983 |
+| `coaching-trx` | 480, 800, 1200 | 1200×1901 |
+| `consultation` | 480, 800, 1066 | 1066×976 |
+| `consultation-2` | 480, 800, 1066 | 1066×730 |
+| `group-indoor` | 480, 800, 1200 | 1200×779 |
+| `group-outdoor` | 480, 800, 1200 | 1200×779 |
+| `hyrox-bootcamp` | 480, 800, 1200 | 1200×812 |
+| `spartan-race` | 480, 800, 1167 | 1167×1410 |
+| `banner-dual` | 480, 800, 1200 | 1200×408 |
+| `app-phone` | 480, 800, 1200 | 1200×572 |
+| `blog/hyrox-coach` | 480, 800, 1200 | 1200×1600 |
+| `blog/hyrox-finish` | 480, 799 | 799×1200 |
+| `blog/hyrox-podium` | 480, 800, 1200 | 1200×1600 |
+| `blog/hyrox-victory` | 480, 800 | 800×1200 |
+
+What the photos show (do not caption beyond this): `hero-yohan` studio portrait of Yohan; `coaching-gym`,
+`coaching-trx` one-to-one coaching in a gym; `consultation`, `consultation-2` Yohan with a client at a laptop;
+`group-indoor`, `group-outdoor` group photos (taken abroad, not in Toulouse); `spartan-race` Yohan at an obstacle
+race finish; `banner-dual` wide dark banner; `app-phone` phone showing the coaching app; `blog/hyrox-*` HYROX
+event photos. The captions "HYROX Nice" and "Toronto podium" are not confirmed: do not write them.
+
+Other files: `logo-yffacademy-nav.png` (+ `.webp`, the menu logo, never replaced), `logo-yff-full.png|webp` (551×175),
+`logo-yff-new.png|webp` (640×177, schema logo), `logo-yff-academy.jpg|webp` (200×200), `logo-paris-descartes.jpg|webp`
+(360×130), `logo-crossfit.jpg|webp` (360×132), `icon-{anatomy,badge,health,muscle,quality,savings,strength,weightloss}.png|webp`
+(112×112), `og-yff-coaching.jpg` (1200×630). There is no HYROX or F45 logo, on purpose.
+Icons and favicons: `/favicon.ico`, `/assets/icons/*`. Font: `/assets/fonts/montserrat-latin-var.woff2` (weights 300–900).
+
+Originals of every image, the removed root files and the old `js/i18n.js` (English and French texts of the old
+home page; also `git show adfbebc:js/i18n.js`) are in `~/Documents/Perso/YFF-sauvegarde-site/`.
+
+## Before the site goes live
+
+The root-absolute paths need the site at the root of its domain. Under the old GitHub address (project sub-folder)
+styles and images would not load: push `main` only together with the custom domain (`CNAME`).

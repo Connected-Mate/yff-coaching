@@ -1,22 +1,16 @@
 {
-    "name": "YFF Coaching - Coach HYROX Toulouse",
+    "name": "YFF Coaching – Coach HYROX Toulouse",
     "short_name": "YFF Coaching",
-    "description": "Coach HYROX certifié à Toulouse - Yohan Plier",
-    "start_url": "/yff-coaching/",
+    "description": "Yohan Plier, coach HYROX et coach sportif à Toulouse.",
+    "start_url": "/",
+    "scope": "/",
     "display": "standalone",
     "background_color": "#0a0a0a",
-    "theme_color": "#e63019",
+    "theme_color": "#0a0a0a",
     "lang": "fr",
     "icons": [
-        {
-            "src": "assets/images/logo-yff-small.png",
-            "sizes": "192x192",
-            "type": "image/png"
-        },
-        {
-            "src": "assets/images/logo-yff-new.png",
-            "sizes": "512x512",
-            "type": "image/png"
-        }
+        { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "/assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
     ]
 }
