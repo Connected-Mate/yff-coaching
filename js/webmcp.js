@@ -26,7 +26,7 @@
     var WA_NUMBER = '33750355310';
     var WHATSAPP = '+33 7 50 35 53 10';
     var EMAIL = 'yff.coaching@gmail.com';
-    // TODO-ALEX: Yohan's personal phone number differs from the WhatsApp number (06/12); add it here once given.
+    var PHONE = WHATSAPP; // same number for WhatsApp and calls (Yohan, 06/12/2026)
     var INSTAGRAM = 'https://www.instagram.com/yofirefit';
 
     // TODO-ALEX: (optional) WebMCP origin-trial token for https://www.yffcoaching.com.
@@ -45,7 +45,7 @@
                 works_at: {
                     name: 'F45 Training Balma-Gramont',
                     address: '19 avenue Prat Gimont, 31130 Balma',
-                    note: 'Yohan y coache des cours collectifs. C’est son lieu de travail, pas sa salle. YFF Coaching est indépendant de F45 Training. F45 est une marque de F45 Training.',
+                    note: 'Yohan y encadre des cours collectifs. C’est son lieu de travail, pas sa salle. YFF Coaching est indépendant de F45 Training. F45 est une marque de F45 Training.',
                     page: SITE + '/coach-f45-balma-gramont/'
                 },
                 credentials: [
@@ -71,6 +71,7 @@
                 languages: ['français', 'anglais'],
                 availability: 'Sur rendez-vous',
                 whatsapp: WHATSAPP,
+                phone: PHONE,
                 email: EMAIL,
                 instagram: INSTAGRAM,
                 website: SITE + '/'
@@ -157,6 +158,7 @@
                 languages: ['French', 'English'],
                 availability: 'By appointment',
                 whatsapp: WHATSAPP,
+                phone: PHONE,
                 email: EMAIL,
                 instagram: INSTAGRAM,
                 website: SITE + '/en/'
@@ -245,6 +247,7 @@
             prefilled_message: text,
             subject: subject,
             whatsapp_number: WHATSAPP,
+            phone_number: PHONE,
             email: EMAIL,
             email_url: 'mailto:' + EMAIL,
             instagram: INSTAGRAM,

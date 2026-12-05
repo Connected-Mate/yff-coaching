@@ -41,7 +41,7 @@ Consequence: preview from the repo root (`python3 -m http.server <port> --bind 1
 | `{{OG_TYPE}}` | head | `website`, or `article` for blog posts and the 2027 guide |
 | `{{OG_LOCALE}}` | head | `fr_FR` or `en_GB` |
 | `{{LANG_SWITCH_URL}}` | header | The twin page in the other language. No twin → the other language's home (`/en/` from a French page, `/` from an English page) |
-| `{{WA_TEXT}}` | header ×1, footer ×3 | URL-encoded WhatsApp opening line naming the page, e.g. `Bonjour%20Yohan%2C%20je%20viens%20du%20site%20YFF%20%28Running%20Club%20du%20lundi%29`. Use the same value in your page's own WhatsApp buttons. |
+| `{{WA_TEXT}}` | header ×1, footer ×4 | URL-encoded WhatsApp opening line naming the page. FR: `Bonjour Yohan, je te contacte depuis la page « <page> » du site YFF Coaching.` (non-breaking spaces inside « »); EN: `Hello Yohan, I’m messaging you from the “<page>” page of the YFF Coaching website.` Encode with `encodeURIComponent` / `urllib.parse.quote(text, safe='')`. Use the same value in your page's own WhatsApp buttons. |
 
 Also per page:
 
@@ -51,6 +51,13 @@ Also per page:
 - **`og:image:alt` on English pages:** translate it.
 - Leave the Umami line and `TODO-UMAMI-WEBSITE-ID` as they are: one search-and-replace will set the ID everywhere.
 - `js/analytics.js` is referenced by the head and is delivered by Agent G.
+
+## French typography (all FR text, alt, meta, JSON-LD)
+
+- A non-breaking space (U+00A0, typed as the character, not `&nbsp;`) before `:` `;` `?` `!` and inside `« »`.
+- Typographic apostrophe `’`, never `'`, in text and JSON-LD.
+- `1 000 m` with a narrow non-breaking space (U+202F); `315 €`, `100 %`, `8 km` with U+00A0.
+- FAQ text and the FAQPage JSON-LD must stay identical, spaces included: change both together.
 
 ## Breadcrumb (every page except the two home pages)
 
@@ -68,18 +75,28 @@ Visible, first thing inside the hero, plus a matching `BreadcrumbList` in the pa
 ## Contact buttons
 
 Every call to action is a real link. A link with class `open-contact` opens the contact chooser (WhatsApp /
-Instagram / phone, part of the footer) when JavaScript runs, and goes straight to WhatsApp when it does not:
+Instagram / e-mail / call, part of the footer) when JavaScript runs, and goes straight to WhatsApp when it does not:
 
 ```html
 <a href="https://wa.me/33750355310?text={{WA_TEXT}}" class="btn btn-primary open-contact" data-book rel="noopener">Réserver une séance</a>
 ```
 
-Never `href="#"`, never a `+` in the wa.me number. Phone: `<a href="tel:+33750355310">+33 7 50 35 53 10</a>`.
+Never `href="#"`, never a `+` in the wa.me number.
+
+**WhatsApp mode (06/12/2026).** WhatsApp is Yohan's main contact, and WhatsApp and phone are the **same number**
+(+33 7 50 35 53 10). There is no other phone number anywhere on the site. The menu button goes straight to WhatsApp
+(no chooser). Every closing call to action has a primary `Écrire sur WhatsApp` / `Message me on WhatsApp` button and,
+right under its buttons, the contact line (shown with non-breaking spaces in the number):
+
+```html
+<p class="contact-line"><span>WhatsApp / téléphone : <a href="tel:+33750355310">07 50 35 53 10</a></span><a href="mailto:yff.coaching@gmail.com">yff.coaching@gmail.com</a><a href="https://www.instagram.com/yofirefit" target="_blank" rel="noopener noreferrer">Instagram @yofirefit</a></p>
+<!-- EN: WhatsApp / phone: <a href="tel:+33750355310">+33 7 50 35 53 10</a> -->
+```
 
 ## Footer rules
 
 - The `<address class="footer-nap">` block is the name / address / phone block. It must stay **byte-identical**
-  on every page, FR and EN. The street is a home address and is never published (Q1 answered): "31400 Toulouse" only.
+  on every page of the same language (FR: `WhatsApp / téléphone : 07 50 35 53 10`, EN: `WhatsApp / phone: +33 7 50 35 53 10`). The street is a home address and is never published (Q1 answered): "31400 Toulouse" only.
 - The F45 independence line is in the footer of every page; do not remove it.
 - The footer also carries the lightbox and the contact chooser: one copy per page, never two.
 
@@ -98,7 +115,7 @@ Never `href="#"`, never a `+` in the wa.me number. Phone: `<a href="tel:+3375035
 | Tables | `div.table-wrap > table.data-table` with `caption`, `thead`, `th scope` |
 | FAQ | `div.faq > details.faq-item > summary > h3` + `div.faq-answer`. Works without JavaScript; the text must match the FAQPage schema word for word |
 | Internal links | `nav.related-links > a` |
-| Closing call to action | `section.cta-band` |
+| Closing call to action | `section.cta-band` (WhatsApp button + `p.contact-line`) |
 | Instagram grid | `div.insta-grid > a > img` (square, self-hosted images) |
 | Buttons | existing `a.btn.btn-primary`, `a.btn.btn-outline`, `btn-large`, `btn-small` |
 | Home sections | all existing classes of `index.html` still work (`#hero`, `.services-grid`, `.split-section`, `.pricing-tier`, …) |
