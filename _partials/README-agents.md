@@ -45,7 +45,7 @@ a plain JSON object.
 | Tool | Returns |
 |---|---|
 | `get_coach_info` | Name, role, Toulouse 31400, areas served, qualifications, "20+ courses HYROX avec ses athlètes", the F45 studio as workplace with the independence line, languages, links |
-| `get_services_and_prices` | The services with their page and price (250 € / 3 months, 485 € / 6 months for the online programme; "on request" otherwise), HYROX Toulouse 2027 dates |
+| `get_services_and_prices` | The services with their page and price, as published on the pages: online programme 250 € / 3 months and 485 € / 6 months; online HYROX coaching 110 € trial month, 315 € / 3 months, 595 € / 6 months; "on request" otherwise. Plus the HYROX Toulouse 2027 dates |
 | `get_running_club` | Every Monday, Toulouse Est / Balma, how to join. Time, place and price say "shared over WhatsApp or Instagram" until Q2 is answered |
 | `get_contact_link` | A `wa.me` link with a pre-filled line (`subject`: general, hyrox, running_club, personal_training, online_coaching; optional `message`, cut at 300 characters), phone, Instagram, `sent: false` |
 
@@ -54,6 +54,7 @@ presses Send.
 
 ## Rules when editing
 
+- The `_partials/head.html` block already carries the line, so a new page built from it gets the tools.
 - One fact sheet, three copies: `FACTS` in `js/webmcp.js`, `/llms.txt`, `/llms-full.txt`. Change all three together.
 - Only facts that are visible on the site. Never the home street address, never an invented time, price, result
   or review. Unknown = "on request" / "shared over WhatsApp".

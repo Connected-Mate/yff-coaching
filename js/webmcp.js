@@ -70,8 +70,13 @@
                     },
                     {
                         name: 'Coach HYROX en ligne',
-                        description: 'Programme HYROX sur-mesure suivi à distance.',
-                        price: 'Sur demande',
+                        description: 'Programme spécifique HYROX suivi à distance, avec analyse de course et plan de course.',
+                        price: '315 € les 3 mois, 595 € les 6 mois (mois de test : 110 €)',
+                        prices: [
+                            { duration: '1 mois (test)', amount: 110 },
+                            { duration: '3 mois', amount: 315 },
+                            { duration: '6 mois', amount: 595 }
+                        ],
                         page: SITE + '/coach-hyrox-en-ligne/'
                     },
                     {
@@ -86,7 +91,7 @@
                     },
                     {
                         name: 'Coaching personnel à Toulouse',
-                        description: 'Coaching individuel sur-mesure à Toulouse Est et Balma, en français ou en anglais.',
+                        description: 'Coaching individuel sur-mesure à domicile, en extérieur ou en salle, à Toulouse Est, Balma, Montaudran et la Côte Pavée, en français ou en anglais.',
                         price: 'Sur demande',
                         page: SITE + '/coach-sportif-toulouse/'
                     },
@@ -164,8 +169,13 @@
                     },
                     {
                         name: 'Online HYROX coach',
-                        description: 'Tailored HYROX programme followed remotely.',
-                        price: 'On request',
+                        description: 'HYROX-specific programme followed remotely, with race analysis and a race plan.',
+                        price: '€315 for 3 months, €595 for 6 months (1-month trial: €110)',
+                        prices: [
+                            { duration: '1 month (trial)', amount: 110 },
+                            { duration: '3 months', amount: 315 },
+                            { duration: '6 months', amount: 595 }
+                        ],
                         page: SITE + '/coach-hyrox-en-ligne/'
                     },
                     {
@@ -180,7 +190,7 @@
                     },
                     {
                         name: 'Personal training in Toulouse',
-                        description: 'Tailored one-to-one coaching in East Toulouse and Balma, in English or French.',
+                        description: 'Tailored one-to-one coaching at home, outdoors or in a gym, in East Toulouse, Balma, Montaudran and Côte Pavée, in English or French.',
                         price: 'On request',
                         page: SITE + '/en/personal-trainer-toulouse/'
                     },
