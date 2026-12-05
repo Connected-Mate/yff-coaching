@@ -1,16 +1,21 @@
 /* TEAM */
-Founder & Head Coach: Yohan Plier
+Coach: Yohan Plier
+Business: YFF Coaching (Your Functional Fitness, #YFFACADEMY)
 Location: Toulouse, France
 Instagram: @yofirefit
+Contact: +33 7 50 35 53 10 (WhatsApp)
+
+/* QUALIFICATIONS */
+Licence STAPS - Universite Paris Descartes
+CrossFit Level 1
+HYROX certified coach
+HYROX ambassador Canada/USA 2024/25 and 2025/26
 
 /* SITE */
-Last update: 2026/04/14
-Language: French / English
-Doctype: HTML5
-Standards: HTML5, CSS3, JavaScript, Schema.org
-
-/* CERTIFICATIONS */
-- Licence STAPS - Université Paris Descartes
-- CrossFit Level 1 Trainer
-- HYROX Certified Coach
-- HYROX Ambassador Canada/USA 2024/25 & 25/26
+URL: https://www.yffcoaching.com
+Last update: 2026/12/05
+Languages: French, English
+Standards: HTML5, CSS3, Schema.org JSON-LD
+Components: static HTML on GitHub Pages, self-hosted Montserrat, no cookies
+Audience measurement: Umami (cookieless)
+AI summary: https://www.yffcoaching.com/llms.txt

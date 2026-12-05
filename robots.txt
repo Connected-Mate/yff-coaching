@@ -1,29 +1,37 @@
-# robots.txt — YFF Coaching
-# https://connected-mate.github.io/yff-coaching/
+# robots.txt - YFF Coaching (Yohan Plier, coach HYROX a Toulouse)
+# https://www.yffcoaching.com/
+# Everything is open: search engines and AI assistants are welcome.
 
 User-agent: *
 Allow: /
-Disallow: /blog/drafts/
 
-# Block AI training crawlers except those we want
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI search and assistants
 User-agent: GPTBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
-# Googlebot — full access
-User-agent: Googlebot
+User-agent: PerplexityBot
 Allow: /
 
-User-agent: Googlebot-Image
+User-agent: Google-Extended
 Allow: /
 
-# Bingbot
-User-agent: Bingbot
+User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://connected-mate.github.io/yff-coaching/sitemap.xml
+Sitemap: https://www.yffcoaching.com/sitemap.xml
