@@ -4405,3 +4405,37 @@ a.card:hover,
     font-weight: 700;
     text-decoration-color: var(--accent);
 }
+
+/* Footer with three link groups (FR pages, 06/12/2026: coaching, HYROX guide, other pages) */
+.footer-content.footer-4.footer-5 {
+    grid-template-columns: 1.3fr 1fr 1fr 1fr 1.2fr;
+    gap: 40px;
+}
+
+@media (max-width: 1024px) {
+    .footer-content.footer-4.footer-5 {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-content.footer-4.footer-5 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Home: list of the other HYROX guides next to the guide card */
+.blog-coming-soon-inner .guide-links {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+}
+
+.blog-coming-soon-inner .guide-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}

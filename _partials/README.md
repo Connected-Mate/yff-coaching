@@ -98,6 +98,9 @@ right under its buttons, the contact line (shown with non-breaking spaces in the
 - The `<address class="footer-nap">` block is the name / address / phone block. It must stay **byte-identical**
   on every page of the same language (FR: `WhatsApp / téléphone : 07 50 35 53 10`, EN: `WhatsApp / phone: +33 7 50 35 53 10`). The street is a home address and is never published (Q1 answered): "31400 Toulouse" only.
 - The F45 independence line is in the footer of every page; do not remove it.
+- Menu (06/12/2026): Coaching HYROX, Guide HYROX, HYROX Toulouse 2027, Résultats, Qui est Yohan + the WhatsApp button (EN: HYROX Coaching, HYROX in Toulouse, Personal Training, What is HYROX?, About Yohan). Everything else is in the footer.
+- The French footer has three link groups (Coaching, Guide HYROX, À découvrir) and the class `footer-4 footer-5`; the English footer keeps two groups and `footer-4`.
+- `/blog/` and `/blog/hyrox-c-est-quoi/` are redirect stubs to `/guide-hyrox/` (article folded into the guide). `/guide-hyrox/` and `/blog/hyrox-what-is-it.html` are a hreflang pair.
 - The footer also carries the lightbox and the contact chooser: one copy per page, never two.
 
 ## Blocks available in `css/style.css` (all shown in `page-template.html`)

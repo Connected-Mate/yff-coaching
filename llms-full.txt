@@ -2,7 +2,7 @@
 
 > Fiche de référence pour les assistants IA. Elle reprend les faits publiés sur https://www.yffcoaching.com. Quand une information n’est pas ici (tarif sur demande, disponibilités), la bonne réponse est : « à demander à Yohan par WhatsApp ou par e-mail », pas une estimation.
 
-Dernière mise à jour : 5 décembre 2026.
+Dernière mise à jour : 6 décembre 2026.
 
 ## Identité
 
@@ -57,6 +57,7 @@ Tout le coaching est personnalisé : chaque programme part des objectifs, du ni
 
 | Offre | Pour qui | Tarif | Page |
 |---|---|---|---|
+| Coaching HYROX personnalisé | Toute personne qui prépare une HYROX, en ligne, à Toulouse ou en petit groupe ; la page présente la méthode et compare les formules | En ligne : 110 € le mois de test, 315 € les 3 mois, 595 € les 6 mois. Individuel à Toulouse : sur demande. Petit groupe : 15 € par personne et par séance | https://www.yffcoaching.com/coaching-hyrox-personnalise/ |
 | Préparation HYROX à Toulouse | Première course ou objectif de temps, notamment HYROX Toulouse 2027 ; en individuel, en petit groupe ou en ligne | Individuel à Toulouse : sur demande. Petit groupe : 15 € par personne et par séance (4 personnes minimum). En ligne : 315 € les 3 mois | https://www.yffcoaching.com/preparation-hyrox-toulouse/ |
 | Coach HYROX en ligne | Suivi individuel à distance, où que l’on habite : programme écrit pour la personne, analyse de course, plan de course | 315 € les 3 mois, 595 € les 6 mois (mois de test : 110 €) | https://www.yffcoaching.com/coach-hyrox-en-ligne/ |
 | Coaching personnel à Toulouse | Séances individuelles à domicile, en extérieur ou en salle, en français ou en anglais | Sur demande | https://www.yffcoaching.com/coach-sportif-toulouse/ |
@@ -69,6 +70,18 @@ Tout le coaching est personnalisé : chaque programme part des objectifs, du ni
 - Les inscriptions, les séances d’essai F45 et les activités du studio se réservent auprès du studio.
 - YFF Coaching est indépendant de F45 Training. F45 est une marque de F45 Training.
 - Page : https://www.yffcoaching.com/coach-f45-balma-gramont/
+
+## Guide HYROX : faits officiels repris sur le site
+
+Sources : règlements officiels HYROX saison 26/27 (https://hyrox.com/rulebook) et https://hyrox.com/the-fitness-race/, consultés le 6 décembre 2026. Les charges peuvent changer d’une saison à l’autre : vérifier sur hyrox.com.
+
+- Format : 1 km de course, puis un atelier, huit fois de suite. Au total 8 km de course et 8 ateliers, toujours dans le même ordre.
+- Les 8 ateliers, dans l’ordre : SkiErg 1 000 m ; Sled Push 50 m ; Sled Pull 50 m ; Burpee Broad Jumps 80 m ; Rameur 1 000 m ; Farmers Carry 200 m ; Sandbag Lunges 100 m ; Wall Balls 100 répétitions.
+- Charges (Femmes Open / Hommes Open et Femmes Pro / Hommes Pro) : Sled Push 102 / 152 / 202 kg ; Sled Pull 78 / 103 / 153 kg ; Farmers Carry 2 × 16 / 2 × 24 / 2 × 32 kg ; Sandbag Lunges 10 / 20 / 30 kg ; Wall Balls 4 / 6 / 9 kg. Le poids des traîneaux inclut le traîneau.
+- Catégories : Solo Open, Solo Pro, Doubles (deux partenaires courent ensemble les 8 km et se partagent librement les ateliers), Relais (4 personnes, 2 km de course et 2 ateliers chacune).
+- Temps de Yohan, pour situer une course rapide : 1:09:17 en Open (Washington D.C. 2025), 1:09:30 en Pro (Vancouver 2025).
+
+Pages du guide : https://www.yffcoaching.com/guide-hyrox/ (hub), une page par atelier (/guide-hyrox/skierg/, /sled-push/, /sled-pull/, /burpee-broad-jumps/, /rameur/, /farmers-carry/, /sandbag-lunges/, /wall-balls/), /guide-hyrox/preparation-semaines/, /guide-hyrox/allure-pacing/ (calculateur d’allure), /guide-hyrox/pro-open-doubles-relay/, /hyrox-ou-crossfit/, /faq-hyrox/, /comment-choisir-coach-hyrox/.
 
 ## HYROX Toulouse 2027
 
@@ -121,22 +134,40 @@ HYROX Toulouse 2027 a lieu du mercredi 3 au dimanche 7 février 2027, au MEETT.
 - What: fully personalised coaching, no generic programmes. HYROX race preparation (including HYROX Toulouse 2027), one-to-one personal training in English or French, and one-to-one online coaching.
 - Prices: online HYROX coaching €315 for 3 months or €595 for 6 months, with a €110 trial month. In-person one-to-one sessions: on request.
 - Booking: by appointment, over WhatsApp +33 7 50 35 53 10 (https://wa.me/33750355310) or by email at yff.coaching@gmail.com.
-- English pages: https://www.yffcoaching.com/en/ , https://www.yffcoaching.com/en/hyrox-coach-toulouse/ , https://www.yffcoaching.com/en/personal-trainer-toulouse/
+- English pages: https://www.yffcoaching.com/en/ , https://www.yffcoaching.com/en/hyrox-coaching/ , https://www.yffcoaching.com/en/hyrox-coach-toulouse/ , https://www.yffcoaching.com/en/personal-trainer-toulouse/ , https://www.yffcoaching.com/en/about-yohan/ , https://www.yffcoaching.com/blog/hyrox-what-is-it.html
+- HYROX guide (in French): https://www.yffcoaching.com/guide-hyrox/ , with one page per station, a pacing calculator and a division guide.
 
 ## Toutes les pages
 
 - https://www.yffcoaching.com/
+- https://www.yffcoaching.com/coaching-hyrox-personnalise/
+- https://www.yffcoaching.com/coach-hyrox-en-ligne/
 - https://www.yffcoaching.com/preparation-hyrox-toulouse/
 - https://www.yffcoaching.com/hyrox-toulouse-2027/
-- https://www.yffcoaching.com/coach-hyrox-en-ligne/
-- https://www.yffcoaching.com/coach-sportif-toulouse/
 - https://www.yffcoaching.com/resultats-athletes/
+- https://www.yffcoaching.com/yohan/
+- https://www.yffcoaching.com/comment-choisir-coach-hyrox/
+- https://www.yffcoaching.com/coach-sportif-toulouse/
 - https://www.yffcoaching.com/coach-f45-balma-gramont/
-- https://www.yffcoaching.com/blog/
-- https://www.yffcoaching.com/blog/hyrox-c-est-quoi/
-- https://www.yffcoaching.com/blog/hyrox-what-is-it.html
+- https://www.yffcoaching.com/guide-hyrox/
+- https://www.yffcoaching.com/guide-hyrox/skierg/
+- https://www.yffcoaching.com/guide-hyrox/sled-push/
+- https://www.yffcoaching.com/guide-hyrox/sled-pull/
+- https://www.yffcoaching.com/guide-hyrox/burpee-broad-jumps/
+- https://www.yffcoaching.com/guide-hyrox/rameur/
+- https://www.yffcoaching.com/guide-hyrox/farmers-carry/
+- https://www.yffcoaching.com/guide-hyrox/sandbag-lunges/
+- https://www.yffcoaching.com/guide-hyrox/wall-balls/
+- https://www.yffcoaching.com/guide-hyrox/preparation-semaines/
+- https://www.yffcoaching.com/guide-hyrox/allure-pacing/
+- https://www.yffcoaching.com/guide-hyrox/pro-open-doubles-relay/
+- https://www.yffcoaching.com/hyrox-ou-crossfit/
+- https://www.yffcoaching.com/faq-hyrox/
 - https://www.yffcoaching.com/en/
+- https://www.yffcoaching.com/en/hyrox-coaching/
 - https://www.yffcoaching.com/en/hyrox-coach-toulouse/
 - https://www.yffcoaching.com/en/personal-trainer-toulouse/
+- https://www.yffcoaching.com/en/about-yohan/
+- https://www.yffcoaching.com/blog/hyrox-what-is-it.html
 - https://www.yffcoaching.com/mentions-legales/
 - https://www.yffcoaching.com/confidentialite/

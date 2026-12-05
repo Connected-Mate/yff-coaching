@@ -3,86 +3,166 @@
     <!-- lastmod = date the page content last changed. Change it only when the page itself changes. -->
     <url>
         <loc>https://www.yffcoaching.com/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-06</lastmod>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/"/>
     </url>
     <url>
         <loc>https://www.yffcoaching.com/en/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-06</lastmod>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/"/>
     </url>
     <url>
-        <loc>https://www.yffcoaching.com/preparation-hyrox-toulouse/</loc>
-        <lastmod>2026-12-05</lastmod>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/preparation-hyrox-toulouse/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/hyrox-coach-toulouse/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/preparation-hyrox-toulouse/"/>
-    </url>
-    <url>
-        <loc>https://www.yffcoaching.com/en/hyrox-coach-toulouse/</loc>
-        <lastmod>2026-12-05</lastmod>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/preparation-hyrox-toulouse/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/hyrox-coach-toulouse/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/preparation-hyrox-toulouse/"/>
-    </url>
-    <url>
-        <loc>https://www.yffcoaching.com/hyrox-toulouse-2027/</loc>
-        <lastmod>2026-12-05</lastmod>
-    </url>
-    <url>
-        <loc>https://www.yffcoaching.com/coach-hyrox-en-ligne/</loc>
-        <lastmod>2026-12-05</lastmod>
-    </url>
-    <url>
-        <loc>https://www.yffcoaching.com/coach-sportif-toulouse/</loc>
-        <lastmod>2026-12-05</lastmod>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/coach-sportif-toulouse/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/personal-trainer-toulouse/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/coach-sportif-toulouse/"/>
-    </url>
-    <url>
-        <loc>https://www.yffcoaching.com/en/personal-trainer-toulouse/</loc>
-        <lastmod>2026-12-05</lastmod>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/coach-sportif-toulouse/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/personal-trainer-toulouse/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/coach-sportif-toulouse/"/>
-    </url>
-    <url>
-        <loc>https://www.yffcoaching.com/resultats-athletes/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <loc>https://www.yffcoaching.com/blog/hyrox-what-is-it.html</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/guide-hyrox/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/blog/hyrox-what-is-it.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/guide-hyrox/"/>
     </url>
     <url>
         <loc>https://www.yffcoaching.com/coach-f45-balma-gramont/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-06</lastmod>
     </url>
     <url>
-        <loc>https://www.yffcoaching.com/blog/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <loc>https://www.yffcoaching.com/coach-hyrox-en-ligne/</loc>
+        <lastmod>2026-12-06</lastmod>
     </url>
     <url>
-        <loc>https://www.yffcoaching.com/blog/hyrox-c-est-quoi/</loc>
-        <lastmod>2026-12-05</lastmod>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/blog/hyrox-c-est-quoi/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/blog/hyrox-what-is-it.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/blog/hyrox-c-est-quoi/"/>
+        <loc>https://www.yffcoaching.com/coach-sportif-toulouse/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/coach-sportif-toulouse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/personal-trainer-toulouse/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/coach-sportif-toulouse/"/>
     </url>
     <url>
-        <loc>https://www.yffcoaching.com/blog/hyrox-what-is-it.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/blog/hyrox-c-est-quoi/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/blog/hyrox-what-is-it.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/blog/hyrox-c-est-quoi/"/>
+        <loc>https://www.yffcoaching.com/coaching-hyrox-personnalise/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/coaching-hyrox-personnalise/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/hyrox-coaching/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/coaching-hyrox-personnalise/"/>
     </url>
     <url>
-        <loc>https://www.yffcoaching.com/mentions-legales/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <loc>https://www.yffcoaching.com/comment-choisir-coach-hyrox/</loc>
+        <lastmod>2026-12-06</lastmod>
     </url>
     <url>
         <loc>https://www.yffcoaching.com/confidentialite/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/en/about-yohan/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/yohan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/about-yohan/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/yohan/"/>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/en/hyrox-coach-toulouse/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/preparation-hyrox-toulouse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/hyrox-coach-toulouse/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/preparation-hyrox-toulouse/"/>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/en/hyrox-coaching/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/coaching-hyrox-personnalise/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/hyrox-coaching/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/coaching-hyrox-personnalise/"/>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/en/personal-trainer-toulouse/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/coach-sportif-toulouse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/personal-trainer-toulouse/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/coach-sportif-toulouse/"/>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/faq-hyrox/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/guide-hyrox/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/blog/hyrox-what-is-it.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/guide-hyrox/"/>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/allure-pacing/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/burpee-broad-jumps/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/farmers-carry/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/preparation-semaines/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/pro-open-doubles-relay/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/rameur/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/sandbag-lunges/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/skierg/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/sled-pull/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/sled-push/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/guide-hyrox/wall-balls/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/hyrox-ou-crossfit/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/hyrox-toulouse-2027/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/mentions-legales/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/preparation-hyrox-toulouse/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/preparation-hyrox-toulouse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/hyrox-coach-toulouse/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/preparation-hyrox-toulouse/"/>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/resultats-athletes/</loc>
+        <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/yohan/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/yohan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/about-yohan/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/yohan/"/>
     </url>
 </urlset>

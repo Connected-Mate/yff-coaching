@@ -57,6 +57,7 @@
                 ],
                 track_record: ['20+ courses HYROX réalisées en tant qu’athlète', '100+ athlètes accompagnés sur des courses HYROX'],
                 own_race_results: SITE + '/resultats-athletes/',
+                profile_page: SITE + '/yohan/',
                 own_races_checked: '2026-12-05',
                 own_races: [
                     { race: 'HYROX Paris 2023', format: 'Double hommes', time: '1:13:11', url: 'https://results.hyrox.com/season-6/?content=detail&fpid=list&pid=list&idp=JGDMS4JI89CD7&lang=EN_CAP&event=HD_JGDMS4JI579' },
@@ -80,6 +81,7 @@
                 currency: 'EUR',
                 booking: 'Sur rendez-vous, par WhatsApp ou par e-mail (voir get_contact_link).',
                 approach: 'Uniquement du coaching personnalisé : pas de programme générique.',
+                overview_page: SITE + '/coaching-hyrox-personnalise/',
                 services: [
                     {
                         name: 'Préparation HYROX à Toulouse',
@@ -111,6 +113,17 @@
                     venue: 'MEETT, Toulouse',
                     source: 'https://hyrox.com/event/hyrox-toulouse/',
                     guide: SITE + '/hyrox-toulouse-2027/'
+                },
+                hyrox_guide: {
+                    page: SITE + '/guide-hyrox/',
+                    format: '1 km de course puis un atelier, huit fois : 8 km de course et 8 ateliers, toujours dans le même ordre.',
+                    stations: ['SkiErg 1 000 m', 'Sled Push 50 m', 'Sled Pull 50 m', 'Burpee Broad Jumps 80 m', 'Rameur 1 000 m', 'Farmers Carry 200 m', 'Sandbag Lunges 100 m', 'Wall Balls 100 répétitions'],
+                    divisions_page: SITE + '/guide-hyrox/pro-open-doubles-relay/',
+                    preparation_page: SITE + '/guide-hyrox/preparation-semaines/',
+                    pacing_calculator: SITE + '/guide-hyrox/allure-pacing/',
+                    faq: SITE + '/faq-hyrox/',
+                    sources: ['https://hyrox.com/the-fitness-race/', 'https://hyrox.com/rulebook'],
+                    checked: '2026-12-06'
                 }
             },
             subjects: {
@@ -144,6 +157,7 @@
                 ],
                 track_record: ['20+ HYROX races as an athlete', '100+ athletes coached through HYROX races'],
                 own_race_results: SITE + '/resultats-athletes/',
+                profile_page: SITE + '/en/about-yohan/',
                 own_races_checked: '2026-12-05',
                 own_races: [
                     { race: 'HYROX Paris 2023', format: 'Men’s Doubles', time: '1:13:11', url: 'https://results.hyrox.com/season-6/?content=detail&fpid=list&pid=list&idp=JGDMS4JI89CD7&lang=EN_CAP&event=HD_JGDMS4JI579' },
@@ -167,12 +181,13 @@
                 currency: 'EUR',
                 booking: 'By appointment, over WhatsApp or email (see get_contact_link).',
                 approach: 'Personalised coaching only: no generic programmes.',
+                overview_page: SITE + '/en/hyrox-coaching/',
                 services: [
                     {
                         name: 'HYROX preparation in Toulouse',
                         description: 'Personalised preparation for a HYROX race, including HYROX Toulouse 2027: one-to-one, small group or remote.',
                         price: 'One-to-one sessions in Toulouse: on request. Small group: €15 per person per session (4 people minimum). Online: €315 for 3 months.',
-                        page: SITE + '/preparation-hyrox-toulouse/'
+                        page: SITE + '/en/hyrox-coach-toulouse/'
                     },
                     {
                         name: 'Online HYROX coach',
@@ -183,7 +198,7 @@
                             { duration: '3 months', amount: 315 },
                             { duration: '6 months', amount: 595 }
                         ],
-                        page: SITE + '/coach-hyrox-en-ligne/'
+                        page: SITE + '/en/hyrox-coaching/'
                     },
                     {
                         name: 'Personal training in Toulouse',
@@ -198,6 +213,14 @@
                     venue: 'MEETT, Toulouse',
                     source: 'https://hyrox.com/event/hyrox-toulouse/',
                     guide: SITE + '/hyrox-toulouse-2027/'
+                },
+                hyrox_guide: {
+                    page: SITE + '/blog/hyrox-what-is-it.html',
+                    full_guide_in_french: SITE + '/guide-hyrox/',
+                    format: '1 km of running then one station, eight times: 8 km of running and 8 stations, always in the same order.',
+                    stations: ['SkiErg 1,000 m', 'Sled Push 50 m', 'Sled Pull 50 m', 'Burpee Broad Jumps 80 m', 'Row 1,000 m', 'Farmers Carry 200 m', 'Sandbag Lunges 100 m', 'Wall Balls 100 reps'],
+                    sources: ['https://hyrox.com/the-fitness-race/', 'https://hyrox.com/rulebook'],
+                    checked: '2026-12-06'
                 }
             },
             subjects: {
@@ -273,7 +296,7 @@
         },
         {
             name: 'get_services_and_prices',
-            description: 'Returns the YFF Coaching services (HYROX preparation, one-to-one online HYROX coaching, personal training in Toulouse), all personalised, with the published prices in euros and the page of each service. A price marked "on request" is not published: use get_contact_link to ask.',
+            description: 'Returns the YFF Coaching services (HYROX preparation, one-to-one online HYROX coaching, personal training in Toulouse), all personalised, with the published prices in euros and the page of each service, plus the HYROX race format and guide pages. A price marked "on request" is not published: use get_contact_link to ask.',
             inputSchema: { type: 'object', properties: { lang: LANG_PROP } },
             annotations: READ_ONLY,
             execute: function (input) { return copy(FACTS[pickLang(input)].services); }
