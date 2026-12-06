@@ -78,25 +78,23 @@ Every call to action is a real link. A link with class `open-contact` opens the 
 Instagram / e-mail / call, part of the footer) when JavaScript runs, and goes straight to WhatsApp when it does not:
 
 ```html
-<a href="https://wa.me/33750355310?text={{WA_TEXT}}" class="btn btn-primary open-contact" data-book rel="noopener">Réserver une séance</a>
+<a href="https://wa.me/33623887831?text={{WA_TEXT}}" class="btn btn-primary" data-book rel="noopener">Réserver une séance</a>
 ```
 
 Never `href="#"`, never a `+` in the wa.me number.
 
-**WhatsApp mode (06/12/2026).** WhatsApp is Yohan's main contact, and WhatsApp and phone are the **same number**
-(+33 7 50 35 53 10). There is no other phone number anywhere on the site. The menu button goes straight to WhatsApp
+**WhatsApp mode (07/12/2026).** WhatsApp (https://wa.me/33623887831) is Yohan's main contact. **No phone number is ever shown**: no digits on the page, no `tel:` link, no `telephone` in JSON-LD. The menu button goes straight to WhatsApp
 (no chooser). Every closing call to action has a primary `Écrire sur WhatsApp` / `Message me on WhatsApp` button and,
-right under its buttons, the contact line (shown with non-breaking spaces in the number):
+right under its buttons, the contact line:
 
 ```html
-<p class="contact-line"><span>WhatsApp / téléphone : <a href="tel:+33750355310">07 50 35 53 10</a></span><a href="mailto:yff.coaching@gmail.com">yff.coaching@gmail.com</a><a href="https://www.instagram.com/yofirefit" target="_blank" rel="noopener noreferrer">Instagram @yofirefit</a></p>
-<!-- EN: WhatsApp / phone: <a href="tel:+33750355310">+33 7 50 35 53 10</a> -->
+<p class="contact-line"><a href="https://wa.me/33623887831?text=…">[WhatsApp icon] WhatsApp</a><a href="https://www.instagram.com/yofirefit/">[Instagram icon] @yofirefit</a><a href="mailto:yff.coaching@gmail.com">[mail icon] yff.coaching@gmail.com</a></p>
 ```
 
 ## Footer rules
 
-- The `<address class="footer-nap">` block is the name / address / phone block. It must stay **byte-identical**
-  on every page of the same language (FR: `WhatsApp / téléphone : 07 50 35 53 10`, EN: `WhatsApp / phone: +33 7 50 35 53 10`). The street is a home address and is never published (Q1 answered): "31400 Toulouse" only.
+- The `<address class="footer-nap">` block is the name / address block (no phone). It must stay **byte-identical**
+  on every page of the same language. The street is a home address and is never published (Q1 answered): "31400 Toulouse" only.
 - The F45 independence line is in the footer of every page; do not remove it.
 - Menu (06/12/2026): Coaching HYROX, Guide HYROX, HYROX Toulouse 2027, Résultats, Qui est Yohan + the WhatsApp button (EN: HYROX Coaching, HYROX in Toulouse, Personal Training, What is HYROX?, About Yohan). Everything else is in the footer.
 - The French footer has three link groups (Coaching, Guide HYROX, À découvrir) and the class `footer-4 footer-5`; the English footer keeps two groups and `footer-4`.
@@ -124,7 +122,7 @@ right under its buttons, the contact line (shown with non-breaking spaces in the
 | Buttons | existing `a.btn.btn-primary`, `a.btn.btn-outline`, `btn-large`, `btn-small` |
 | Home sections | all existing classes of `index.html` still work (`#hero`, `.services-grid`, `.split-section`, `.pricing-tier`, …) |
 | Photo band | `figure.photo-band` between two sections, `style="--focus:50% 40%"` sets the crop; add a `<source media="(max-width: 600px)">` with the 480 px file. Rendered only when near (content-visibility) |
-| Phone contact bar | `div.mobile-cta#mobileCta` right after `</footer>` (in `footer.html`): one WhatsApp link + a `tel:` icon link. `js/main.js` shows it once the first section is scrolled past and hides it over the footer, the menu and the contact chooser |
+| Phone contact bar | `div.mobile-cta#mobileCta` right after `</footer>` (in `footer.html`): one WhatsApp link. `js/main.js` shows it once the first section is scrolled past and hides it over the footer, the menu and the contact chooser |
 
 Design rules (05/12/2026 pass): red is for actions and the home headline only (`em.text-accent` renders plain elsewhere);
 no gradient fills, no coloured side stripes, no lifting cards; section headers are left-aligned; one stat row per page.

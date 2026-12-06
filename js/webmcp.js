@@ -23,10 +23,9 @@
     window.__yffWebmcp = true;
 
     var SITE = 'https://www.yffcoaching.com';
-    var WA_NUMBER = '33750355310';
-    var WHATSAPP = '+33 7 50 35 53 10';
+    var WA_NUMBER = '33623887831';
+    var WHATSAPP = 'https://wa.me/' + WA_NUMBER; // number never shown (Yohan, 07/12/2026)
     var EMAIL = 'yff.coaching@gmail.com';
-    var PHONE = WHATSAPP; // same number for WhatsApp and calls (Yohan, 06/12/2026)
     var INSTAGRAM = 'https://www.instagram.com/yofirefit';
 
     // TODO-ALEX: (optional) WebMCP origin-trial token for https://www.yffcoaching.com.
@@ -74,7 +73,6 @@
                 languages: ['français', 'anglais'],
                 availability: 'Sur rendez-vous',
                 whatsapp: WHATSAPP,
-                phone: PHONE,
                 email: EMAIL,
                 instagram: INSTAGRAM,
                 website: SITE + '/'
@@ -121,7 +119,6 @@
                     format: '1 km de course puis un atelier, huit fois : 8 km de course et 8 ateliers, toujours dans le même ordre.',
                     stations: ['SkiErg 1 000 m', 'Sled Push 50 m', 'Sled Pull 50 m', 'Burpee Broad Jumps 80 m', 'Rameur 1 000 m', 'Farmers Carry 200 m', 'Sandbag Lunges 100 m', 'Wall Balls 100 répétitions'],
                     divisions_page: SITE + '/guide-hyrox/pro-open-doubles-relay/',
-                    preparation_page: SITE + '/guide-hyrox/preparation-semaines/',
                     pacing_calculator: SITE + '/guide-hyrox/allure-pacing/',
                     faq: SITE + '/faq-hyrox/',
                     sources: ['https://hyrox.com/the-fitness-race/', 'https://hyrox.com/rulebook'],
@@ -176,7 +173,6 @@
                 languages: ['French', 'English'],
                 availability: 'By appointment',
                 whatsapp: WHATSAPP,
-                phone: PHONE,
                 email: EMAIL,
                 instagram: INSTAGRAM,
                 website: SITE + '/en/'
@@ -273,8 +269,7 @@
             whatsapp_url: 'https://wa.me/' + WA_NUMBER + '?text=' + encoded,
             prefilled_message: text,
             subject: subject,
-            whatsapp_number: WHATSAPP,
-            phone_number: PHONE,
+            whatsapp: WHATSAPP,
             email: EMAIL,
             email_url: 'mailto:' + EMAIL,
             instagram: INSTAGRAM,

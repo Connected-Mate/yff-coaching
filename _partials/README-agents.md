@@ -75,5 +75,5 @@ each tool's `execute({})`.
 - **WebMCP declarative forms** (`toolname` attributes on a `<form>`): the site has no form.
 - **schema.org actions:** a `potentialAction` on the business node is real and harmless, and belongs to the
   master JSON-LD of the home page (Agent B):
-  `"potentialAction": {"@type": "CommunicateAction", "name": "Écrire sur WhatsApp", "target": {"@type": "EntryPoint", "urlTemplate": "https://wa.me/33750355310", "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"]}}`.
+  `"potentialAction": {"@type": "CommunicateAction", "name": "Écrire sur WhatsApp", "target": {"@type": "EntryPoint", "urlTemplate": "https://wa.me/33623887831", "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"]}}`.
   Google shows no rich result for it; it only helps agents find the contact route.
