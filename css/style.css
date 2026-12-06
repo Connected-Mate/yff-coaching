@@ -4526,3 +4526,16 @@ a.card:hover,
 a[data-wa][hidden] {
     display: none !important;
 }
+
+/* Photo grid made of figures (Team YFF Academy, group sessions): same tiles as .insta-grid links */
+.insta-grid figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 2px;
+    aspect-ratio: 1;
+    background: var(--bg-card);
+}
+
+.insta-grid figure img {
+    cursor: zoom-in;
+}
