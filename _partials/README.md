@@ -78,17 +78,17 @@ Every call to action is a real link. A link with class `open-contact` opens the 
 Instagram / e-mail / call, part of the footer) when JavaScript runs, and goes straight to WhatsApp when it does not:
 
 ```html
-<a href="https://wa.me/33623887831?text={{WA_TEXT}}" class="btn btn-primary" data-book rel="noopener">Réserver une séance</a>
+<a href="https://ig.me/m/yofirefit" class="btn btn-primary" data-book rel="noopener">Réserver une séance</a>
 ```
 
-Never `href="#"`, never a `+` in the wa.me number.
+Never `href="#"`.
 
-**WhatsApp mode (07/12/2026).** WhatsApp (https://wa.me/33623887831) is Yohan's main contact. **No phone number is ever shown**: no digits on the page, no `tel:` link, no `telephone` in JSON-LD. The menu button goes straight to WhatsApp
+**Contact mode (07/12/2026).** No phone number anywhere, not even inside links. Every contact button goes to Instagram direct messages (`https://ig.me/m/yofirefit`). WhatsApp options are written as `<a data-wa="<encoded prefilled text>" … hidden>` and only appear once `WHATSAPP_USERNAME` is set at the top of `js/main.js` (WhatsApp username links, `wa.me/<username>`). Never write a `wa.me/<number>` link.
 (no chooser). Every closing call to action has a primary `Écrire sur WhatsApp` / `Message me on WhatsApp` button and,
 right under its buttons, the contact line:
 
 ```html
-<p class="contact-line"><a href="https://wa.me/33623887831?text=…">[WhatsApp icon] WhatsApp</a><a href="https://www.instagram.com/yofirefit/">[Instagram icon] @yofirefit</a><a href="mailto:yff.coaching@gmail.com">[mail icon] yff.coaching@gmail.com</a></p>
+<p class="contact-line"><a data-wa="…" target="_blank" rel="noopener noreferrer" hidden>[WhatsApp icon] WhatsApp</a><a href="https://www.instagram.com/yofirefit/">[Instagram icon] @yofirefit</a><a href="mailto:yff.coaching@gmail.com">[mail icon] yff.coaching@gmail.com</a></p>
 ```
 
 ## Footer rules

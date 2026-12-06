@@ -4521,3 +4521,8 @@ a.card:hover,
         margin: -8px 0 28px;
     }
 }
+
+/* WhatsApp options stay hidden until a WhatsApp username is set in js/main.js */
+a[data-wa][hidden] {
+    display: none !important;
+}

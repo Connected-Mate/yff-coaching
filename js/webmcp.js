@@ -8,7 +8,7 @@
  *
  * Rules kept here on purpose:
  *  - read-only: no tool sends, books, stores or fetches anything;
- *  - get_contact_link only RETURNS a WhatsApp link: the visitor opens it and
+ *  - get_contact_link only RETURNS an Instagram message link: the visitor opens it and
  *    presses "send" himself;
  *  - only facts that are visible on the site (same sheet as /llms.txt);
  *  - the home street address is never published.
@@ -23,8 +23,7 @@
     window.__yffWebmcp = true;
 
     var SITE = 'https://www.yffcoaching.com';
-    var WA_NUMBER = '33623887831';
-    var WHATSAPP = 'https://wa.me/' + WA_NUMBER; // number never shown (Yohan, 07/12/2026)
+    var INSTAGRAM_DM = 'https://ig.me/m/yofirefit'; // no phone number anywhere (Yohan, 07/12/2026)
     var EMAIL = 'yff.coaching@gmail.com';
     var INSTAGRAM = 'https://www.instagram.com/yofirefit';
 
@@ -72,14 +71,14 @@
                 ],
                 languages: ['français', 'anglais'],
                 availability: 'Sur rendez-vous',
-                whatsapp: WHATSAPP,
+                instagram_dm: INSTAGRAM_DM,
                 email: EMAIL,
                 instagram: INSTAGRAM,
                 website: SITE + '/'
             },
             services: {
                 currency: 'EUR',
-                booking: 'Sur rendez-vous, par WhatsApp ou par e-mail (voir get_contact_link).',
+                booking: 'Sur rendez-vous, par message Instagram ou par e-mail (voir get_contact_link).',
                 approach: 'Uniquement du coaching personnalisé : pas de programme générique.',
                 overview_page: SITE + '/coaching-hyrox-personnalise/',
                 services: [
@@ -131,7 +130,7 @@
                 personal_training: 'Bonjour Yohan, je viens du site YFF (Coaching personnel)',
                 online_coaching: 'Bonjour Yohan, je viens du site YFF (Coaching en ligne)'
             },
-            contactNote: 'Ce lien ouvre WhatsApp avec un message pré-rempli. Rien n’est envoyé tant que la personne n’appuie pas elle-même sur Envoyer.'
+            contactNote: 'Ce lien ouvre une conversation Instagram avec Yohan ; le message proposé est à copier. Rien n’est envoyé tant que la personne n’appuie pas elle-même sur Envoyer.'
         },
         en: {
             coach: {
@@ -172,14 +171,14 @@
                 ],
                 languages: ['French', 'English'],
                 availability: 'By appointment',
-                whatsapp: WHATSAPP,
+                instagram_dm: INSTAGRAM_DM,
                 email: EMAIL,
                 instagram: INSTAGRAM,
                 website: SITE + '/en/'
             },
             services: {
                 currency: 'EUR',
-                booking: 'By appointment, over WhatsApp or email (see get_contact_link).',
+                booking: 'By appointment, by Instagram message or email (see get_contact_link).',
                 approach: 'Personalised coaching only: no generic programmes.',
                 overview_page: SITE + '/en/hyrox-coaching/',
                 services: [
@@ -229,7 +228,7 @@
                 personal_training: 'Hello Yohan, I found you on the YFF website (Personal training)',
                 online_coaching: 'Hello Yohan, I found you on the YFF website (Online coaching)'
             },
-            contactNote: 'This link opens WhatsApp with a pre-filled message. Nothing is sent until the person presses Send themselves.'
+            contactNote: 'This link opens an Instagram conversation with Yohan; the suggested message is to be pasted. Nothing is sent until the person presses Send themselves.'
         }
     };
 
@@ -266,10 +265,9 @@
         var encoded;
         try { encoded = encodeURIComponent(text); } catch (e) { text = f.subjects[subject]; encoded = encodeURIComponent(text); }
         return {
-            whatsapp_url: 'https://wa.me/' + WA_NUMBER + '?text=' + encoded,
+            instagram_dm_url: INSTAGRAM_DM,
             prefilled_message: text,
             subject: subject,
-            whatsapp: WHATSAPP,
             email: EMAIL,
             email_url: 'mailto:' + EMAIL,
             instagram: INSTAGRAM,
@@ -302,7 +300,7 @@
         },
         {
             name: 'get_contact_link',
-            description: 'Builds a WhatsApp link (wa.me) to Yohan Plier with a pre-filled opening line, plus his email address and Instagram. It only returns the link: the user opens it and sends the message themselves. Use it when the user wants to book or ask a price.',
+            description: 'Returns the Instagram direct-message link to Yohan Plier with a suggested opening line, plus his email address and Instagram. It only returns the link: the user opens it and sends the message themselves. Use it when the user wants to book or ask a price.',
             inputSchema: {
                 type: 'object',
                 properties: {

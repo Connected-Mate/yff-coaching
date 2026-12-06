@@ -9,7 +9,6 @@
  *   contact_open      a contact button that opens the contact chooser (.open-contact)
  *   whatsapp_click    any wa.me / WhatsApp link
  *   instagram_click   any Instagram link
- *   phone_click       tel: links
  *   email_click       mailto: links
  *   directions_click  map links (Google Maps, Apple Maps, Waze, OpenStreetMap)
  *   booking_click     links tagged data-book (sent in addition to the event above)
@@ -49,7 +48,6 @@
 
     function kind(link) {
         var href = link.getAttribute('href') || '';
-        if (/^tel:/i.test(href)) return 'phone_click';
         if (/^mailto:/i.test(href)) return 'email_click';
         var host = '';
         var path = '';

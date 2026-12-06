@@ -7,8 +7,25 @@
 (function () {
     'use strict';
 
+    // --- WhatsApp: ONE place to switch it on ---
+    // Yohan does not want his phone number anywhere (07/12/2026), so the site can only
+    // link WhatsApp through his WhatsApp username (links like https://wa.me/<username>,
+    // once WhatsApp opens usernames; reservation only for now). Put the username here
+    // (without @) and every WhatsApp option marked data-wa (contact window, contact
+    // lines, footer icon) appears with that link. Empty = WhatsApp stays hidden and the
+    // buttons keep going to Instagram direct messages.
+    var WHATSAPP_USERNAME = '';
+
     var doc = document;
     var body = doc.body;
+
+    if (WHATSAPP_USERNAME) {
+        Array.prototype.forEach.call(doc.querySelectorAll('a[data-wa]'), function (a) {
+            var text = a.getAttribute('data-wa');
+            a.href = 'https://wa.me/' + encodeURIComponent(WHATSAPP_USERNAME) + (text ? '?text=' + text : '');
+            a.hidden = false;
+        });
+    }
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var FOCUSABLE = 'a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])';
 
