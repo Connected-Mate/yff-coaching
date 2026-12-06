@@ -79,7 +79,7 @@
                     {
                         name: 'Préparation HYROX à Toulouse',
                         description: 'Préparation personnalisée à une course HYROX, dont HYROX Toulouse 2027 : en individuel, en petit groupe ou à distance.',
-                        price: 'Séances individuelles à Toulouse : sur demande. Petit groupe : 15 € par personne et par séance (4 personnes minimum). En ligne : 315 € les 3 mois.',
+                        price: 'Séances individuelles à Toulouse : packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Petit groupe en extérieur à Toulouse : sur devis. En ligne : 315 € les 3 mois.',
                         page: SITE + '/preparation-hyrox-toulouse/'
                     },
                     {
@@ -96,7 +96,7 @@
                     {
                         name: 'Coaching personnel à Toulouse',
                         description: 'Coaching individuel à domicile, en extérieur ou en salle, à Toulouse Est, Balma, Montaudran et la Côte Pavée, en français ou en anglais.',
-                        price: 'Sur demande',
+                        price: 'packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Tarifs indicatifs.',
                         page: SITE + '/coach-sportif-toulouse/'
                     }
                 ],
@@ -173,7 +173,7 @@
                     {
                         name: 'HYROX preparation in Toulouse',
                         description: 'Personalised preparation for a HYROX race, including HYROX Toulouse 2027: one-to-one, small group or remote.',
-                        price: 'One-to-one sessions in Toulouse: on request. Small group: €15 per person per session (4 people minimum). Online: €315 for 3 months.',
+                        price: 'One-to-one sessions in Toulouse: packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05. Small group outdoors in Toulouse: on quote. Online: €315 for 3 months.',
                         page: SITE + '/en/hyrox-coach-toulouse/'
                     },
                     {
@@ -190,7 +190,7 @@
                     {
                         name: 'Personal training in Toulouse',
                         description: 'One-to-one coaching at home, outdoors or in a gym, in East Toulouse, Balma, Montaudran and Côte Pavée, in English or French.',
-                        price: 'On request',
+                        price: 'packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05. Indicative prices.',
                         page: SITE + '/en/personal-trainer-toulouse/'
                     }
                 ],
