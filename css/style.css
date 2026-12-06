@@ -4439,3 +4439,73 @@ a.card:hover,
     font-size: 0.95rem;
     line-height: 1.4;
 }
+
+/* --- HYROX stamp: official logo next to "Coach certifié" (Yohan is a certified HYROX coach) --- */
+.hyrox-stamp {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin: 24px 0 0;
+    padding: 10px 14px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    background-color: rgba(255, 240, 236, 0.03);
+    color: var(--text-secondary);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.hyrox-stamp picture,
+.hyrox-stamp img {
+    display: block;
+    width: 108px;
+    height: auto;
+}
+
+.hyrox-stamp span {
+    padding-left: 12px;
+    border-left: 1px solid var(--border-light);
+}
+
+.hero-text .hyrox-stamp {
+    margin: -12px 0 32px;
+}
+
+.blog-article-footer .hyrox-stamp {
+    margin: 0 0 16px;
+}
+
+.cert-hyrox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.cert-item .cert-hyrox img {
+    height: auto;
+    width: 120px;
+}
+
+.cert-hyrox .cert-text {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.cert-hyrox .cert-text {
+    padding-left: 0;
+    border-left: 0;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    #hero .hyrox-stamp {
+        order: 4;
+        justify-self: start;
+        margin: -8px 0 28px;
+    }
+}

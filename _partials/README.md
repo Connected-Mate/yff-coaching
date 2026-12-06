@@ -120,6 +120,7 @@ right under its buttons, the contact line (shown with non-breaking spaces in the
 | Internal links | `nav.related-links > a` |
 | Closing call to action | `section.cta-band` (WhatsApp button + `p.contact-line`) |
 | Instagram grid | `div.insta-grid > a > img` (square, self-hosted images) |
+| HYROX stamp | `p.hyrox-stamp` = official logo (`<picture>` webp + png, `alt="HYROX"`, 108×15) + `<span>Coach certifié</span>` (EN `Certified coach`). In the page hero, right before `div.page-actions`; copy it from `/coaching-hyrox-personnalise/` |
 | Buttons | existing `a.btn.btn-primary`, `a.btn.btn-outline`, `btn-large`, `btn-small` |
 | Home sections | all existing classes of `index.html` still work (`#hero`, `.services-grid`, `.split-section`, `.pricing-tier`, …) |
 | Photo band | `figure.photo-band` between two sections, `style="--focus:50% 40%"` sets the crop; add a `<source media="(max-width: 600px)">` with the 480 px file. Rendered only when near (content-visibility) |
@@ -173,7 +174,7 @@ event photos. The captions "HYROX Nice" and "Toronto podium" are not confirmed: 
 Other files: `logo-yffacademy-nav.png` (+ `.webp`, the menu logo, never replaced), `logo-yff-full.png|webp` (551×175),
 `logo-yff-new.png|webp` (640×177, schema logo), `logo-yff-academy.jpg|webp` (200×200), `logo-paris-descartes.jpg|webp`
 (360×130), `logo-crossfit.jpg|webp` (360×132), `icon-{anatomy,badge,health,muscle,quality,savings,strength,weightloss}.png|webp`
-(112×112), `og-yff-coaching.jpg` (1200×630). There is no HYROX or F45 logo, on purpose.
+(112×112), `og-yff-coaching.jpg` (1200×630). Official HYROX logo (Yohan is a certified HYROX coach, 06/12/2026): `logo-hyrox.svg` (vector, white), `logo-hyrox-260|520.png|webp` (white, 520×72 at 2x) and `logo-hyrox-dark-340.png|webp` (dark, for the about credentials row). No disclaimer text next to it. There is no F45 logo, on purpose.
 Icons and favicons: `/favicon.ico`, `/assets/icons/*`. Font: `/assets/fonts/montserrat-latin-var.woff2` (weights 300–900).
 
 Originals of every image, the removed root files and the old `js/i18n.js` (English and French texts of the old
