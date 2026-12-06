@@ -4394,6 +4394,18 @@ a.card:hover,
     color: var(--accent-light);
 }
 
+/* Contact options with their icon (WhatsApp, Instagram, e-mail, phone) */
+.contact-line a,
+.footer-contact-links a {
+    gap: 8px;
+}
+
+.contact-line a svg,
+.footer-contact-links a svg {
+    flex-shrink: 0;
+    color: var(--accent-light);
+}
+
 .contact-line > span {
     white-space: nowrap;
 }

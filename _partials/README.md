@@ -171,8 +171,10 @@ What the photos show (do not caption beyond this): `hero-yohan` studio portrait 
 race finish; `banner-dual` wide dark banner; `app-phone` phone showing the coaching app; `blog/hyrox-*` HYROX
 event photos. The captions "HYROX Nice" and "Toronto podium" are not confirmed: do not write them.
 
-Other files: `logo-yffacademy-nav.png` (+ `.webp`, the menu logo, never replaced), `logo-yff-full.png|webp` (551×175),
-`logo-yff-new.png|webp` (640×177, schema logo), `logo-yff-academy.jpg|webp` (200×200), `logo-paris-descartes.jpg|webp`
+Other files: YFF Academy logo (06/12/2026, from Yohan's source PNG, cleaned edges, black parts turned white for the dark site):
+`logo-yff-academy-dark-44.png|webp` + `-88` (menu, 113×44 with 2x), `logo-yff-academy-dark-440.png|webp` (footer, 440×171),
+`logo-yff-academy.png|webp` (original colours for light backgrounds, 1000×390, schema logo), `logo-yff-mark.png|webp`
+(phoenix only, 168×168, contact window); favicons and app icons in `/assets/icons/` use the phoenix on #0a0a0a. `logo-paris-descartes.jpg|webp`
 (360×130), `logo-crossfit.jpg|webp` (360×132), `icon-{anatomy,badge,health,muscle,quality,savings,strength,weightloss}.png|webp`
 (112×112), `og-yff-coaching.jpg` (1200×630). Official HYROX logo (Yohan is a certified HYROX coach, 06/12/2026): `logo-hyrox.svg` (vector, white), `logo-hyrox-260|520.png|webp` (white, 520×72 at 2x) and `logo-hyrox-dark-340.png|webp` (dark, for the about credentials row). No disclaimer text next to it. There is no F45 logo, on purpose.
 Icons and favicons: `/favicon.ico`, `/assets/icons/*`. Font: `/assets/fonts/montserrat-latin-var.woff2` (weights 300–900).

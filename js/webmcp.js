@@ -56,6 +56,8 @@
                     'CrossFit Level 1'
                 ],
                 track_record: ['20+ courses HYROX réalisées en tant qu’athlète', '100+ athlètes accompagnés sur des courses HYROX'],
+                personal_record: '1h03',
+                latest_races: ['HYROX Barcelona – Double mixte', 'HYROX Bordeaux – Solo Open'],
                 own_race_results: SITE + '/resultats-athletes/',
                 profile_page: SITE + '/yohan/',
                 own_races_checked: '2026-12-05',
@@ -156,6 +158,8 @@
                     'CrossFit Level 1'
                 ],
                 track_record: ['20+ HYROX races as an athlete', '100+ athletes coached through HYROX races'],
+                personal_record: '1h03',
+                latest_races: ['HYROX Barcelona – Mixed Doubles', 'HYROX Bordeaux – Solo Open'],
                 own_race_results: SITE + '/resultats-athletes/',
                 profile_page: SITE + '/en/about-yohan/',
                 own_races_checked: '2026-12-05',

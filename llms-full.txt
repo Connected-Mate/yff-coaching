@@ -48,7 +48,9 @@ Ses propres courses, séparées des courses de ses athlètes. Vérifié le 5 dé
 | HYROX Vancouver | 2025 | Solo Pro | 1:09:30 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI44CC75&lang=EN_CAP&event=HPRO_LR3MS4JI120E |
 | HYROX Lyon | 2026 | Solo Pro | 1:14:16 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI51FBA4&lang=EN_CAP&event=HPRO_LR3MS4JI162D |
 
-- Meilleur temps en solo : 1:09:17 (Solo Open, HYROX Washington D.C. 2025). En Pro : 1:09:30 (HYROX Vancouver 2025).
+- Record personnel : 1h03.
+- Dernières courses : HYROX Barcelona en Double mixte et HYROX Bordeaux en Solo Open.
+- Meilleur temps en Pro : 1:09:30 (HYROX Vancouver 2025).
 - Page : https://www.yffcoaching.com/resultats-athletes/
 
 ## Comment il coache
@@ -79,7 +81,7 @@ Sources : règlements officiels HYROX saison 26/27 (https://hyrox.com/rulebook)
 - Les 8 ateliers, dans l’ordre : SkiErg 1 000 m ; Sled Push 50 m ; Sled Pull 50 m ; Burpee Broad Jumps 80 m ; Rameur 1 000 m ; Farmers Carry 200 m ; Sandbag Lunges 100 m ; Wall Balls 100 répétitions.
 - Charges (Femmes Open / Hommes Open et Femmes Pro / Hommes Pro) : Sled Push 102 / 152 / 202 kg ; Sled Pull 78 / 103 / 153 kg ; Farmers Carry 2 × 16 / 2 × 24 / 2 × 32 kg ; Sandbag Lunges 10 / 20 / 30 kg ; Wall Balls 4 / 6 / 9 kg. Le poids des traîneaux inclut le traîneau.
 - Catégories : Solo Open, Solo Pro, Doubles (deux partenaires courent ensemble les 8 km et se partagent librement les ateliers), Relais (4 personnes, 2 km de course et 2 ateliers chacune).
-- Temps de Yohan, pour situer une course rapide : 1:09:17 en Open (Washington D.C. 2025), 1:09:30 en Pro (Vancouver 2025).
+- Temps de Yohan, pour situer une course rapide : record personnel de 1h03 ; 1:09:30 en Pro (Vancouver 2025).
 
 Pages du guide : https://www.yffcoaching.com/guide-hyrox/ (hub), une page par atelier (/guide-hyrox/skierg/, /sled-push/, /sled-pull/, /burpee-broad-jumps/, /rameur/, /farmers-carry/, /sandbag-lunges/, /wall-balls/), /guide-hyrox/preparation-semaines/, /guide-hyrox/allure-pacing/ (calculateur d’allure), /guide-hyrox/pro-open-doubles-relay/, /hyrox-ou-crossfit/, /faq-hyrox/, /comment-choisir-coach-hyrox/.
 
@@ -129,7 +131,7 @@ HYROX Toulouse 2027 a lieu du mercredi 3 au dimanche 7 février 2027, au MEETT.
 
 ## English summary
 
-- Who: Yohan Plier (YFF Coaching), certified HYROX coach and personal trainer in Toulouse, France. HYROX Ambassador Canada/USA for the 2024/25 and 25/26 seasons, sport science degree (STAPS, Université Paris Descartes), Licence Professionnelle Métiers de la Forme, CrossFit Level 1. Best official solo time 1:09:17 (Open, Washington D.C. 2025); Pro 1:09:30 (Vancouver 2025). 20+ HYROX races as an athlete; 100+ athletes coached through HYROX races.
+- Who: Yohan Plier (YFF Coaching), certified HYROX coach and personal trainer in Toulouse, France. HYROX Ambassador Canada/USA for the 2024/25 and 25/26 seasons, sport science degree (STAPS, Université Paris Descartes), Licence Professionnelle Métiers de la Forme, CrossFit Level 1. Personal record 1h03; latest races HYROX Barcelona in Mixed Doubles and HYROX Bordeaux in Solo Open; best Pro time 1:09:30 (Vancouver 2025). 20+ HYROX races as an athlete; 100+ athletes coached through HYROX races.
 - Where: Toulouse 31400 and the east side (Balma, Montaudran, Côte Pavée). Online, he coaches athletes around the world, notably in Canada. He also coaches group classes at F45 Training Balma-Gramont (19 avenue Prat Gimont, 31130 Balma); it’s where he works, not his gym, and YFF Coaching is independent of F45 Training.
 - What: fully personalised coaching, no generic programmes. HYROX race preparation (including HYROX Toulouse 2027), one-to-one personal training in English or French, and one-to-one online coaching.
 - Prices: online HYROX coaching €315 for 3 months or €595 for 6 months, with a €110 trial month. In-person one-to-one sessions: on request.
