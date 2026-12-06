@@ -147,7 +147,7 @@ image of the page (`loading="eager" fetchpriority="high"`).
 
 | Photo (`/assets/images/<name>-<width>.avif|webp`, fallback `<name>.jpg`) | Widths | Fallback size |
 |---|---|---|
-| `hero-yohan` | 480, 800, 1200 | 1200×1398 |
+| `yohan-coach-toulouse` | 480, 800, 941 | 941×1097 (07/12/2026, Yohan in front of the Dôme de la Grave, Toulouse) |
 | `coaching-gym` | 480, 800, 1200 | 1200×983 |
 | `coaching-trx` | 480, 800, 1200 | 1200×1901 |
 | `consultation` | 480, 800, 1066 | 1066×976 |
@@ -163,7 +163,7 @@ image of the page (`loading="eager" fetchpriority="high"`).
 | `blog/hyrox-podium` | 480, 800, 1200 | 1200×1600 |
 | `blog/hyrox-victory` | 480, 800 | 800×1200 |
 
-What the photos show (do not caption beyond this): `hero-yohan` studio portrait of Yohan; `coaching-gym`,
+What the photos show (do not caption beyond this): `yohan-coach-toulouse` Yohan arms crossed, YFF t-shirt, Dôme de la Grave and Pont-Neuf behind; `coaching-gym`,
 `coaching-trx` one-to-one coaching in a gym; `consultation`, `consultation-2` Yohan with a client at a laptop;
 `group-indoor`, `group-outdoor` group photos (taken abroad, not in Toulouse); `spartan-race` Yohan at an obstacle
 race finish; `banner-dual` wide dark banner; `app-phone` phone showing the coaching app; `blog/hyrox-*` HYROX
