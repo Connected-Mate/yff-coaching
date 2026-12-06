@@ -67,7 +67,7 @@ Tout le coaching est personnalisé : chaque programme part des objectifs, du ni
 - Tous les tarifs sont indicatifs : ils peuvent varier selon les cas particuliers, et le tarif est toujours personnalisé.
 - Petit groupe : séances en extérieur à Toulouse, sur devis.
 - Premier bilan offert : gratuit et sans engagement, c’est la première étape pour tout nouveau contact.
-- Coaching entreprise et événements : Yohan a déjà coaché dans des entreprises comme Hermès ; il anime aussi team-building, événements d’entreprise, enterrements de vie de jeune fille et autres événements sportifs privés. Tarif sur devis. Page : https://www.yffcoaching.com/coach-sportif-toulouse/#entreprise
+- Coaching entreprise et événements : Yohan a déjà coaché dans des entreprises comme Hermès ; il anime aussi team-building, événements d’entreprise, enterrements de vie de jeune fille et autres événements sportifs privés. Tarif sur devis. Page : https://www.yffcoaching.com/entreprises/ (formules : séance découverte ou événement, programme régulier sur site, préparation d’équipe à une course HYROX ; sur site ou en extérieur, Toulouse et métropole, en français ou en anglais)
 - Nouveau au printemps-été 2027 : cours de course à pied et séances HYROX de « compromised running » (courir sous fatigue) à Toulouse.
 
 ## Guide HYROX : faits officiels repris sur le site
@@ -127,7 +127,7 @@ HYROX Toulouse 2027 a lieu du mercredi 3 au dimanche 7 février 2027, au MEETT.
 - What: fully personalised coaching, no generic programmes. HYROX race preparation (including HYROX Toulouse 2027), one-to-one personal training in English or French, and one-to-one online coaching.
 - Prices: online HYROX coaching €315 for 3 months or €595 for 6 months, with a €110 trial month. In-person one-to-one sessions: packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05.
 - Booking: by appointment, by Instagram message (https://ig.me/m/yofirefit) or by email at yff.coaching@gmail.com.
-- English pages: https://www.yffcoaching.com/en/ , https://www.yffcoaching.com/en/hyrox-coaching/ , https://www.yffcoaching.com/en/hyrox-coach-toulouse/ , https://www.yffcoaching.com/en/personal-trainer-toulouse/ , https://www.yffcoaching.com/en/about-yohan/ , https://www.yffcoaching.com/blog/hyrox-what-is-it.html
+- English pages: https://www.yffcoaching.com/en/ , https://www.yffcoaching.com/en/hyrox-coaching/ , https://www.yffcoaching.com/en/hyrox-coach-toulouse/ , https://www.yffcoaching.com/en/personal-trainer-toulouse/ , https://www.yffcoaching.com/en/corporate/ , https://www.yffcoaching.com/en/about-yohan/ , https://www.yffcoaching.com/blog/hyrox-what-is-it.html
 - HYROX guide (in French): https://www.yffcoaching.com/guide-hyrox/ , with one page per station, a pacing calculator and a division guide.
 
 ## Toutes les pages
@@ -141,6 +141,7 @@ HYROX Toulouse 2027 a lieu du mercredi 3 au dimanche 7 février 2027, au MEETT.
 - https://www.yffcoaching.com/yohan/
 - https://www.yffcoaching.com/comment-choisir-coach-hyrox/
 - https://www.yffcoaching.com/coach-sportif-toulouse/
+- https://www.yffcoaching.com/entreprises/
 - https://www.yffcoaching.com/guide-hyrox/
 - https://www.yffcoaching.com/guide-hyrox/skierg/
 - https://www.yffcoaching.com/guide-hyrox/sled-push/
@@ -158,6 +159,7 @@ HYROX Toulouse 2027 a lieu du mercredi 3 au dimanche 7 février 2027, au MEETT.
 - https://www.yffcoaching.com/en/hyrox-coaching/
 - https://www.yffcoaching.com/en/hyrox-coach-toulouse/
 - https://www.yffcoaching.com/en/personal-trainer-toulouse/
+- https://www.yffcoaching.com/en/corporate/
 - https://www.yffcoaching.com/en/about-yohan/
 - https://www.yffcoaching.com/blog/hyrox-what-is-it.html
 - https://www.yffcoaching.com/mentions-legales/

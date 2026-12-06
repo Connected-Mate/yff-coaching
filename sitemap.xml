@@ -157,4 +157,18 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/about-yohan/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/yohan/"/>
     </url>
+    <url>
+        <loc>https://www.yffcoaching.com/entreprises/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/entreprises/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/corporate/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/entreprises/"/>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/en/corporate/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/entreprises/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/corporate/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/entreprises/"/>
+    </url>
 </urlset>
