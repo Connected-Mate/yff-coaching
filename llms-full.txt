@@ -53,6 +53,18 @@ Ses propres courses, séparées des courses de ses athlètes. Vérifié le 5 dé
 - Meilleur temps en Pro : 1:09:30 (HYROX Vancouver 2025).
 - Page : https://www.yffcoaching.com/resultats-athletes/
 
+Résultats officiels d’athlètes coachés par Yohan (meilleur résultat récent, avec leur accord, vérifiés le 7 décembre 2026) :
+
+| Athlète | Course | Année | Format | Temps | Résultat officiel |
+|---|---|---|---|---|---|
+| Lucie Dorée | HYROX Bordeaux | 2026 | Solo Open | 1:12:28 | https://results.hyrox.com/season-9/?content=detail&fpid=list&pid=list&idp=LR3MS4JI591637&lang=EN_CAP&event=H_LR3MS4JI17D7 |
+| Marine Ollier | HYROX Ottawa | 2026 | Solo Pro | 1:11:01 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI500266&lang=EN_CAP&event=HPRO_LR3MS4JI161E |
+| Zac Rogers | HYROX Ottawa | 2026 | Solo Open | 1:13:43 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI4FECAE&lang=EN_CAP&event=H_LR3MS4JI1621 |
+| Joris Tabeu | HYROX New York | 2026 | Solo Open | 1:18:04 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI525970&lang=EN_CAP&event=H_LR3MS4JI1624 |
+| Francis Silvaggio | HYROX Ottawa | 2026 | Solo Open | 1:27:52 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI4FF6D8&lang=EN_CAP&event=H_LR3MS4JI161F |
+| João Ribeiro | HYROX Paris Grand Palais | 2026 | Double Pro, avec Yohan | 58:06 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI4F1CE9&lang=EN_CAP&event=HDP_LR3MS4JI1559 |
+
+
 ## Comment il coache
 
 Tout le coaching est personnalisé : chaque programme part des objectifs, du niveau, du profil et des disponibilités de la personne. Yohan ne vend pas de programme générique.
