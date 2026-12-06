@@ -41,7 +41,7 @@
     <script defer src="/js/webmcp.js?v=20261205"></script>
     <!-- TODO-ALEX: Q8 create the Umami account and replace TODO-UMAMI-WEBSITE-ID (same value on every page) -->
     <!-- TODO-UMAMI: activer quand l identifiant Umami existe : <script defer src="https://cloud.umami.is/script.js" data-website-id="TODO-UMAMI-WEBSITE-ID" data-domains="www.yffcoaching.com,yffcoaching.com" data-do-not-track="true"></script> -->
-    <!-- Master structured data: one @graph, shared @id values (#website, #yohan, #business, #f45) -->
+    <!-- Master structured data: one @graph, shared @id values (#website, #yohan, #business) -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -112,9 +112,6 @@
                 "worksFor": [
                     {
                         "@id": "https://www.yffcoaching.com/#business"
-                    },
-                    {
-                        "@id": "https://www.yffcoaching.com/#f45"
                     }
                 ],
                 "knowsAbout": [
@@ -241,20 +238,6 @@
                 }
             },
             {
-                "@type": "ExerciseGym",
-                "@id": "https://www.yffcoaching.com/#f45",
-                "name": "F45 Training Balma-Gramont",
-                "url": "https://f45training.com/fr-en/studio/balma-gramont/",
-                "address": {
-                    "@type": "PostalAddress",
-                    "streetAddress": "19 avenue Prat Gimont",
-                    "postalCode": "31130",
-                    "addressLocality": "Balma",
-                    "addressRegion": "Occitanie",
-                    "addressCountry": "FR"
-                }
-            },
-            {
                 "@type": "Service",
                 "@id": "https://www.yffcoaching.com/#service-preparation-hyrox",
                 "name": "Préparation HYROX à Toulouse",
@@ -343,7 +326,7 @@
                         "name": "Où coache Yohan à Toulouse ?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Yohan est basé à Toulouse (31400). Il coache en séances individuelles sur rendez-vous, à domicile, en extérieur ou en salle, à Toulouse et dans l’Est toulousain, et suit des athlètes en ligne partout dans le monde. Il encadre aussi des cours collectifs au studio F45 Training Balma-Gramont, à Balma."
+                            "text": "Yohan est basé à Toulouse (31400). Il coache en séances individuelles sur rendez-vous, à domicile, en extérieur ou en salle, à Toulouse et dans l’Est toulousain, et suit des athlètes en ligne partout dans le monde."
                         }
                     },
                     {
@@ -553,13 +536,11 @@
                     <h2 id="ou-heading" class="section-title">Où je <em class="text-accent">coache</em></h2>
                     <p>Je suis basé à Toulouse et je me déplace pour les séances individuelles. Pour tous les autres, je coache en ligne, partout dans le monde.</p>
                     <!-- TODO-ALEX: Q1 answered: the street of the base address is never published; only "Toulouse 31400". -->
-                    <!-- TODO-ALEX: Q3 does the F45 studio agree to be named here, and will it add Yohan to its trainer list? -->
                     <dl class="facts facts--list">
                         <div class="fact"><dt>Base</dt><dd>Toulouse 31400<small>Séances individuelles sur rendez-vous, à domicile, en extérieur ou en salle</small></dd></div>
                         <div class="fact"><dt>À distance</dt><dd>Coaching en ligne<small>Programme et suivi dans l’application, partout dans le monde, notamment au Canada</small></dd></div>
                         <div class="fact"><dt>Langues</dt><dd>Français et anglais<small>Séances et suivi dans la langue de ton choix</small></dd></div>
                     </dl>
-                    <p class="fine-print">J’encadre aussi des cours collectifs au studio F45 Training Balma-Gramont, à Balma, où je travaille comme coach. YFF Coaching est indépendant de F45 Training.</p>
                 </div>
             </div>
         </div>
@@ -714,7 +695,7 @@
             <div class="faq">
                     <details class="faq-item" open>
                         <summary><h3>Où coache Yohan à Toulouse ?</h3></summary>
-                        <div class="faq-answer"><p>Yohan est basé à Toulouse (31400). Il coache en séances individuelles sur rendez-vous, à domicile, en extérieur ou en salle, à Toulouse et dans l’Est toulousain, et suit des athlètes en ligne partout dans le monde. Il encadre aussi des cours collectifs au studio F45 Training Balma-Gramont, à Balma.</p></div>
+                        <div class="faq-answer"><p>Yohan est basé à Toulouse (31400). Il coache en séances individuelles sur rendez-vous, à domicile, en extérieur ou en salle, à Toulouse et dans l’Est toulousain, et suit des athlètes en ligne partout dans le monde.</p></div>
                     </details>
                     <details class="faq-item">
                         <summary><h3>Yohan coache-t-il à distance, hors de Toulouse ?</h3></summary>
@@ -790,7 +771,6 @@
                             <li><a href="/coach-hyrox-en-ligne/">Coach HYROX en ligne</a></li>
                             <li><a href="/preparation-hyrox-toulouse/">Préparation HYROX Toulouse</a></li>
                             <li><a href="/coach-sportif-toulouse/">Coach sportif Toulouse</a></li>
-                            <li><a href="/coach-f45-balma-gramont/">Coach à F45 Balma-Gramont</a></li>
                         </ul>
                     </nav>
                 </div>
@@ -834,7 +814,6 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p class="footer-disclaimer">YFF Coaching est indépendant de F45 Training. F45 est une marque de F45 Training.</p>
                 <p>&copy; 2026 YFF Coaching – Yohan Plier</p>
                 <p class="footer-legal">
                     <a href="/mentions-legales/">Mentions légales</a>

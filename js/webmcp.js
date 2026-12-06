@@ -40,12 +40,6 @@
                 location: 'Toulouse 31400, France',
                 areas_served: ['Toulouse', 'Toulouse Est', 'Balma', 'Montaudran', 'Côte Pavée'],
                 online: 'En ligne, il coache des athlètes dans le monde entier, notamment au Canada.',
-                works_at: {
-                    name: 'F45 Training Balma-Gramont',
-                    address: '19 avenue Prat Gimont, 31130 Balma',
-                    note: 'Yohan y encadre des cours collectifs. C’est son lieu de travail, pas sa salle. YFF Coaching est indépendant de F45 Training. F45 est une marque de F45 Training.',
-                    page: SITE + '/coach-f45-balma-gramont/'
-                },
                 credentials: [
                     'Coach HYROX certifié',
                     'Ambassadeur HYROX Canada/USA, saisons 2024/25 et 25/26',
@@ -140,12 +134,6 @@
                 location: 'Toulouse 31400, France',
                 areas_served: ['Toulouse', 'East Toulouse', 'Balma', 'Montaudran', 'Côte Pavée'],
                 online: 'Online, he coaches athletes around the world, notably in Canada.',
-                works_at: {
-                    name: 'F45 Training Balma-Gramont',
-                    address: '19 avenue Prat Gimont, 31130 Balma, France',
-                    note: 'Yohan coaches group classes there. It’s where he works, not his gym. YFF Coaching is independent of F45 Training. F45 is a trademark of F45 Training.',
-                    page: SITE + '/coach-f45-balma-gramont/'
-                },
                 credentials: [
                     'Certified HYROX coach',
                     'HYROX Ambassador Canada/USA, 2024/25 and 25/26 seasons',

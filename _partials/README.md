@@ -95,7 +95,7 @@ right under its buttons, the contact line:
 
 - The `<address class="footer-nap">` block is the name / address block (no phone). It must stay **byte-identical**
   on every page of the same language. The street is a home address and is never published (Q1 answered): "31400 Toulouse" only.
-- The F45 independence line is in the footer of every page; do not remove it.
+- No F45 mention anywhere (07/12/2026): /coach-f45-balma-gramont/ is a redirect stub to the home page.
 - Menu (06/12/2026): Coaching HYROX, Guide HYROX, HYROX Toulouse 2027, Résultats, Qui est Yohan + the WhatsApp button (EN: HYROX Coaching, HYROX in Toulouse, Personal Training, What is HYROX?, About Yohan). Everything else is in the footer.
 - The French footer has three link groups (Coaching, Guide HYROX, À découvrir) and the class `footer-4 footer-5`; the English footer keeps two groups and `footer-4`.
 - `/blog/` and `/blog/hyrox-c-est-quoi/` are redirect stubs to `/guide-hyrox/` (article folded into the guide). `/guide-hyrox/` and `/blog/hyrox-what-is-it.html` are a hreflang pair.
@@ -174,7 +174,7 @@ Other files: YFF Academy logo (06/12/2026, from Yohan's source PNG, cleaned edge
 `logo-yff-academy.png|webp` (original colours for light backgrounds, 1000×390, schema logo), `logo-yff-mark.png|webp`
 (phoenix only, 168×168, contact window); favicons and app icons in `/assets/icons/` use the phoenix on #0a0a0a. `logo-paris-descartes.jpg|webp`
 (360×130), `logo-crossfit.jpg|webp` (360×132), `icon-{anatomy,badge,health,muscle,quality,savings,strength,weightloss}.png|webp`
-(112×112), `og-yff-coaching.jpg` (1200×630). Official HYROX logo (Yohan is a certified HYROX coach, 06/12/2026): `logo-hyrox.svg` (vector, white), `logo-hyrox-260|520.png|webp` (white, 520×72 at 2x) and `logo-hyrox-dark-340.png|webp` (dark, for the about credentials row). No disclaimer text next to it. There is no F45 logo, on purpose.
+(112×112), `og-yff-coaching.jpg` (1200×630). Official HYROX logo (Yohan is a certified HYROX coach, 06/12/2026): `logo-hyrox.svg` (vector, white), `logo-hyrox-260|520.png|webp` (white, 520×72 at 2x) and `logo-hyrox-dark-340.png|webp` (dark, for the about credentials row). No disclaimer text next to it.
 Icons and favicons: `/favicon.ico`, `/assets/icons/*`. Font: `/assets/fonts/montserrat-latin-var.woff2` (weights 300–900).
 
 Originals of every image, the removed root files and the old `js/i18n.js` (English and French texts of the old

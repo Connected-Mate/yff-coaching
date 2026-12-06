@@ -44,7 +44,7 @@ a plain JSON object.
 
 | Tool | Returns |
 |---|---|
-| `get_coach_info` | Name, role, Toulouse 31400, areas served, qualifications, "20+ courses HYROX réalisées en tant qu'athlète" and "100+ athlètes accompagnés", his 8 official races (own_races), the F45 studio as workplace with the independence line, languages, links |
+| `get_coach_info` | Name, role, Toulouse 31400, areas served, qualifications, "20+ courses HYROX réalisées en tant qu'athlète" and "100+ athlètes accompagnés", his 8 official races (own_races), languages, links |
 | `get_services_and_prices` | The services with their page and price, as published on the pages: online HYROX coaching 110 € trial month, 315 € / 3 months, 595 € / 6 months; small group 15 €; "on request" otherwise. No generic programmes (Yohan, 06/12/2026). Plus the HYROX Toulouse 2027 dates |
 | `get_contact_link` | The Instagram direct-message link with a suggested line (`subject`: general, hyrox, personal_training, online_coaching; optional `message`, cut at 300 characters), phone, Instagram, `sent: false` |
 
