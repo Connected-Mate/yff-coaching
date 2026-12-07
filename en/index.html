@@ -29,7 +29,7 @@
 
     <link rel="preload" href="/assets/fonts/montserrat-latin-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" as="image" fetchpriority="high" type="image/avif" imagesrcset="/assets/images/yohan-coach-toulouse-480.avif 480w, /assets/images/yohan-coach-toulouse-800.avif 800w, /assets/images/yohan-coach-toulouse-941.avif 941w" imagesizes="(max-width: 480px) 85vw, 420px">
-    <link rel="stylesheet" href="/css/style.css?v=20261210">
+    <link rel="stylesheet" href="/css/style.css?v=20261211">
     <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png?v=2">
     <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png?v=2">
@@ -38,7 +38,7 @@
     <script>document.documentElement.classList.add('js');</script>
     <script defer src="/js/main.js?v=20261208"></script>
     <script defer src="/js/analytics.js?v=20261208"></script>
-    <script defer src="/js/webmcp.js?v=20261208"></script>
+    <script defer src="/js/webmcp.js?v=20261209"></script>
     <!-- TODO-ALEX: Q8 create the Umami account and replace TODO-UMAMI-WEBSITE-ID (same value on every page) -->
     <!-- TODO-UMAMI: activer quand l identifiant Umami existe : <script defer src="https://cloud.umami.is/script.js" data-website-id="TODO-UMAMI-WEBSITE-ID" data-domains="www.yffcoaching.com,yffcoaching.com" data-do-not-track="true"></script> -->
     <!-- Master structured data: one @graph, shared @id values (#website, #yohan, #business) -->
@@ -96,7 +96,8 @@
                 "image": "https://www.yffcoaching.com/assets/images/yohan-coach-toulouse.jpg",
                 "sameAs": [
                     "https://www.instagram.com/yofirefit/",
-                    "https://fr.linkedin.com/in/yohan-plier-6861062ab"
+                    "https://fr.linkedin.com/in/yohan-plier-6861062ab",
+                    "https://www.hyresult.com/athlete/yohan-plier"
                 ],
                 "address": {
                     "@type": "PostalAddress",
@@ -393,7 +394,7 @@
         <div class="container">
             <header class="section-header animate-on-scroll">
                 <span class="section-tag">My experience</span>
-                <h2 id="hyrox-heading" class="section-title"><em class="text-accent">HYROX</em> coach, on the ground</h2>
+                <h2 id="hyrox-heading" class="section-title"><em class="text-accent">HYROX</em> coach in Toulouse, on the ground</h2>
                 <p class="section-desc">I prepare first-timers and podium chasers alike.</p>
             </header>
             <div class="hyrox-layout">
@@ -452,7 +453,7 @@
                         </div>
                     </div>
                 </div>
-                <p class="program-note" style="margin-bottom:24px">A €110 trial month if you want to try it first. In-person sessions in Toulouse: packs of 5, 10 or 20 sessions, €55 to €65 per session.</p>
+                <p class="program-note" style="margin-bottom:24px">That is €105 a month over 3 months, about €99 a month over 6. To try it first: a single trial month at €110. In-person sessions in Toulouse: packs of 5, 10 or 20 sessions, €55 to €65 per session.</p>
                 <!-- TODO-ALEX: same grid as /coach-hyrox-en-ligne/ (taken from the old site); confirm it is still valid. Generic 250/485 programmes removed (Yohan, 06/12/2026). -->
                 <a href="https://wa.me/yofirefit?text=Hello%20Yohan%2C%20I%E2%80%99m%20messaging%20you%20from%20the%20%E2%80%9CHome%E2%80%9D%20page%20of%20the%20YFF%20Coaching%20website." class="btn btn-primary open-contact" data-book rel="noopener">Book my free assessment</a>
                 <p class="program-more"><a class="text-link text-link--block" href="/en/hyrox-coaching/">How my online HYROX coaching works →</a></p>
@@ -592,7 +593,7 @@
                     </div>
                 </div>
                 <div class="footer-links">
-                    <h2 class="footer-heading">Coaching</h2>
+                    <p class="footer-heading">Coaching</p>
                     <nav aria-label="Coaching pages">
                         <ul>
                             <li><a href="/en/hyrox-coaching/">Personalised HYROX coaching</a></li>
@@ -605,7 +606,7 @@
                     </nav>
                 </div>
                 <div class="footer-links">
-                    <h2 class="footer-heading">More</h2>
+                    <p class="footer-heading">More</p>
                     <nav aria-label="Other pages">
                         <ul>
                             <li><a href="/guide-hyrox/" hreflang="fr" lang="fr">HYROX guide (FR)</a></li>
@@ -616,7 +617,7 @@
                     </nav>
                 </div>
                 <div class="footer-contact">
-                    <h2 class="footer-heading">Contact</h2>
+                    <p class="footer-heading">Contact</p>
                     <!-- NAP block: identical on every page, FR and EN. Do not edit per page. -->
                     <!-- Q1 answered by Alex: the street is never published; only "31400 Toulouse, France" -->
                     <address class="footer-nap">

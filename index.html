@@ -29,7 +29,7 @@
 
     <link rel="preload" href="/assets/fonts/montserrat-latin-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" as="image" fetchpriority="high" type="image/avif" imagesrcset="/assets/images/yohan-coach-toulouse-480.avif 480w, /assets/images/yohan-coach-toulouse-800.avif 800w, /assets/images/yohan-coach-toulouse-941.avif 941w" imagesizes="(max-width: 480px) 85vw, 420px">
-    <link rel="stylesheet" href="/css/style.css?v=20261210">
+    <link rel="stylesheet" href="/css/style.css?v=20261211">
     <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png?v=2">
     <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png?v=2">
@@ -38,7 +38,7 @@
     <script>document.documentElement.classList.add('js');</script>
     <script defer src="/js/main.js?v=20261208"></script>
     <script defer src="/js/analytics.js?v=20261208"></script>
-    <script defer src="/js/webmcp.js?v=20261208"></script>
+    <script defer src="/js/webmcp.js?v=20261209"></script>
     <!-- TODO-ALEX: Q8 create the Umami account and replace TODO-UMAMI-WEBSITE-ID (same value on every page) -->
     <!-- TODO-UMAMI: activer quand l identifiant Umami existe : <script defer src="https://cloud.umami.is/script.js" data-website-id="TODO-UMAMI-WEBSITE-ID" data-domains="www.yffcoaching.com,yffcoaching.com" data-do-not-track="true"></script> -->
     <!-- Master structured data: one @graph, shared @id values (#website, #yohan, #business) -->
@@ -96,7 +96,8 @@
                 "image": "https://www.yffcoaching.com/assets/images/yohan-coach-toulouse.jpg",
                 "sameAs": [
                     "https://www.instagram.com/yofirefit/",
-                    "https://fr.linkedin.com/in/yohan-plier-6861062ab"
+                    "https://fr.linkedin.com/in/yohan-plier-6861062ab",
+                    "https://www.hyresult.com/athlete/yohan-plier"
                 ],
                 "address": {
                     "@type": "PostalAddress",
@@ -361,8 +362,14 @@
                 "offers": [
                     {
                         "@type": "Offer",
-                        "name": "Coaching HYROX en ligne, 1 mois (test)",
+                        "name": "Coaching HYROX en ligne, mois d’essai (une seule fois)",
                         "price": "110",
+                        "description": "Un seul mois de suivi, pour essayer. Pas un tarif mensuel.",
+                        "eligibleDuration": {
+                            "@type": "QuantitativeValue",
+                            "value": 1,
+                            "unitCode": "MON"
+                        },
                         "priceCurrency": "EUR",
                         "url": "https://www.yffcoaching.com/coach-hyrox-en-ligne/"
                     },
@@ -370,6 +377,12 @@
                         "@type": "Offer",
                         "name": "Coaching HYROX en ligne, 3 mois",
                         "price": "315",
+                        "description": "Prix total pour 3 mois de suivi, soit 105 € par mois.",
+                        "eligibleDuration": {
+                            "@type": "QuantitativeValue",
+                            "value": 3,
+                            "unitCode": "MON"
+                        },
                         "priceCurrency": "EUR",
                         "url": "https://www.yffcoaching.com/coach-hyrox-en-ligne/"
                     },
@@ -377,6 +390,12 @@
                         "@type": "Offer",
                         "name": "Coaching HYROX en ligne, 6 mois",
                         "price": "595",
+                        "description": "Prix total pour 6 mois de suivi, soit environ 99 € par mois.",
+                        "eligibleDuration": {
+                            "@type": "QuantitativeValue",
+                            "value": 6,
+                            "unitCode": "MON"
+                        },
                         "priceCurrency": "EUR",
                         "url": "https://www.yffcoaching.com/coach-hyrox-en-ligne/"
                     }
@@ -519,7 +538,7 @@
         <div class="container">
             <header class="section-header animate-on-scroll">
                 <span class="section-tag">Mon expérience</span>
-                <h2 id="hyrox-heading" class="section-title">Coach <em class="text-accent">HYROX</em>, sur le terrain</h2>
+                <h2 id="hyrox-heading" class="section-title">Coach <em class="text-accent">HYROX</em> à Toulouse, sur le terrain</h2>
                 <p class="section-desc">Je prépare aussi bien des débutants que des athlètes qui visent le podium.</p>
             </header>
             <div class="hyrox-layout">
@@ -578,7 +597,7 @@
                         </div>
                     </div>
                 </div>
-                <p class="program-note" style="margin-bottom:24px">Un mois de test à 110&nbsp;€ pour essayer avant de t’engager. Séances individuelles à Toulouse : packs de 5, 10 ou 20 séances, de 55 à 65 € la séance.</p>
+                <p class="program-note" style="margin-bottom:24px">Soit 105&nbsp;€ par mois sur 3 mois, environ 99&nbsp;€ par mois sur 6 mois. Pour essayer avant de t’engager : un seul mois d’essai, à 110&nbsp;€. Séances individuelles à Toulouse : packs de 5, 10 ou 20 séances, de 55 à 65 € la séance.</p>
                 <p class="fine-print" style="margin:12px 0 24px">Tarifs indicatifs : ils peuvent varier selon les cas. Le tarif est toujours adapté à ta situation.</p>
                 <!-- TODO-ALEX: same grid as /coach-hyrox-en-ligne/ (taken from the old site); confirm it is still valid. Generic 250/485 programmes removed (Yohan, 06/12/2026). -->
                 <a href="https://wa.me/yofirefit?text=Bonjour%20Yohan%2C%20je%20te%20contacte%20depuis%20la%20page%20%C2%AB%C2%A0Accueil%C2%A0%C2%BB%20du%20site%20YFF%20Coaching." class="btn btn-primary open-contact" data-book rel="noopener">Réserver mon bilan offert</a>
@@ -719,7 +738,7 @@
                     </div>
                 </div>
                 <div class="footer-links">
-                    <h2 class="footer-heading">Coaching</h2>
+                    <p class="footer-heading">Coaching</p>
                     <nav aria-label="Pages coaching">
                         <ul>
                             <li><a href="/coaching-hyrox-personnalise/">Coaching HYROX personnalisé</a></li>
@@ -731,19 +750,22 @@
                     </nav>
                 </div>
                 <div class="footer-links">
-                    <h2 class="footer-heading">Guide HYROX</h2>
+                    <p class="footer-heading">Guide HYROX</p>
                     <nav aria-label="Guides HYROX">
                         <ul>
                             <li><a href="/guide-hyrox/">Format et 8 ateliers</a></li>
                             <li><a href="/guide-hyrox/allure-pacing/">Allure et calculateur</a></li>
                             <li><a href="/guide-hyrox/pro-open-doubles-relay/">Pro, Open, Doubles ou Relais</a></li>
+                            <li><a href="/guide-hyrox/premiere-hyrox/">Ta première HYROX</a></li>
+                            <li><a href="/guide-hyrox/doubles-strategie/">Stratégie en Doubles</a></li>
+                            <li><a href="/guide-hyrox/semaine-de-course/">Semaine de course : la checklist</a></li>
                             <li><a href="/hyrox-ou-crossfit/">HYROX ou CrossFit</a></li>
                             <li><a href="/faq-hyrox/">FAQ HYROX</a></li>
                         </ul>
                     </nav>
                 </div>
                 <div class="footer-links">
-                    <h2 class="footer-heading">À découvrir</h2>
+                    <p class="footer-heading">À découvrir</p>
                     <nav aria-label="Autres pages">
                         <ul>
                             <li><a href="/hyrox-toulouse-2027/">HYROX Toulouse 2027</a></li>
@@ -755,7 +777,7 @@
                     </nav>
                 </div>
                 <div class="footer-contact">
-                    <h2 class="footer-heading">Contact</h2>
+                    <p class="footer-heading">Contact</p>
                     <!-- NAP block: identical on every page, FR and EN. Do not edit per page. -->
                     <!-- Q1 answered by Alex: the street is never published; only "31400 Toulouse, France" -->
                     <address class="footer-nap">

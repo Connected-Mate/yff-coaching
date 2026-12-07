@@ -1320,6 +1320,7 @@ ol.blog-list li::before {
 .footer-heading,
 .footer-links h4,
 .footer-contact h4 {
+    margin-top: 0;
     font-size: 0.85rem;
     font-weight: 600;
     text-transform: uppercase;

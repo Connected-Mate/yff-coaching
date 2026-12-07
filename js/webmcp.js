@@ -91,17 +91,17 @@
                     {
                         name: 'Préparation HYROX à Toulouse',
                         description: 'Préparation personnalisée à une course HYROX, dont HYROX Toulouse 2027 : en individuel, en petit groupe ou à distance.',
-                        price: 'Séances individuelles à Toulouse : packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Petit groupe en extérieur à Toulouse : sur devis. En ligne : 315 € les 3 mois.',
+                        price: 'Séances individuelles à Toulouse : packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Petit groupe en extérieur à Toulouse : sur devis. En ligne : 315 € pour 3 mois (105 € par mois).',
                         page: SITE + '/preparation-hyrox-toulouse/'
                     },
                     {
                         name: 'Coach HYROX en ligne',
                         description: 'Suivi individuel à distance : programme HYROX écrit pour la personne, analyse de course et plan de course.',
-                        price: '315 € les 3 mois, 595 € les 6 mois (mois de test : 110 €)',
+                        price: '315 € pour 3 mois (soit 105 € par mois) ou 595 € pour 6 mois (soit environ 99 € par mois). Pour essayer : un seul mois d’essai à 110 € (ce n’est pas un tarif mensuel).',
                         prices: [
-                            { duration: '1 mois (test)', amount: 110 },
-                            { duration: '3 mois', amount: 315 },
-                            { duration: '6 mois', amount: 595 }
+                            { duration: '1 mois d’essai, une seule fois', amount: 110 },
+                            { duration: '3 mois (prix total, soit 105 € par mois)', amount: 315 },
+                            { duration: '6 mois (prix total, soit environ 99 € par mois)', amount: 595 }
                         ],
                         page: SITE + '/coach-hyrox-en-ligne/'
                     },
@@ -120,15 +120,16 @@
                     {
                         name: 'Préparation 10 km et semi-marathon',
                         description: 'Plan 100 % personnalisé pour un 10 km ou un semi-marathon, à Toulouse ou en ligne. Chronos 2026 de Yohan : 38:38 au 10 km de Toulouse, 1:29:30 au semi-marathon de Paris.',
-                        price: 'À Toulouse : packs de 5, 10 ou 20 séances (55 à 65 € la séance). En ligne : 110 € le mois de test, 315 € les 3 mois, 595 € les 6 mois. Tarifs indicatifs.',
+                        price: 'À Toulouse : packs de 5, 10 ou 20 séances (55 à 65 € la séance). En ligne : 315 € pour 3 mois (105 € par mois) ou 595 € pour 6 mois (environ 99 € par mois), un seul mois d’essai à 110 €. Tarifs indicatifs.',
                         page: SITE + '/preparation-10km-semi-marathon/'
                     }
                 ],
                 event: {
                     name: 'HYROX Toulouse 2027',
-                    dates: '3 au 7 février 2027',
-                    venue: 'MEETT, Toulouse',
-                    source: 'https://hyrox.com/event/hyrox-toulouse/',
+                    dates: 'du mercredi 3 au dimanche 7 février 2027 (3e édition à Toulouse)',
+                    tickets: 'Billetterie pas encore ouverte au 7 décembre 2026 (liste d’attente sur hyrox.com).',
+                    venue: 'MEETT Parc des Expositions, avenue Concorde, 31840 Aussonne (Toulouse)',
+                    source: 'https://hyrox.com/event/hyrox-toulouse-s26-27/',
                     guide: SITE + '/hyrox-toulouse-2027/'
                 },
                 hyrox_guide: {
@@ -137,9 +138,12 @@
                     stations: ['SkiErg 1 000 m', 'Sled Push 50 m', 'Sled Pull 50 m', 'Burpee Broad Jumps 80 m', 'Rameur 1 000 m', 'Farmers Carry 200 m', 'Sandbag Lunges 100 m', 'Wall Balls 100 répétitions'],
                     divisions_page: SITE + '/guide-hyrox/pro-open-doubles-relay/',
                     pacing_calculator: SITE + '/guide-hyrox/allure-pacing/',
+                    first_race: SITE + '/guide-hyrox/premiere-hyrox/',
+                    doubles_strategy: SITE + '/guide-hyrox/doubles-strategie/',
+                    race_week_checklist: SITE + '/guide-hyrox/semaine-de-course/',
                     faq: SITE + '/faq-hyrox/',
                     sources: ['https://hyrox.com/the-fitness-race/', 'https://hyrox.com/rulebook'],
-                    checked: '2026-12-06'
+                    checked: '2026-12-07'
                 }
             },
             subjects: {
@@ -208,17 +212,17 @@
                     {
                         name: 'HYROX preparation in Toulouse',
                         description: 'Personalised preparation for a HYROX race, including HYROX Toulouse 2027: one-to-one, small group or remote.',
-                        price: 'One-to-one sessions in Toulouse: packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05. Small group outdoors in Toulouse: price on request. Online: €315 for 3 months.',
+                        price: 'One-to-one sessions in Toulouse: packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05. Small group outdoors in Toulouse: price on request. Online: €315 for 3 months (€105 a month).',
                         page: SITE + '/en/hyrox-coach-toulouse/'
                     },
                     {
                         name: 'Online HYROX coach',
                         description: 'One-to-one remote coaching: a HYROX programme written for you, race analysis and a race plan.',
-                        price: '€315 for 3 months, €595 for 6 months (1-month trial: €110)',
+                        price: '€315 for 3 months (i.e. €105 a month) or €595 for 6 months (about €99 a month). To try it first: a single trial month at €110 (not a monthly rate).',
                         prices: [
-                            { duration: '1 month (trial)', amount: 110 },
-                            { duration: '3 months', amount: 315 },
-                            { duration: '6 months', amount: 595 }
+                            { duration: 'single trial month', amount: 110 },
+                            { duration: '3 months (total price, €105 a month)', amount: 315 },
+                            { duration: '6 months (total price, about €99 a month)', amount: 595 }
                         ],
                         page: SITE + '/en/hyrox-coaching/'
                     },
@@ -231,9 +235,10 @@
                 ],
                 event: {
                     name: 'HYROX Toulouse 2027',
-                    dates: '3 to 7 February 2027',
-                    venue: 'MEETT, Toulouse',
-                    source: 'https://hyrox.com/event/hyrox-toulouse/',
+                    dates: 'Wednesday 3 to Sunday 7 February 2027 (third edition in Toulouse)',
+                    tickets: 'Ticket sales not yet open on 7 December 2026 (waitlist on hyrox.com).',
+                    venue: 'MEETT Parc des Expositions, avenue Concorde, 31840 Aussonne (Toulouse)',
+                    source: 'https://hyrox.com/event/hyrox-toulouse-s26-27/',
                     guide: SITE + '/hyrox-toulouse-2027/'
                 },
                 hyrox_guide: {
@@ -242,7 +247,7 @@
                     format: '1 km of running then one station, eight times: 8 km of running and 8 stations, always in the same order.',
                     stations: ['SkiErg 1,000 m', 'Sled Push 50 m', 'Sled Pull 50 m', 'Burpee Broad Jumps 80 m', 'Row 1,000 m', 'Farmers Carry 200 m', 'Sandbag Lunges 100 m', 'Wall Balls 100 reps'],
                     sources: ['https://hyrox.com/the-fitness-race/', 'https://hyrox.com/rulebook'],
-                    checked: '2026-12-06'
+                    checked: '2026-12-07'
                 }
             },
             subjects: {
