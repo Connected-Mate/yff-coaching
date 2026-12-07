@@ -4608,3 +4608,107 @@ a[data-wa][hidden] {
     font-size: 0.8rem;
     font-weight: 700;
 }
+
+/* --- Home (07/12/2026): "Tu veux…" chooser, proof numbers --- */
+.services-grid--choice {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.services-grid--choice .service-card h3 {
+    font-size: 1.2rem;
+    line-height: 1.3;
+}
+
+.services-grid--choice .service-card--lead h3 {
+    font-size: clamp(1.5rem, 2.4vw, 1.9rem);
+}
+
+.services-grid--choice .service-card--lead .service-media {
+    min-height: 280px;
+}
+
+.choice-note {
+    margin-top: 24px;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.hyrox-features--proof .hyrox-feature-card {
+    align-items: center;
+}
+
+.hyrox-features--proof .stat-number {
+    font-size: 2.2rem;
+    line-height: 1;
+}
+
+.proof-label {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.proof-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+    margin-top: 22px;
+}
+
+@media (max-width: 1024px) {
+    .services-grid--choice {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .services-grid--choice .service-card--lead,
+    .services-grid--choice .service-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-grid--choice {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .services-grid--choice .service-card {
+        padding: 20px 22px;
+        gap: 6px;
+    }
+
+    .services-grid--choice .service-card--lead {
+        padding: 0 0 20px;
+    }
+
+    .services-grid--choice .service-card--lead > :not(.service-media) {
+        padding: 0 22px;
+    }
+
+    .services-grid--choice .service-card--lead .service-media {
+        min-height: 0;
+        height: 150px;
+    }
+
+    .services-grid--choice .service-index {
+        font-size: 1.5rem;
+        margin-bottom: 0;
+    }
+
+    .services-grid--choice .service-card h3,
+    .services-grid--choice .service-card--lead h3 {
+        font-size: 1.12rem;
+    }
+
+    .services-grid--choice .service-card p {
+        margin-bottom: 0;
+    }
+
+    .services-grid--choice .card-more {
+        padding-top: 6px;
+    }
+}
