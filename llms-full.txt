@@ -105,7 +105,7 @@ Sources : règlements officiels HYROX saison 26/27 (https://hyrox.com/rulebook)
 - Les 8 ateliers, dans l’ordre : SkiErg 1 000 m ; Sled Push 50 m ; Sled Pull 50 m ; Burpee Broad Jumps 80 m ; Rameur 1 000 m ; Farmers Carry 200 m ; Sandbag Lunges 100 m ; Wall Balls 100 répétitions.
 - Charges (Femmes Open / Hommes Open et Femmes Pro / Hommes Pro) : Sled Push 102 / 152 / 202 kg ; Sled Pull 78 / 103 / 153 kg ; Farmers Carry 2 × 16 / 2 × 24 / 2 × 32 kg ; Sandbag Lunges 10 / 20 / 30 kg ; Wall Balls 4 / 6 / 9 kg. Le poids des traîneaux inclut le traîneau.
 - Catégories : Solo Open, Solo Pro, Doubles (deux partenaires courent ensemble les 8 km et se partagent librement les ateliers), Relais (4 personnes, 2 km de course et 2 ateliers chacune).
-- Temps de Yohan, pour situer une course rapide : record personnel de 1h03 en solo (Bordeaux 2026) ; 1:09:30 en Pro (Vancouver 2025).
+- Durée : environ 1h30 en moyenne selon HYROX, sans temps limite. Conseil de Yohan : pour une première course, le Doubles (plus fun, à deux, plus motivant) ou le solo Open ; au moins trois courses en Open avant de passer en Pro.
 
 Pages du guide : https://www.yffcoaching.com/guide-hyrox/ (hub), une page par atelier (/guide-hyrox/skierg/, /sled-push/, /sled-pull/, /burpee-broad-jumps/, /rameur/, /farmers-carry/, /sandbag-lunges/, /wall-balls/), /guide-hyrox/allure-pacing/ (calculateur d’allure), /guide-hyrox/pro-open-doubles-relay/, /hyrox-ou-crossfit/, /faq-hyrox/, /comment-choisir-coach-hyrox/.
 
