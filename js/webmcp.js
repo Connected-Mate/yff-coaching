@@ -110,6 +110,18 @@
                         description: 'Coaching individuel à domicile, en extérieur ou en salle, à Toulouse Est, Balma, Montaudran et la Côte Pavée, en français ou en anglais.',
                         price: 'Packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Tarifs indicatifs.',
                         page: SITE + '/coach-sportif-toulouse/'
+                    },
+                    {
+                        name: 'Coaching perte de poids, remise en forme, prise de masse musculaire',
+                        description: 'Coaching et programme 100 % personnalisés pour l’objectif de la personne, en séances à Toulouse ou en ligne.',
+                        price: 'Sur devis, selon le nombre de séances. Tarif toujours personnalisé.',
+                        page: SITE + '/coach-sportif-toulouse/#objectifs'
+                    },
+                    {
+                        name: 'Préparation 10 km et semi-marathon',
+                        description: 'Plan 100 % personnalisé pour un 10 km ou un semi-marathon, à Toulouse ou en ligne. Chronos 2026 de Yohan : 38:38 au 10 km de Toulouse, 1:29:30 au semi-marathon de Paris.',
+                        price: 'À Toulouse : packs de 5, 10 ou 20 séances (55 à 65 € la séance). En ligne : 110 € le mois de test, 315 € les 3 mois, 595 € les 6 mois. Tarifs indicatifs.',
+                        page: SITE + '/preparation-10km-semi-marathon/'
                     }
                 ],
                 event: {

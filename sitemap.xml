@@ -171,4 +171,18 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/corporate/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/entreprises/"/>
     </url>
+    <url>
+        <loc>https://www.yffcoaching.com/preparation-10km-semi-marathon/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/preparation-10km-semi-marathon/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/10k-half-marathon-training/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/preparation-10km-semi-marathon/"/>
+    </url>
+    <url>
+        <loc>https://www.yffcoaching.com/en/10k-half-marathon-training/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.yffcoaching.com/preparation-10km-semi-marathon/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.yffcoaching.com/en/10k-half-marathon-training/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yffcoaching.com/preparation-10km-semi-marathon/"/>
+    </url>
 </urlset>
