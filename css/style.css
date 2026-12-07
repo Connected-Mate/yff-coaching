@@ -3943,6 +3943,19 @@ a.card:hover,
     background: var(--bg-dark);
 }
 
+/* Five cards: three on the first row, two wider ones on the second (no orphan card) */
+@media (min-width: 900px) {
+    .card-grid--3-2 {
+        grid-template-columns: repeat(6, 1fr);
+    }
+    .card-grid--3-2 > * {
+        grid-column: span 2;
+    }
+    .card-grid--3-2 > :nth-child(n+4) {
+        grid-column: span 3;
+    }
+}
+
 /* Facts grid on inner pages: hairlines instead of filled tiles */
 .facts:not(.facts--list) {
     gap: 0;
