@@ -4551,3 +4551,47 @@ a[data-wa][hidden] {
 .insta-grid figure img {
     cursor: zoom-in;
 }
+
+/* --- HYROX race order: 8 numbered stations, a red dot for each 1 km run --- */
+.prose ol.race-order {
+    list-style: none;
+    padding-left: 0;
+    margin: 18px 0;
+    display: grid;
+    gap: 6px;
+}
+.prose ol.race-order li + li { margin-top: 0; }
+.prose ol.race-order li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.race-order .race-run {
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+}
+.race-order .race-run::before {
+    content: '';
+    flex: none;
+    width: 8px;
+    height: 8px;
+    margin: 0 8px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+.race-order .race-station {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+.race-order .race-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1px solid var(--border-light);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
