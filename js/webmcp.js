@@ -40,7 +40,7 @@
                 role: 'Coach HYROX et coach sportif à Toulouse. Coaching 100 % personnalisé, construit sur les objectifs et le profil de chaque personne.',
                 location: 'Toulouse 31400, France',
                 areas_served: ['Toulouse', 'Toulouse Est', 'Balma', 'Montaudran', 'Côte Pavée'],
-                online: 'En ligne, il coache des athlètes dans le monde entier, notamment au Canada.',
+                online: 'En ligne, il coache des athlètes dans le monde entier.',
                 credentials: [
                     'Coach HYROX certifié',
                     'Ambassadeur HYROX Canada/USA, saisons 2024/25 et 2025/26',
@@ -157,7 +157,7 @@
                 role: 'HYROX coach and personal trainer in Toulouse, France. Fully personalised coaching, built on each person’s goals and profile.',
                 location: 'Toulouse 31400, France',
                 areas_served: ['Toulouse', 'East Toulouse', 'Balma', 'Montaudran', 'Côte Pavée'],
-                online: 'Online, he coaches athletes around the world, notably in Canada.',
+                online: 'Online, he coaches athletes in France and internationally.',
                 credentials: [
                     'Certified HYROX coach',
                     'HYROX Ambassador Canada/USA, 2024/25 and 2025/26 seasons',
