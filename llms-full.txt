@@ -17,8 +17,8 @@ Dernière mise à jour : 6 décembre 2026.
 
 ## Contact
 
-- WhatsApp : https://wa.me/yofirefit (lien par nom d’utilisateur, aucun numéro)
-- Message Instagram : https://ig.me/m/yofirefit
+- WhatsApp : https://wa.me/yofirefit (lien par nom d’utilisateur, aucun numéro)
+- Message Instagram : https://ig.me/m/yofirefit
 - E-mail : yff.coaching@gmail.com
 - Instagram : https://www.instagram.com/yofirefit
 - Pour réserver ou poser une question, le plus simple est un message WhatsApp (https://wa.me/yofirefit), sinon Instagram (https://ig.me/m/yofirefit) ou e-mail. Le site n’a ni formulaire, ni paiement, ni réservation en ligne.
@@ -32,11 +32,12 @@ Dernière mise à jour : 6 décembre 2026.
 - CrossFit Level 1.
 - 20+ courses HYROX réalisées en tant qu’athlète.
 - 100+ athlètes accompagnés sur des courses HYROX.
+- Juge et bénévole sur plus d’une dizaine d’événements HYROX : il connaît le règlement officiel dans le détail.
 - Ses propres courses HYROX, avec les liens vers les résultats officiels : https://www.yffcoaching.com/resultats-athletes/
 
 ## Courses officielles de Yohan (results.hyrox.com)
 
-Ses propres courses, séparées des courses de ses athlètes. Vérifié le 5 décembre 2026.
+Ses propres courses, séparées des courses de ses athlètes. Vérifié le 7 décembre 2026 (liste établie avec hyresult.com, chaque temps contrôlé sur results.hyrox.com).
 
 | Course | Année | Format | Temps | Résultat officiel |
 |---|---|---|---|---|
@@ -45,16 +46,27 @@ Ses propres courses, séparées des courses de ses athlètes. Vérifié le 5 dé
 | HYROX Toronto | 2024 | Solo Open | 1:12:34 | https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=JGDMS4JI181727&lang=EN_CAP&event=H_JGDMS4JI89A |
 | HYROX Chicago | 2024 | Double mixte | 1:09:51 | https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=JGDMS4JI1E89F2&lang=EN_CAP&event=HD_JGDMS4JI918 |
 | HYROX Washington D.C. | 2025 | Solo Open | 1:09:17 | https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=LR3MS4JI2CAC17&lang=EN_CAP&event=H_LR3MS4JIA40 |
+| HYROX Washington D.C. | 2025 | Double hommes | 1:02:55 | https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=LR3MS4JI2CA6A8&lang=EN_CAP&event=HD_LR3MS4JIA40 |
 | HYROX Miami Beach | 2025 | Solo Pro | 1:17:55 | https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=LR3MS4JI2ECE0E&lang=EN_CAP&event=HPRO_LR3MS4JIAA3 |
+| HYROX Toronto | 2025 | Solo Open | 1:05:37 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI3DAB86&lang=EN_CAP&event=H_LR3MS4JICD5 |
+| HYROX Toronto | 2025 | Double mixte | 1:06:05 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI3DBEA8&lang=EN_CAP&event=HD_LR3MS4JICD6 |
+| HYROX Toronto | 2025 | Relais mixte, 2e place | 58:27 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI3ED3EC&lang=EN_CAP&event=HMR_LR3MS4JICD7 |
 | HYROX Vancouver | 2025 | Solo Pro | 1:09:30 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI44CC75&lang=EN_CAP&event=HPRO_LR3MS4JI120E |
+| HYROX Turin | 2026 | Double mixte | 1:02:18 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI462693&lang=EN_CAP&event=HD_LR3MS4JI12AE |
+| HYROX Nice | 2026 | Double mixte | 1:01:03 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI46B6D4&lang=EN_CAP&event=HD_LR3MS4JI1313 |
+| HYROX Paris | 2026 | Double Pro hommes | 58:06 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI4F1CE9&lang=EN_CAP&event=HDP_LR3MS4JI1559 |
 | HYROX Lyon | 2026 | Solo Pro | 1:14:16 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI51FBA4&lang=EN_CAP&event=HPRO_LR3MS4JI162D |
+| HYROX Rimini | 2026 | Double mixte | 1:01:40 | https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI52B5AF&lang=EN_CAP&event=HD_LR3MS4JI1698 |
+| HYROX Bordeaux | 2026 | Solo Open | 1:03:55 | https://results.hyrox.com/season-9/?content=detail&fpid=list&pid=list&idp=LR3MS4JI5930F9&lang=EN_CAP&event=H_LR3MS4JI17D7 |
+| HYROX Barcelona | 2026 | Double mixte | 1:00:32 | https://results.hyrox.com/season-9/?content=detail&fpid=list&pid=list&idp=LR3MS4JI5BD31C&lang=EN_CAP&event=HD_LR3MS4JI19B6 |
 
-- Record personnel : 1h03.
-- Dernières courses : HYROX Barcelona en Double mixte et HYROX Bordeaux en Solo Open.
+- Record personnel en solo : 1h03 (1:03:55, HYROX Bordeaux 2026, Solo Open).
+- Dernière course : HYROX Barcelona 2026 en Double mixte (1:00:32).
+- Relais : 2e en Relais mixte à HYROX Toronto 2025 (58:27).
 - Meilleur temps en Pro : 1:09:30 (HYROX Vancouver 2025).
 - Page : https://www.yffcoaching.com/resultats-athletes/
 
-Résultats officiels d’athlètes coachés par Yohan (meilleur résultat récent, avec leur accord, vérifiés le 7 décembre 2026) :
+Résultats officiels d’athlètes coachés par Yohan (meilleur résultat récent, avec leur accord, vérifiés le 7 décembre 2026) :
 
 | Athlète | Course | Année | Format | Temps | Résultat officiel |
 |---|---|---|---|---|---|
@@ -74,26 +86,26 @@ Tout le coaching est personnalisé : chaque programme part des objectifs, du ni
 
 | Offre | Pour qui | Tarif | Page |
 |---|---|---|---|
-| Coaching HYROX personnalisé | Toute personne qui prépare une HYROX, en ligne, à Toulouse ou en petit groupe ; la page présente la méthode et compare les formules | En ligne : 110 € le mois de test, 315 € les 3 mois, 595 € les 6 mois. Individuel à Toulouse : packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Petit groupe en extérieur à Toulouse : sur devis | https://www.yffcoaching.com/coaching-hyrox-personnalise/ |
-| Préparation HYROX à Toulouse | Première course ou objectif de temps, notamment HYROX Toulouse 2027 ; en individuel, en petit groupe ou en ligne | Individuel à Toulouse : packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Petit groupe en extérieur à Toulouse : sur devis. En ligne : 315 € les 3 mois | https://www.yffcoaching.com/preparation-hyrox-toulouse/ |
+| Coaching HYROX personnalisé | Toute personne qui prépare une HYROX, en ligne, à Toulouse ou en petit groupe ; la page présente la méthode et compare les formules | En ligne : 110 € le mois de test, 315 € les 3 mois, 595 € les 6 mois. Individuel à Toulouse : packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Petit groupe en extérieur à Toulouse : sur devis | https://www.yffcoaching.com/coaching-hyrox-personnalise/ |
+| Préparation HYROX à Toulouse | Première course ou objectif de temps, notamment HYROX Toulouse 2027 ; en individuel, en petit groupe ou en ligne | Individuel à Toulouse : packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Petit groupe en extérieur à Toulouse : sur devis. En ligne : 315 € les 3 mois | https://www.yffcoaching.com/preparation-hyrox-toulouse/ |
 | Coach HYROX en ligne | Suivi individuel à distance, où que l’on habite : programme écrit pour la personne, analyse de course, plan de course | 315 € les 3 mois, 595 € les 6 mois (mois de test : 110 €) | https://www.yffcoaching.com/coach-hyrox-en-ligne/ |
-| Coaching personnel à Toulouse | Séances individuelles à domicile, en extérieur ou en salle, en français ou en anglais | packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05 | https://www.yffcoaching.com/coach-sportif-toulouse/ |
+| Coaching personnel à Toulouse | Séances individuelles à domicile, en extérieur ou en salle, en français ou en anglais | Packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05 | https://www.yffcoaching.com/coach-sportif-toulouse/ |
 
-- Tous les tarifs sont indicatifs : ils peuvent varier selon les cas particuliers, et le tarif est toujours personnalisé.
-- Petit groupe : séances en extérieur à Toulouse, sur devis.
-- Premier bilan offert : gratuit et sans engagement, c’est la première étape pour tout nouveau contact.
-- Coaching entreprise et événements : Yohan a déjà coaché dans des entreprises comme Hermès ; il anime aussi team-building, événements d’entreprise, enterrements de vie de jeune fille et autres événements sportifs privés. Tarif sur devis. Page : https://www.yffcoaching.com/entreprises/ (formules : séance découverte ou événement, programme régulier sur site, préparation d’équipe à une course HYROX ; sur site ou en extérieur, Toulouse et métropole, en français ou en anglais)
-- Nouveau au printemps-été 2027 : cours de course à pied et séances HYROX de « compromised running » (courir sous fatigue) à Toulouse.
+- Tous les tarifs sont indicatifs : ils peuvent varier selon les cas, et le tarif est toujours adapté à ta situation.
+- Petit groupe : séances en extérieur à Toulouse, sur devis.
+- Premier bilan offert : gratuit et sans engagement, c’est la première étape pour tout nouveau contact.
+- Coaching entreprise et événements : Yohan a déjà coaché dans des entreprises comme Hermès ; il anime aussi team-building, événements d’entreprise, enterrements de vie de jeune fille et autres événements sportifs privés. Tarif sur devis. Page : https://www.yffcoaching.com/entreprises/ (formules : séance découverte ou événement, programme régulier sur site, préparation d’équipe à une course HYROX ; sur site ou en extérieur, à Toulouse et dans sa métropole, en français ou en anglais)
+- Nouveau au printemps-été 2027 : cours de course à pied et séances HYROX de « compromised running » (courir sous fatigue) à Toulouse.
 
 ## Guide HYROX : faits officiels repris sur le site
 
 Sources : règlements officiels HYROX saison 26/27 (https://hyrox.com/rulebook) et https://hyrox.com/the-fitness-race/, consultés le 6 décembre 2026. Les charges peuvent changer d’une saison à l’autre : vérifier sur hyrox.com.
 
-- Format : 1 km de course, puis un atelier, huit fois de suite. Au total 8 km de course et 8 ateliers, toujours dans le même ordre.
-- Les 8 ateliers, dans l’ordre : SkiErg 1 000 m ; Sled Push 50 m ; Sled Pull 50 m ; Burpee Broad Jumps 80 m ; Rameur 1 000 m ; Farmers Carry 200 m ; Sandbag Lunges 100 m ; Wall Balls 100 répétitions.
-- Charges (Femmes Open / Hommes Open et Femmes Pro / Hommes Pro) : Sled Push 102 / 152 / 202 kg ; Sled Pull 78 / 103 / 153 kg ; Farmers Carry 2 × 16 / 2 × 24 / 2 × 32 kg ; Sandbag Lunges 10 / 20 / 30 kg ; Wall Balls 4 / 6 / 9 kg. Le poids des traîneaux inclut le traîneau.
-- Catégories : Solo Open, Solo Pro, Doubles (deux partenaires courent ensemble les 8 km et se partagent librement les ateliers), Relais (4 personnes, 2 km de course et 2 ateliers chacune).
-- Temps de Yohan, pour situer une course rapide : record personnel de 1h03 ; 1:09:30 en Pro (Vancouver 2025).
+- Format : 1 km de course, puis un atelier, huit fois de suite. Au total 8 km de course et 8 ateliers, toujours dans le même ordre.
+- Les 8 ateliers, dans l’ordre : SkiErg 1 000 m ; Sled Push 50 m ; Sled Pull 50 m ; Burpee Broad Jumps 80 m ; Rameur 1 000 m ; Farmers Carry 200 m ; Sandbag Lunges 100 m ; Wall Balls 100 répétitions.
+- Charges (Femmes Open / Hommes Open et Femmes Pro / Hommes Pro) : Sled Push 102 / 152 / 202 kg ; Sled Pull 78 / 103 / 153 kg ; Farmers Carry 2 × 16 / 2 × 24 / 2 × 32 kg ; Sandbag Lunges 10 / 20 / 30 kg ; Wall Balls 4 / 6 / 9 kg. Le poids des traîneaux inclut le traîneau.
+- Catégories : Solo Open, Solo Pro, Doubles (deux partenaires courent ensemble les 8 km et se partagent librement les ateliers), Relais (4 personnes, 2 km de course et 2 ateliers chacune).
+- Temps de Yohan, pour situer une course rapide : record personnel de 1h03 en solo (Bordeaux 2026) ; 1:09:30 en Pro (Vancouver 2025).
 
 Pages du guide : https://www.yffcoaching.com/guide-hyrox/ (hub), une page par atelier (/guide-hyrox/skierg/, /sled-push/, /sled-pull/, /burpee-broad-jumps/, /rameur/, /farmers-carry/, /sandbag-lunges/, /wall-balls/), /guide-hyrox/allure-pacing/ (calculateur d’allure), /guide-hyrox/pro-open-doubles-relay/, /hyrox-ou-crossfit/, /faq-hyrox/, /comment-choisir-coach-hyrox/.
 
@@ -112,7 +124,7 @@ Réponses tirées des pages du site.
 Yohan Plier est basé à Toulouse (31400). Il coache en séances individuelles sur rendez-vous, à domicile, en extérieur ou en salle, à Toulouse et dans l’Est toulousain. Il suit aussi des athlètes à distance, dans le monde entier.
 
 ### Quel est le prix du coaching ?
-Le coaching HYROX en ligne coûte 315 € les 3 mois ou 595 € les 6 mois, avec un mois de test à 110 €. Les séances individuelles à Toulouse se prennent en packs de 5, 10 ou 20 séances, de 55 à 65 € la séance. Ces tarifs sont indicatifs et toujours adaptés à la situation de chaque personne.
+Le coaching HYROX en ligne coûte 315 € les 3 mois ou 595 € les 6 mois, avec un mois de test à 110 €. Les séances individuelles à Toulouse se prennent en packs de 5, 10 ou 20 séances, de 55 à 65 € la séance. Ces tarifs sont indicatifs et toujours adaptés à la situation de chaque personne.
 
 ### Peut-on commencer en étant débutant ?
 Oui. Yohan coache tous les niveaux, de la première course HYROX au podium. Le programme part de ton niveau actuel et de tes disponibilités.
@@ -137,7 +149,7 @@ HYROX Toulouse 2027 a lieu du mercredi 3 au dimanche 7 février 2027, au MEETT.
 
 ## English summary
 
-- Who: Yohan Plier (YFF Coaching), certified HYROX coach and personal trainer in Toulouse, France. HYROX Ambassador Canada/USA for the 2024/25 and 25/26 seasons, sport science degree (STAPS, Université Paris Descartes), Licence Professionnelle Métiers de la Forme, CrossFit Level 1. Personal record 1h03; latest races HYROX Barcelona in Mixed Doubles and HYROX Bordeaux in Solo Open; best Pro time 1:09:30 (Vancouver 2025). 20+ HYROX races as an athlete; 100+ athletes coached through HYROX races.
+- Who: Yohan Plier (YFF Coaching), certified HYROX coach and personal trainer in Toulouse, France. HYROX Ambassador Canada/USA for the 2024/25 and 25/26 seasons, sports science degree (STAPS, Université Paris Descartes), Licence Professionnelle Métiers de la Forme, CrossFit Level 1. Solo personal record 1h03 (1:03:55, HYROX Bordeaux 2026, Solo Open); latest race HYROX Barcelona 2026 in Mixed Doubles (1:00:32); 2nd in the Mixed Relay at HYROX Toronto 2025; best Pro time 1:09:30 (Vancouver 2025). 20+ HYROX races as an athlete; 100+ athletes coached through HYROX races. He has also been a judge and volunteer at more than ten HYROX events and knows the official rulebook in detail.
 - Where: Toulouse 31400 and the east side (Balma, Montaudran, Côte Pavée). Online, he coaches athletes around the world, notably in Canada.
 - What: fully personalised coaching, no generic programmes. HYROX race preparation (including HYROX Toulouse 2027), one-to-one personal training in English or French, and one-to-one online coaching.
 - Prices: online HYROX coaching €315 for 3 months or €595 for 6 months, with a €110 trial month. In-person one-to-one sessions: packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05.

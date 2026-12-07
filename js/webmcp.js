@@ -37,7 +37,7 @@
             coach: {
                 name: 'Yohan Plier',
                 business: 'YFF Coaching (Your Functional Fitness, #YFFACADEMY)',
-                role: 'Coach HYROX et coach sportif à Toulouse. Coaching 100 % personnalisé, construit sur les objectifs et le profil de chaque personne.',
+                role: 'Coach HYROX et coach sportif à Toulouse. Coaching 100 % personnalisé, construit sur les objectifs et le profil de chaque personne.',
                 location: 'Toulouse 31400, France',
                 areas_served: ['Toulouse', 'Toulouse Est', 'Balma', 'Montaudran', 'Côte Pavée'],
                 online: 'En ligne, il coache des athlètes dans le monde entier, notamment au Canada.',
@@ -48,21 +48,31 @@
                     'Licence Professionnelle Métiers de la Forme',
                     'CrossFit Level 1'
                 ],
-                track_record: ['20+ courses HYROX réalisées en tant qu’athlète', '100+ athlètes accompagnés sur des courses HYROX'],
-                personal_record: '1h03',
+                track_record: ['20+ courses HYROX réalisées en tant qu’athlète', '100+ athlètes accompagnés sur des courses HYROX', 'Juge et bénévole sur plus d’une dizaine d’événements HYROX'],
+                personal_record: '1h03 (1:03:55, HYROX Bordeaux 2026, Solo Open)',
                 latest_races: ['HYROX Barcelona – Double mixte', 'HYROX Bordeaux – Solo Open'],
                 own_race_results: SITE + '/resultats-athletes/',
                 profile_page: SITE + '/yohan/',
-                own_races_checked: '2026-12-05',
+                own_races_checked: '2026-12-07',
                 own_races: [
                     { race: 'HYROX Paris 2023', format: 'Double hommes', time: '1:13:11', url: 'https://results.hyrox.com/season-6/?content=detail&fpid=list&pid=list&idp=JGDMS4JI89CD7&lang=EN_CAP&event=HD_JGDMS4JI579' },
                     { race: 'HYROX New York 2024', format: 'Solo Open', time: '1:17:28', url: 'https://results.hyrox.com/season-6/?content=detail&fpid=list&pid=list&idp=JGDMS4JI1246C3&lang=EN_CAP&event=H_JGDMS4JI7E7' },
                     { race: 'HYROX Toronto 2024', format: 'Solo Open', time: '1:12:34', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=JGDMS4JI181727&lang=EN_CAP&event=H_JGDMS4JI89A' },
                     { race: 'HYROX Chicago 2024', format: 'Double mixte', time: '1:09:51', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=JGDMS4JI1E89F2&lang=EN_CAP&event=HD_JGDMS4JI918' },
                     { race: 'HYROX Washington D.C. 2025', format: 'Solo Open', time: '1:09:17', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=LR3MS4JI2CAC17&lang=EN_CAP&event=H_LR3MS4JIA40' },
+                    { race: 'HYROX Washington D.C. 2025', format: 'Double hommes', time: '1:02:55', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=LR3MS4JI2CA6A8&lang=EN_CAP&event=HD_LR3MS4JIA40' },
                     { race: 'HYROX Miami Beach 2025', format: 'Solo Pro', time: '1:17:55', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=LR3MS4JI2ECE0E&lang=EN_CAP&event=HPRO_LR3MS4JIAA3' },
+                    { race: 'HYROX Toronto 2025', format: 'Solo Open', time: '1:05:37', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI3DAB86&lang=EN_CAP&event=H_LR3MS4JICD5' },
+                    { race: 'HYROX Toronto 2025', format: 'Double mixte', time: '1:06:05', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI3DBEA8&lang=EN_CAP&event=HD_LR3MS4JICD6' },
+                    { race: 'HYROX Toronto 2025', format: 'Relais mixte, 2e place', time: '58:27', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI3ED3EC&lang=EN_CAP&event=HMR_LR3MS4JICD7' },
                     { race: 'HYROX Vancouver 2025', format: 'Solo Pro', time: '1:09:30', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI44CC75&lang=EN_CAP&event=HPRO_LR3MS4JI120E' },
-                    { race: 'HYROX Lyon 2026', format: 'Solo Pro', time: '1:14:16', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI51FBA4&lang=EN_CAP&event=HPRO_LR3MS4JI162D' }
+                    { race: 'HYROX Turin 2026', format: 'Double mixte', time: '1:02:18', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI462693&lang=EN_CAP&event=HD_LR3MS4JI12AE' },
+                    { race: 'HYROX Nice 2026', format: 'Double mixte', time: '1:01:03', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI46B6D4&lang=EN_CAP&event=HD_LR3MS4JI1313' },
+                    { race: 'HYROX Paris 2026', format: 'Double Pro hommes', time: '58:06', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI4F1CE9&lang=EN_CAP&event=HDP_LR3MS4JI1559' },
+                    { race: 'HYROX Lyon 2026', format: 'Solo Pro', time: '1:14:16', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI51FBA4&lang=EN_CAP&event=HPRO_LR3MS4JI162D' },
+                    { race: 'HYROX Rimini 2026', format: 'Double mixte', time: '1:01:40', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI52B5AF&lang=EN_CAP&event=HD_LR3MS4JI1698' },
+                    { race: 'HYROX Bordeaux 2026', format: 'Solo Open', time: '1:03:55', url: 'https://results.hyrox.com/season-9/?content=detail&fpid=list&pid=list&idp=LR3MS4JI5930F9&lang=EN_CAP&event=H_LR3MS4JI17D7' },
+                    { race: 'HYROX Barcelona 2026', format: 'Double mixte', time: '1:00:32', url: 'https://results.hyrox.com/season-9/?content=detail&fpid=list&pid=list&idp=LR3MS4JI5BD31C&lang=EN_CAP&event=HD_LR3MS4JI19B6' }
                 ],
                 languages: ['français', 'anglais'],
                 availability: 'Sur rendez-vous',
@@ -75,19 +85,19 @@
             services: {
                 currency: 'EUR',
                 booking: 'Sur rendez-vous, par WhatsApp, message Instagram ou e-mail (voir get_contact_link). Premier bilan offert.',
-                approach: 'Uniquement du coaching personnalisé : pas de programme générique.',
+                approach: 'Uniquement du coaching personnalisé : pas de programme générique.',
                 overview_page: SITE + '/coaching-hyrox-personnalise/',
                 services: [
                     {
                         name: 'Préparation HYROX à Toulouse',
-                        description: 'Préparation personnalisée à une course HYROX, dont HYROX Toulouse 2027 : en individuel, en petit groupe ou à distance.',
-                        price: 'Séances individuelles à Toulouse : packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Petit groupe en extérieur à Toulouse : sur devis. En ligne : 315 € les 3 mois.',
+                        description: 'Préparation personnalisée à une course HYROX, dont HYROX Toulouse 2027 : en individuel, en petit groupe ou à distance.',
+                        price: 'Séances individuelles à Toulouse : packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Petit groupe en extérieur à Toulouse : sur devis. En ligne : 315 € les 3 mois.',
                         page: SITE + '/preparation-hyrox-toulouse/'
                     },
                     {
                         name: 'Coach HYROX en ligne',
-                        description: 'Suivi individuel à distance : programme HYROX écrit pour la personne, analyse de course et plan de course.',
-                        price: '315 € les 3 mois, 595 € les 6 mois (mois de test : 110 €)',
+                        description: 'Suivi individuel à distance : programme HYROX écrit pour la personne, analyse de course et plan de course.',
+                        price: '315 € les 3 mois, 595 € les 6 mois (mois de test : 110 €)',
                         prices: [
                             { duration: '1 mois (test)', amount: 110 },
                             { duration: '3 mois', amount: 315 },
@@ -98,7 +108,7 @@
                     {
                         name: 'Coaching personnel à Toulouse',
                         description: 'Coaching individuel à domicile, en extérieur ou en salle, à Toulouse Est, Balma, Montaudran et la Côte Pavée, en français ou en anglais.',
-                        price: 'packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Tarifs indicatifs.',
+                        price: 'Packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Tarifs indicatifs.',
                         page: SITE + '/coach-sportif-toulouse/'
                     }
                 ],
@@ -111,7 +121,7 @@
                 },
                 hyrox_guide: {
                     page: SITE + '/guide-hyrox/',
-                    format: '1 km de course puis un atelier, huit fois : 8 km de course et 8 ateliers, toujours dans le même ordre.',
+                    format: '1 km de course puis un atelier, huit fois : 8 km de course et 8 ateliers, toujours dans le même ordre.',
                     stations: ['SkiErg 1 000 m', 'Sled Push 50 m', 'Sled Pull 50 m', 'Burpee Broad Jumps 80 m', 'Rameur 1 000 m', 'Farmers Carry 200 m', 'Sandbag Lunges 100 m', 'Wall Balls 100 répétitions'],
                     divisions_page: SITE + '/guide-hyrox/pro-open-doubles-relay/',
                     pacing_calculator: SITE + '/guide-hyrox/allure-pacing/',
@@ -126,7 +136,7 @@
                 personal_training: 'Bonjour Yohan, je viens du site YFF (Coaching personnel)',
                 online_coaching: 'Bonjour Yohan, je viens du site YFF (Coaching en ligne)'
             },
-            contactNote: 'Ce lien ouvre WhatsApp avec un message pré-rempli (ou Instagram en second choix). Rien n’est envoyé tant que la personne n’appuie pas elle-même sur Envoyer.'
+            contactNote: 'Ce lien ouvre WhatsApp avec un message prérempli (ou Instagram en second choix). Rien n’est envoyé tant que la personne n’appuie pas elle-même sur Envoyer.'
         },
         en: {
             coach: {
@@ -139,25 +149,35 @@
                 credentials: [
                     'Certified HYROX coach',
                     'HYROX Ambassador Canada/USA, 2024/25 and 25/26 seasons',
-                    'Sport science degree (STAPS), Université Paris Descartes',
+                    'Sports science degree (STAPS), Université Paris Descartes',
                     'Licence Professionnelle Métiers de la Forme (professional fitness degree)',
                     'CrossFit Level 1'
                 ],
-                track_record: ['20+ HYROX races as an athlete', '100+ athletes coached through HYROX races'],
-                personal_record: '1h03',
+                track_record: ['20+ HYROX races as an athlete', '100+ athletes coached through HYROX races', 'Judge and volunteer at more than ten HYROX events'],
+                personal_record: '1h03 (1:03:55, HYROX Bordeaux 2026, Solo Open)',
                 latest_races: ['HYROX Barcelona – Mixed Doubles', 'HYROX Bordeaux – Solo Open'],
                 own_race_results: SITE + '/resultats-athletes/',
                 profile_page: SITE + '/en/about-yohan/',
-                own_races_checked: '2026-12-05',
+                own_races_checked: '2026-12-07',
                 own_races: [
                     { race: 'HYROX Paris 2023', format: 'Men’s Doubles', time: '1:13:11', url: 'https://results.hyrox.com/season-6/?content=detail&fpid=list&pid=list&idp=JGDMS4JI89CD7&lang=EN_CAP&event=HD_JGDMS4JI579' },
                     { race: 'HYROX New York 2024', format: 'Solo Open', time: '1:17:28', url: 'https://results.hyrox.com/season-6/?content=detail&fpid=list&pid=list&idp=JGDMS4JI1246C3&lang=EN_CAP&event=H_JGDMS4JI7E7' },
                     { race: 'HYROX Toronto 2024', format: 'Solo Open', time: '1:12:34', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=JGDMS4JI181727&lang=EN_CAP&event=H_JGDMS4JI89A' },
                     { race: 'HYROX Chicago 2024', format: 'Mixed Doubles', time: '1:09:51', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=JGDMS4JI1E89F2&lang=EN_CAP&event=HD_JGDMS4JI918' },
                     { race: 'HYROX Washington D.C. 2025', format: 'Solo Open', time: '1:09:17', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=LR3MS4JI2CAC17&lang=EN_CAP&event=H_LR3MS4JIA40' },
+                    { race: 'HYROX Washington D.C. 2025', format: 'Men’s Doubles', time: '1:02:55', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=LR3MS4JI2CA6A8&lang=EN_CAP&event=HD_LR3MS4JIA40' },
                     { race: 'HYROX Miami Beach 2025', format: 'Solo Pro', time: '1:17:55', url: 'https://results.hyrox.com/season-7/?content=detail&fpid=list&pid=list&idp=LR3MS4JI2ECE0E&lang=EN_CAP&event=HPRO_LR3MS4JIAA3' },
+                    { race: 'HYROX Toronto 2025', format: 'Solo Open', time: '1:05:37', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI3DAB86&lang=EN_CAP&event=H_LR3MS4JICD5' },
+                    { race: 'HYROX Toronto 2025', format: 'Mixed Doubles', time: '1:06:05', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI3DBEA8&lang=EN_CAP&event=HD_LR3MS4JICD6' },
+                    { race: 'HYROX Toronto 2025', format: 'Mixed Relay, 2nd place', time: '58:27', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI3ED3EC&lang=EN_CAP&event=HMR_LR3MS4JICD7' },
                     { race: 'HYROX Vancouver 2025', format: 'Solo Pro', time: '1:09:30', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI44CC75&lang=EN_CAP&event=HPRO_LR3MS4JI120E' },
-                    { race: 'HYROX Lyon 2026', format: 'Solo Pro', time: '1:14:16', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI51FBA4&lang=EN_CAP&event=HPRO_LR3MS4JI162D' }
+                    { race: 'HYROX Turin 2026', format: 'Mixed Doubles', time: '1:02:18', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI462693&lang=EN_CAP&event=HD_LR3MS4JI12AE' },
+                    { race: 'HYROX Nice 2026', format: 'Mixed Doubles', time: '1:01:03', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI46B6D4&lang=EN_CAP&event=HD_LR3MS4JI1313' },
+                    { race: 'HYROX Paris 2026', format: 'Men’s Pro Doubles', time: '58:06', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI4F1CE9&lang=EN_CAP&event=HDP_LR3MS4JI1559' },
+                    { race: 'HYROX Lyon 2026', format: 'Solo Pro', time: '1:14:16', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI51FBA4&lang=EN_CAP&event=HPRO_LR3MS4JI162D' },
+                    { race: 'HYROX Rimini 2026', format: 'Mixed Doubles', time: '1:01:40', url: 'https://results.hyrox.com/season-8/?content=detail&fpid=list&pid=list&idp=LR3MS4JI52B5AF&lang=EN_CAP&event=HD_LR3MS4JI1698' },
+                    { race: 'HYROX Bordeaux 2026', format: 'Solo Open', time: '1:03:55', url: 'https://results.hyrox.com/season-9/?content=detail&fpid=list&pid=list&idp=LR3MS4JI5930F9&lang=EN_CAP&event=H_LR3MS4JI17D7' },
+                    { race: 'HYROX Barcelona 2026', format: 'Mixed Doubles', time: '1:00:32', url: 'https://results.hyrox.com/season-9/?content=detail&fpid=list&pid=list&idp=LR3MS4JI5BD31C&lang=EN_CAP&event=HD_LR3MS4JI19B6' }
                 ],
                 languages: ['French', 'English'],
                 availability: 'By appointment',
@@ -169,14 +189,14 @@
             },
             services: {
                 currency: 'EUR',
-                booking: 'By appointment, over WhatsApp, Instagram message or email (see get_contact_link). First assessment free.',
+                booking: 'By appointment, over WhatsApp, Instagram message or email (see get_contact_link). The first assessment is free.',
                 approach: 'Personalised coaching only: no generic programmes.',
                 overview_page: SITE + '/en/hyrox-coaching/',
                 services: [
                     {
                         name: 'HYROX preparation in Toulouse',
                         description: 'Personalised preparation for a HYROX race, including HYROX Toulouse 2027: one-to-one, small group or remote.',
-                        price: 'One-to-one sessions in Toulouse: packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05. Small group outdoors in Toulouse: on quote. Online: €315 for 3 months.',
+                        price: 'One-to-one sessions in Toulouse: packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05. Small group outdoors in Toulouse: price on request. Online: €315 for 3 months.',
                         page: SITE + '/en/hyrox-coach-toulouse/'
                     },
                     {
@@ -193,7 +213,7 @@
                     {
                         name: 'Personal training in Toulouse',
                         description: 'One-to-one coaching at home, outdoors or in a gym, in East Toulouse, Balma, Montaudran and Côte Pavée, in English or French.',
-                        price: 'packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05. Indicative prices.',
+                        price: 'Packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05. Indicative prices.',
                         page: SITE + '/en/personal-trainer-toulouse/'
                     }
                 ],
@@ -278,7 +298,7 @@
     var TOOLS = [
         {
             name: 'get_coach_info',
-            description: 'Returns who Yohan Plier (YFF Coaching) is: HYROX coach and personal trainer in Toulouse, France. Gives his qualifications, track record, areas served (including online coaching worldwide), the studio where he works, languages and contact details. Use it for any question about the coach himself.',
+            description: 'Returns who Yohan Plier (YFF Coaching) is: HYROX coach and personal trainer in Toulouse, France. Gives his qualifications, track record, areas served (including online coaching worldwide), languages and contact details. Use it for any question about the coach himself.',
             inputSchema: { type: 'object', properties: { lang: LANG_PROP } },
             annotations: READ_ONLY,
             execute: function (input) { return copy(FACTS[pickLang(input)].coach); }
