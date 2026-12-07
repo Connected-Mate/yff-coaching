@@ -43,7 +43,7 @@
                 online: 'En ligne, il coache des athlètes dans le monde entier, notamment au Canada.',
                 credentials: [
                     'Coach HYROX certifié',
-                    'Ambassadeur HYROX Canada/USA, saisons 2024/25 et 25/26',
+                    'Ambassadeur HYROX Canada/USA, saisons 2024/25 et 2025/26',
                     'STAPS, Université Paris Descartes',
                     'Licence Professionnelle Métiers de la Forme',
                     'CrossFit Level 1'
@@ -148,7 +148,7 @@
                 online: 'Online, he coaches athletes around the world, notably in Canada.',
                 credentials: [
                     'Certified HYROX coach',
-                    'HYROX Ambassador Canada/USA, 2024/25 and 25/26 seasons',
+                    'HYROX Ambassador Canada/USA, 2024/25 and 2025/26 seasons',
                     'Sports science degree (STAPS), Université Paris Descartes',
                     'Licence Professionnelle Métiers de la Forme (professional fitness degree)',
                     'CrossFit Level 1'
