@@ -8,13 +8,11 @@
     'use strict';
 
     // --- WhatsApp: ONE place to switch it on ---
-    // Yohan does not want his phone number anywhere (07/12/2026), so the site can only
-    // link WhatsApp through his WhatsApp username (links like https://wa.me/<username>,
-    // once WhatsApp opens usernames; reservation only for now). Put the username here
-    // (without @) and every WhatsApp option marked data-wa (contact window, contact
-    // lines, footer icon) appears with that link. Empty = WhatsApp stays hidden and the
-    // buttons keep going to Instagram direct messages.
-    var WHATSAPP_USERNAME = '';
+    // Yohan does not want his phone number anywhere (07/12/2026): WhatsApp goes through
+    // his WhatsApp username link, https://wa.me/<username> (confirmed: yofirefit). The
+    // pages already carry static wa.me/yofirefit links; this setting rebuilds every
+    // a[data-wa] link from it, so changing the username here updates them all.
+    var WHATSAPP_USERNAME = 'yofirefit';
 
     var doc = document;
     var body = doc.body;

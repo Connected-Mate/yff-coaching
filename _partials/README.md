@@ -83,7 +83,7 @@ Instagram / e-mail / call, part of the footer) when JavaScript runs, and goes st
 
 Never `href="#"`.
 
-**Contact mode (07/12/2026).** No phone number anywhere, not even inside links. Every contact button goes to Instagram direct messages (`https://ig.me/m/yofirefit`). WhatsApp options are written as `<a data-wa="<encoded prefilled text>" … hidden>` and only appear once `WHATSAPP_USERNAME` is set at the top of `js/main.js` (WhatsApp username links, `wa.me/<username>`). Never write a `wa.me/<number>` link.
+**Contact mode (07/12/2026).** No phone number anywhere, not even inside links. WhatsApp goes through Yohan's username link `https://wa.me/yofirefit` (with `?text=` per page); it is the main contact. Instagram direct messages (`https://ig.me/m/yofirefit`) and e-mail are the other choices. WhatsApp links carry `data-wa="<encoded prefilled text>"`; `WHATSAPP_USERNAME` at the top of `js/main.js` rebuilds them. Never write a `wa.me/<number>` link.
 (no chooser). Every closing call to action has a primary `Écrire sur WhatsApp` / `Message me on WhatsApp` button and,
 right under its buttons, the contact line:
 
