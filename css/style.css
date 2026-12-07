@@ -2298,15 +2298,27 @@ a.lang-switch {
 
 .en-bref ul {
     display: grid;
-    gap: 8px;
+    gap: 14px;
 }
 
 .en-bref li {
     position: relative;
     padding-left: 20px;
-    color: var(--text-primary);
-    font-size: 0.98rem;
+    color: var(--text-secondary);
+    font-size: 1rem;
     line-height: 1.55;
+}
+
+.en-bref li strong {
+    display: block;
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.en-bref li a {
+    color: var(--accent-light);
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 
 .en-bref li::before {
