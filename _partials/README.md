@@ -99,6 +99,7 @@ right under its buttons, the contact line:
 - Menu (06/12/2026): Coaching HYROX, Guide HYROX, HYROX Toulouse 2027, Résultats, Qui est Yohan + the WhatsApp button (EN: HYROX Coaching, HYROX in Toulouse, Personal Training, What is HYROX?, About Yohan). Everything else is in the footer.
 - The French footer has three link groups (Coaching, Guide HYROX, À découvrir) and the class `footer-4 footer-5`; the English footer keeps two groups and `footer-4`.
 - `/blog/` and `/blog/hyrox-c-est-quoi/` are redirect stubs to `/guide-hyrox/` (article folded into the guide). `/guide-hyrox/` and `/blog/hyrox-what-is-it.html` are a hreflang pair.
+- Google profile (14/12/2026): the last link group ends with two links to the Google Business Profile, `Avis Google ★ 5,0` / `Google reviews ★ 5.0` (https://g.page/r/CXt-1-FeUc_aEBM) and `Laisser un avis` / `Leave a review` (same link + `/review`). Update the note there when the Google rating changes.
 - The footer also carries the lightbox and the contact chooser: one copy per page, never two.
 
 ## Blocks available in `css/style.css` (all shown in `page-template.html`)

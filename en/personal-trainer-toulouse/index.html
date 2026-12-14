@@ -36,7 +36,7 @@
     <script>document.documentElement.classList.add('js');</script>
     <script defer src="/js/main.js?v=20261208"></script>
     <script defer src="/js/analytics.js?v=20261208"></script>
-    <script defer src="/js/webmcp.js?v=20261209"></script>
+    <script defer src="/js/webmcp.js?v=20261214"></script>
     <!-- TODO-ALEX: Q8 create the Umami account and replace TODO-UMAMI-WEBSITE-ID (same value on every page) -->
     <!-- TODO-UMAMI: activer quand l identifiant Umami existe : <script defer src="https://cloud.umami.is/script.js" data-website-id="TODO-UMAMI-WEBSITE-ID" data-domains="www.yffcoaching.com,yffcoaching.com" data-do-not-track="true"></script> -->
 
@@ -149,18 +149,52 @@
                 ],
                 "@id": "https://www.yffcoaching.com/#business",
                 "name": "YFF Coaching – Yohan Plier",
+                "alternateName": [
+                    "YFF Coaching - Yohan Coach Toulouse",
+                    "Your Functional Fitness",
+                    "YFF Academy"
+                ],
+                "hasMap": "https://maps.google.com/?cid=15766910288405167739",
+                "openingHoursSpecification": [
+                    {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                        "opens": "06:00",
+                        "closes": "22:00"
+                    }
+                ],
                 "url": "https://www.yffcoaching.com/",
                 "image": "https://www.yffcoaching.com/assets/images/og-yff-coaching.jpg?v=2",
                 "address": {
                     "@type": "PostalAddress",
                     "addressLocality": "Toulouse",
                     "postalCode": "31400",
+                    "addressRegion": "Occitanie",
                     "addressCountry": "FR"
                 },
+                "areaServed": [
+                    {
+                        "@type": "City",
+                        "name": "Toulouse"
+                    },
+                    {
+                        "@type": "City",
+                        "name": "Balma"
+                    },
+                    {
+                        "@type": "Place",
+                        "name": "Montaudran, Toulouse"
+                    },
+                    {
+                        "@type": "Place",
+                        "name": "Côte Pavée, Toulouse"
+                    }
+                ],
                 "description": "Fully personalised HYROX coaching and personal training with Yohan Plier, in Toulouse, France, and online: HYROX race preparation, one-to-one personal training and one-to-one online coaching, in English or French. By appointment.",
                 "sameAs": [
                     "https://www.instagram.com/yofirefit/",
-                    "https://g.page/r/CXt-1-FeUc_aEBM"
+                    "https://g.page/r/CXt-1-FeUc_aEBM",
+                    "https://maps.google.com/?cid=15766910288405167739"
                 ]
             },
             {
@@ -331,7 +365,7 @@
                         <li><strong>Outdoors</strong>: in a park or on a route near you, for cardio and strength work.</li>
                         <li><strong>In a gym</strong>: if you’ve got access to one, we use the machines and heavier loads.</li>
                     </ul>
-                    <p>Areas covered: east Toulouse (31400 and 31500), Balma, Montaudran and Côte Pavée.</p>
+                    <p>Areas covered: east Toulouse (31400 and 31500), Balma, Montaudran and Côte Pavée. <a class="text-link" href="https://maps.google.com/?cid=15766910288405167739" target="_blank" rel="noopener noreferrer">See on Google Maps →</a></p>
                 </div>
             </div>
         </section>
@@ -523,6 +557,8 @@
                             <li><a href="/guide-hyrox/" hreflang="fr" lang="fr">HYROX guide (FR)</a></li>
                             <li><a href="/hyrox-toulouse-2027/" hreflang="fr" lang="fr">HYROX Toulouse 2027 (FR)</a></li>
                             <li><a href="/resultats-athletes/" hreflang="fr" lang="fr">Race results (FR)</a></li>
+                            <li><a href="https://g.page/r/CXt-1-FeUc_aEBM" target="_blank" rel="noopener noreferrer">Google reviews ★ 5.0</a></li>
+                            <li><a href="https://g.page/r/CXt-1-FeUc_aEBM/review" target="_blank" rel="noopener noreferrer">Leave a review</a></li>
                             <li><a href="/" hreflang="fr" lang="fr">Français</a></li>
                         </ul>
                     </nav>

@@ -40,6 +40,16 @@
                 role: 'Coach HYROX et coach sportif à Toulouse. Coaching 100 % personnalisé, construit sur les objectifs et le profil de chaque personne.',
                 location: 'Toulouse 31400, France',
                 areas_served: ['Toulouse', 'Toulouse Est', 'Balma', 'Montaudran', 'Côte Pavée'],
+                opening_hours: 'Tous les jours de 6 h à 22 h, sur rendez-vous',
+                google_business_profile: {
+                    name: 'YFF Coaching - Yohan Coach Toulouse',
+                    category: 'Coach particulier',
+                    service_area: 'Toulouse Métropole (activité qui se déplace, pas d’adresse publique)',
+                    rating: '5,0/5 (27 avis, relevé du 14/12/2026)',
+                    url: 'https://g.page/r/CXt-1-FeUc_aEBM',
+                    maps_url: 'https://maps.google.com/?cid=15766910288405167739',
+                    review_url: 'https://g.page/r/CXt-1-FeUc_aEBM/review'
+                },
                 online: 'En ligne, il coache des athlètes dans le monde entier.',
                 credentials: [
                     'Coach HYROX certifié',
@@ -161,6 +171,16 @@
                 role: 'HYROX coach and personal trainer in Toulouse, France. Fully personalised coaching, built on each person’s goals and profile.',
                 location: 'Toulouse 31400, France',
                 areas_served: ['Toulouse', 'East Toulouse', 'Balma', 'Montaudran', 'Côte Pavée'],
+                opening_hours: 'Every day, 6 am to 10 pm, by appointment',
+                google_business_profile: {
+                    name: 'YFF Coaching - Yohan Coach Toulouse',
+                    category: 'Personal trainer',
+                    service_area: 'Toulouse Métropole (service-area business, no public address)',
+                    rating: '5.0/5 (27 reviews, as of 14 December 2026)',
+                    url: 'https://g.page/r/CXt-1-FeUc_aEBM',
+                    maps_url: 'https://maps.google.com/?cid=15766910288405167739',
+                    review_url: 'https://g.page/r/CXt-1-FeUc_aEBM/review'
+                },
                 online: 'Online, he coaches athletes in France and internationally.',
                 credentials: [
                     'Certified HYROX coach',

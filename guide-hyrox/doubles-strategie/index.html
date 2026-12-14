@@ -32,7 +32,7 @@
     <script>document.documentElement.classList.add('js');</script>
     <script defer src="/js/main.js?v=20261208"></script>
     <script defer src="/js/analytics.js?v=20261208"></script>
-    <script defer src="/js/webmcp.js?v=20261209"></script>
+    <script defer src="/js/webmcp.js?v=20261214"></script>
     <!-- TODO-ALEX: Q8 create the Umami account and replace TODO-UMAMI-WEBSITE-ID (same value on every page) -->
     <!-- TODO-UMAMI: activer quand l identifiant Umami existe : <script defer src="https://cloud.umami.is/script.js" data-website-id="TODO-UMAMI-WEBSITE-ID" data-domains="www.yffcoaching.com,yffcoaching.com" data-do-not-track="true"></script> -->
 
@@ -158,18 +158,52 @@
                 ],
                 "@id": "https://www.yffcoaching.com/#business",
                 "name": "YFF Coaching – Yohan Plier",
+                "alternateName": [
+                    "YFF Coaching - Yohan Coach Toulouse",
+                    "Your Functional Fitness",
+                    "YFF Academy"
+                ],
+                "hasMap": "https://maps.google.com/?cid=15766910288405167739",
+                "openingHoursSpecification": [
+                    {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                        "opens": "06:00",
+                        "closes": "22:00"
+                    }
+                ],
                 "url": "https://www.yffcoaching.com/",
                 "image": "https://www.yffcoaching.com/assets/images/og-yff-coaching.jpg?v=2",
                 "address": {
                     "@type": "PostalAddress",
                     "addressLocality": "Toulouse",
                     "postalCode": "31400",
+                    "addressRegion": "Occitanie",
                     "addressCountry": "FR"
                 },
+                "areaServed": [
+                    {
+                        "@type": "City",
+                        "name": "Toulouse"
+                    },
+                    {
+                        "@type": "City",
+                        "name": "Balma"
+                    },
+                    {
+                        "@type": "Place",
+                        "name": "Montaudran, Toulouse"
+                    },
+                    {
+                        "@type": "Place",
+                        "name": "Côte Pavée, Toulouse"
+                    }
+                ],
                 "description": "Coaching HYROX et coaching sportif 100 % personnalisés avec Yohan Plier, à Toulouse et en ligne : préparation HYROX, coaching personnel et suivi individuel à distance, en français ou en anglais. Sur rendez-vous.",
                 "sameAs": [
                     "https://www.instagram.com/yofirefit/",
-                    "https://g.page/r/CXt-1-FeUc_aEBM"
+                    "https://g.page/r/CXt-1-FeUc_aEBM",
+                    "https://maps.google.com/?cid=15766910288405167739"
                 ]
             }
         ]
@@ -515,6 +549,8 @@
                             <li><a href="/resultats-athletes/">Résultats des athlètes</a></li>
                             <li><a href="/yohan/">Qui est Yohan</a></li>
                             <li><a href="/comment-choisir-coach-hyrox/">Choisir son coach HYROX</a></li>
+                            <li><a href="https://g.page/r/CXt-1-FeUc_aEBM" target="_blank" rel="noopener noreferrer">Avis Google ★ 5,0</a></li>
+                            <li><a href="https://g.page/r/CXt-1-FeUc_aEBM/review" target="_blank" rel="noopener noreferrer">Laisser un avis</a></li>
                             <li><a href="/en/" hreflang="en" lang="en">English</a></li>
                         </ul>
                     </nav>

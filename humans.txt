@@ -1,7 +1,11 @@
 /* TEAM */
 Coach: Yohan Plier
 Business: YFF Coaching (Your Functional Fitness, #YFFACADEMY)
-Location: Toulouse, France
+Location: Toulouse, France (service-area business: Toulouse Métropole, no public address)
+Google Business Profile: YFF Coaching - Yohan Coach Toulouse - https://g.page/r/CXt-1-FeUc_aEBM
+Google Maps: https://maps.google.com/?cid=15766910288405167739
+Hours: every day 06:00-22:00, by appointment
+Google rating: 5.0/5 (27 reviews, as of 2026/12/14)
 Instagram: @yofirefit
 Email: yff.coaching@gmail.com
 
@@ -13,7 +17,7 @@ HYROX ambassador Canada/USA 2024/25 and 2025/26
 
 /* SITE */
 URL: https://www.yffcoaching.com
-Last update: 2026/12/05
+Last update: 2026/12/14
 Languages: French, English
 Standards: HTML5, CSS3, Schema.org JSON-LD
 Components: static HTML on GitHub Pages, self-hosted Montserrat, no cookies
