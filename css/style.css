@@ -4713,3 +4713,150 @@ a[data-wa][hidden] {
         padding-top: 6px;
     }
 }
+
+/* --- Avis Google (14/12/2026): rating line + self-scrolling band of real reviews --- */
+.avis-google {
+    background: var(--bg-warm);
+    overflow: hidden;
+}
+
+.avis-google .section-header {
+    margin-bottom: 32px;
+}
+
+.avis-score {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    margin-top: 4px;
+    color: var(--text-secondary);
+}
+
+.avis-note {
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--text-primary);
+}
+
+.avis-stars,
+.avis-card-stars {
+    color: #f5b400;
+    letter-spacing: 2px;
+}
+
+.avis-stars {
+    font-size: 1.25rem;
+}
+
+.avis-rail {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%);
+}
+
+.avis-rail::-webkit-scrollbar {
+    display: none;
+}
+
+.avis-rail:focus-visible {
+    outline: 2px solid var(--accent-light);
+    outline-offset: -2px;
+}
+
+.avis-track {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    width: max-content;
+    margin: 0;
+    padding: 4px 24px;
+    list-style: none;
+}
+
+.avis-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: min(340px, 80vw);
+    padding: 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    transition: border-color var(--transition);
+}
+
+.avis-card:hover {
+    border-color: rgba(230, 48, 25, 0.45);
+}
+
+.avis-card-stars {
+    font-size: 0.95rem;
+}
+
+.avis-card blockquote {
+    flex: 1;
+    margin: 0;
+}
+
+.avis-card blockquote p {
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.avis-card-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border-color);
+}
+
+.avis-card-author strong {
+    display: block;
+    font-size: 0.9rem;
+}
+
+.avis-card-author small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.78rem;
+}
+
+.avis-avatar {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--accent-fill);
+    color: #fff;
+    font-weight: 700;
+}
+
+.avis-links {
+    margin-top: 28px;
+}
+
+/* Reduced motion: no drift, the copy is hidden, the band scrolls by hand */
+.avis-rail--static .avis-card[aria-hidden="true"] {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .avis-track {
+        padding: 4px 16px;
+        gap: 12px;
+    }
+
+    .avis-card {
+        padding: 20px;
+    }
+}
