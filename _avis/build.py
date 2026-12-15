@@ -17,7 +17,7 @@ DATA = json.loads((Path(__file__).parent / "avis-google.json").read_text(encodin
 
 BEGIN, END = "<!-- BEGIN avis-google -->", "<!-- END avis-google -->"
 FAQ_ANCHOR = re.compile(r'\n[ \t]*<section class="page-section(?: alt)?" id="faq"')
-HOME_ANCHOR = re.compile(r"\n[ \t]*<!-- Prices -->")
+HOME_ANCHOR = re.compile(r"\n[ \t]*<!-- About -->")
 
 PAGES = {
     "index.html": ("fr", HOME_ANCHOR),

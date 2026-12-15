@@ -1,0 +1,99 @@
+/* Home (FR + EN), 15/12/2026: general landing page. Loaded after style.css, on the two home pages only. */
+
+/* Hero: "bilan et devis offerts" line under the main button */
+.hero-note {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.hero-text .hero-buttons {
+    margin-bottom: 14px;
+}
+
+/* Choice grid: five equal tiles, then the companies tile, last, on the right and quieter */
+.services-grid--choice .service-card--aside {
+    align-self: end;
+    padding: 20px 22px;
+    gap: 6px;
+    background: transparent;
+    border-style: dashed;
+}
+
+.services-grid--choice .service-card--aside .section-tag {
+    margin-bottom: 4px;
+}
+
+.services-grid--choice .service-card--aside h3 {
+    font-size: 1rem;
+}
+
+.services-grid--choice .service-card--aside p {
+    margin-bottom: 0;
+    font-size: 0.85rem;
+}
+
+.services-grid--choice .service-card--aside .card-more {
+    padding-top: 6px;
+    font-size: 0.8rem;
+}
+
+/* "Bilan offert, devis offert" band under the tiles */
+.choice-cta {
+    justify-content: space-between;
+    margin-top: 28px;
+    padding: 22px 28px;
+    border: 1px solid rgba(230, 48, 25, 0.35);
+    border-radius: var(--radius-lg);
+    background: rgba(230, 48, 25, 0.06);
+}
+
+.choice-cta p {
+    max-width: 62ch;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.choice-cta p strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+@media (max-width: 1024px) {
+    /* style.css stretches the last tile over the row: the companies tile stays a small one */
+    .services-grid--choice .service-card--aside {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-note {
+        order: 6;
+        margin-bottom: 8px;
+    }
+
+    #hero .hero-buttons {
+        margin-bottom: 12px;
+    }
+
+    .services-grid--choice .service-card--aside {
+        justify-self: end;
+        width: 86%;
+        padding: 16px 18px;
+    }
+
+    .choice-cta {
+        padding: 18px 20px;
+    }
+
+    /* the fixed "bilan offert" bar is already on screen here: no second button */
+    .js .choice-cta .btn {
+        display: none;
+    }
+}

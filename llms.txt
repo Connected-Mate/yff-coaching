@@ -25,7 +25,7 @@ Faits à retenir :
 
 ## Pages principales
 
-- [Accueil](https://www.yffcoaching.com/): qui est Yohan, comment il coache, comment le contacter
+- [Accueil](https://www.yffcoaching.com/): page générale. Your Functional Fitness = fitness fonctionnel (course HYROX, santé, course à pied, masse musculaire, bien-être) ; accès à chaque offre (particuliers, puis entreprises), bilan et devis offerts, avis Google, qui est Yohan, contact
 - [Coaching HYROX personnalisé](https://www.yffcoaching.com/coaching-hyrox-personnalise/): la méthode 100 % personnalisée, en ligne, à Toulouse ou en petit groupe, les formules et leurs tarifs
 - [Coach HYROX en ligne](https://www.yffcoaching.com/coach-hyrox-en-ligne/): le détail du suivi individuel à distance (application, échanges 6 jours sur 7, deux appels par mois) et ses tarifs
 - [Préparation HYROX à Toulouse](https://www.yffcoaching.com/preparation-hyrox-toulouse/): séances sur place à Toulouse, formats et tarifs
@@ -51,7 +51,7 @@ Faits à retenir :
 
 ## English pages
 
-- [HYROX coach in Toulouse](https://www.yffcoaching.com/en/): home page in English
+- [Personal trainer in Toulouse](https://www.yffcoaching.com/en/): general home page in English (functional fitness: HYROX, health, running, muscle; links to each offer; free assessment)
 - [Personalised HYROX coaching](https://www.yffcoaching.com/en/hyrox-coaching/): online coaching for athletes anywhere (Canada, US, Europe), in English or French
 - [HYROX race preparation in Toulouse](https://www.yffcoaching.com/en/hyrox-coach-toulouse/): in-person sessions in Toulouse, formats, prices
 - [English-speaking personal trainer in Toulouse](https://www.yffcoaching.com/en/personal-trainer-toulouse/): one-to-one coaching in English or French, for weight loss, getting fit or muscle gain
