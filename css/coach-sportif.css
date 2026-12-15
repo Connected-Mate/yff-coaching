@@ -1,0 +1,98 @@
+/* Coach sportif à Toulouse (FR + EN): photo framing for this page only. Loaded after style.css. */
+
+/* Hero: the photo is shown whole (coach and client), never cut into a portrait */
+.page-hero.has-image .container {
+    grid-template-columns: 1fr 1fr;
+}
+
+.page-hero-image img {
+    aspect-ratio: 1200 / 983;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+
+/* Four goals: 4 across, then 2 x 2, then stacked */
+.coach-goals {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* Photo + text blocks */
+.coach-split {
+    gap: 56px;
+    align-items: center;
+}
+
+.coach-split .split-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+}
+
+.coach-split .split-content > :first-child {
+    margin-top: 0;
+}
+
+.coach-split .split-content h2 {
+    margin-top: 0;
+}
+
+.coach-split .split-content .section-tag + h2 {
+    margin-top: 12px;
+}
+
+.coach-split .notice {
+    display: block;
+}
+
+/* The suspension photo is tall: keep it from towering over the text on wide screens */
+@media (min-width: 1025px) {
+    .coach-split.reverse .split-image {
+        max-width: 460px;
+        justify-self: end;
+        width: 100%;
+    }
+}
+
+@media (max-width: 1100px) {
+    .coach-goals {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .page-hero.has-image .container {
+        grid-template-columns: 1fr;
+    }
+
+    .page-hero-image {
+        max-width: 560px;
+    }
+
+    .coach-split {
+        gap: 32px;
+    }
+
+    .coach-split .split-image {
+        max-width: 560px;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-hero-image,
+    .coach-split .split-image {
+        max-width: none;
+    }
+
+    /* Phones: whole photo, no forced short crop */
+    .page-hero-image img {
+        aspect-ratio: 1200 / 983;
+        max-height: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .coach-goals {
+        grid-template-columns: 1fr;
+    }
+}
