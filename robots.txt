@@ -1,4 +1,4 @@
-# robots.txt - YFF Coaching (Yohan Plier, coach HYROX a Toulouse)
+# robots.txt - YFF Coaching (Yohan Plier, coach sportif a Toulouse et en ligne)
 # https://www.yffcoaching.com/
 # Everything is open: search engines and AI assistants are welcome.
 

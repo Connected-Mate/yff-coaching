@@ -37,9 +37,9 @@
             coach: {
                 name: 'Yohan Plier',
                 business: 'YFF Coaching (Your Functional Fitness, #YFFACADEMY)',
-                role: 'Coach HYROX et coach sportif à Toulouse. Coaching 100 % personnalisé, construit sur les objectifs et le profil de chaque personne.',
+                role: 'Coach sportif à Toulouse et en ligne, coach HYROX certifié. Fitness fonctionnel (Your Functional Fitness) : préparation HYROX, course à pied, remise en forme, santé, prise de masse musculaire ; pour les particuliers et les entreprises. Coaching 100 % personnalisé, construit sur les objectifs et le profil de chaque personne.',
                 location: 'Toulouse 31400, France',
-                areas_served: ['Toulouse', 'Toulouse Est', 'Balma', 'Montaudran', 'Côte Pavée'],
+                areas_served: ['Tout Toulouse', 'Villes voisines (comme Balma ou L’Union) : à demander par message', 'En ligne : partout'],
                 opening_hours: 'Tous les jours de 6 h à 22 h, sur rendez-vous',
                 google_business_profile: {
                     name: 'YFF Coaching - Yohan Coach Toulouse',
@@ -117,7 +117,7 @@
                     },
                     {
                         name: 'Coaching personnel à Toulouse',
-                        description: 'Coaching individuel à domicile, en extérieur ou en salle, à Toulouse Est, Balma, Montaudran et la Côte Pavée, en français ou en anglais.',
+                        description: 'Coaching individuel en un-à-un, en présentiel : à domicile, en extérieur ou en salle, dans tout Toulouse, en français ou en anglais. Villes voisines (comme Balma ou L’Union) : à demander par message.',
                         price: 'Packs de 5, 10 ou 20 séances à 65, 60 ou 55 € la séance (325 €, 600 €, 1 100 €), séances de 50 min à 1 h 05. Tarifs indicatifs.',
                         page: SITE + '/coach-sportif-toulouse/'
                     },
@@ -132,6 +132,12 @@
                         description: 'Plan 100 % personnalisé pour un 10 km ou un semi-marathon, à Toulouse ou en ligne. Chronos 2026 de Yohan : 38:38 au 10 km de Toulouse, 1:29:30 au semi-marathon de Paris.',
                         price: 'À Toulouse : packs de 5, 10 ou 20 séances (55 à 65 € la séance). En ligne : 315 € pour 3 mois (105 € par mois) ou 595 € pour 6 mois (environ 99 € par mois), un seul mois d’essai à 110 €. Tarifs indicatifs.',
                         page: SITE + '/preparation-10km-semi-marathon/'
+                    },
+                    {
+                        name: 'Entreprises et événements',
+                        description: 'Séances de sport en entreprise, team-building, défi sportif par équipes et événements privés, à Toulouse et dans sa métropole. Tous niveaux, groupes jusqu’à 25 personnes, en français ou en anglais.',
+                        price: 'Sur devis. Devis offert.',
+                        page: SITE + '/entreprises/'
                     }
                 ],
                 event: {
@@ -168,9 +174,9 @@
             coach: {
                 name: 'Yohan Plier',
                 business: 'YFF Coaching (Your Functional Fitness, #YFFACADEMY)',
-                role: 'HYROX coach and personal trainer in Toulouse, France. Fully personalised coaching, built on each person’s goals and profile.',
+                role: 'Personal trainer in Toulouse, France, and online; certified HYROX coach. Functional fitness (Your Functional Fitness): HYROX preparation, running, getting fit, health, muscle gain; for individuals and companies. Fully personalised coaching, built on each person’s goals and profile.',
                 location: 'Toulouse 31400, France',
-                areas_served: ['Toulouse', 'East Toulouse', 'Balma', 'Montaudran', 'Côte Pavée'],
+                areas_served: ['Anywhere in Toulouse', 'Nearby towns (such as Balma or L’Union): ask by message', 'Online: anywhere'],
                 opening_hours: 'Every day, 6 am to 10 pm, by appointment',
                 google_business_profile: {
                     name: 'YFF Coaching - Yohan Coach Toulouse',
@@ -248,9 +254,15 @@
                     },
                     {
                         name: 'Personal training in Toulouse',
-                        description: 'One-to-one coaching at home, outdoors or in a gym, in East Toulouse, Balma, Montaudran and Côte Pavée, in English or French.',
+                        description: 'One-to-one, in-person coaching at home, outdoors or in a gym, anywhere in Toulouse, in English or French. Nearby towns (such as Balma or L’Union): ask by message.',
                         price: 'Packs of 5, 10 or 20 sessions at €65, €60 or €55 per session (€325, €600, €1,100), sessions of 50 min to 1 h 05. Indicative prices.',
                         page: SITE + '/en/personal-trainer-toulouse/'
+                    },
+                    {
+                        name: 'Corporate coaching and events',
+                        description: 'On-site fitness sessions for company teams, team building, team challenges and private events, in Toulouse and the surrounding area. All levels, groups of up to 25 people, in English or French.',
+                        price: 'On request. Free quote.',
+                        page: SITE + '/en/corporate/'
                     }
                 ],
                 event: {
