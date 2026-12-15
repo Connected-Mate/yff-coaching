@@ -84,6 +84,21 @@ T = {
 }
 
 
+# Pages entreprises : le titre et le libellé parlent des participants, pas des athlètes.
+# Seuls ces deux libellés changent ; le texte des avis reste celui de Google.
+B2B_PAGES = {"entreprises/index.html", "en/corporate/index.html"}
+T_B2B = {
+    "fr": {
+        "title": 'Ce qu’en disent les <em class="text-accent">participants</em>',
+        "list": "Avis Google des participants, défilement automatique : survolez ou touchez pour arrêter",
+    },
+    "en": {
+        "title": 'What <em class="text-accent">participants</em> say',
+        "list": "Google reviews from participants, scrolling on its own: hover or touch to stop",
+    },
+}
+
+
 def card(a, lang, hidden=False):
     t = T[lang]
     y, m = a["visite"].split("-")
@@ -106,8 +121,8 @@ def card(a, lang, hidden=False):
     )
 
 
-def block(lang):
-    t = T[lang]
+def block(lang, rel=""):
+    t = {**T[lang], **T_B2B[lang]} if rel in B2B_PAGES else T[lang]
     n = DATA["nombre_avis"]
     shown = [a for a in DATA["avis"] if "remarque" not in a]
     shown.sort(key=lambda a: (a["langue"] != lang, a["visite"]), reverse=False)
@@ -147,7 +162,7 @@ def main():
     for rel, (lang, anchor) in PAGES.items():
         path = ROOT / rel
         src = path.read_text(encoding="utf-8")
-        new_block = block(lang)
+        new_block = block(lang, rel)
         if BEGIN in src:
             out = re.sub(re.escape(BEGIN) + r".*?" + re.escape(END), lambda _: new_block, src, flags=re.S)
         else:
