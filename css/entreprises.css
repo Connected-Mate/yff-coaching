@@ -1,0 +1,41 @@
+/* Entreprises & événements / Corporate: two format photos under the stat strip.
+   Reuses .insta-grid tiles (css/style.css), as landscape tiles with a caption. */
+.insta-grid.formats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.insta-grid.formats-grid figure {
+    aspect-ratio: auto;
+    overflow: visible;
+    background: none;
+    border-radius: 0;
+}
+
+.insta-grid.formats-grid picture {
+    display: block;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background: var(--bg-card);
+}
+
+.insta-grid.formats-grid figcaption {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--text-secondary);
+}
+
+.insta-grid.formats-grid figcaption strong {
+    color: var(--text-primary);
+}
+
+@media (max-width: 600px) {
+    .insta-grid.formats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 24px;
+    }
+}
